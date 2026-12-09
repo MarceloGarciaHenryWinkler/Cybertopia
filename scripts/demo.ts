@@ -15,7 +15,7 @@ for (let d = 0; d < days; d++) {
   const day = new Date(start.getTime() + d * 86400_000).toISOString().slice(0, 10);
   const evs: CityEvent[] = Array.from({ length: 2 + Math.floor(r() * 5) }, (_, i) => {
     const type = EVENT_TYPES[Math.floor(r() * EVENT_TYPES.length)];
-    const co = companies[Math.floor(r() * companies.length)];
+    const co = companies[Math.floor(Math.pow(r(), 2.5) * companies.length)]; // skewed: a few players dominate, like real news
     return {
       id: `demo-${d}-${i}`,
       date: day,

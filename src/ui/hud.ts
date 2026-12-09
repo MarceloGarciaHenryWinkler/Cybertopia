@@ -24,7 +24,7 @@ export function ago(iso: string): string {
 export function renderHud(el: HTMLElement, city: CityState) {
   const rows = LABELS.map(([k, l]) => `<div><span>${l.padEnd(10, ' ')}</span>${bar(city.metrics[k])}</div>`).join('');
   el.innerHTML = `<div class="hud-title">${city.name.toUpperCase()} // DAY ${city.day}</div>
-<div class="hud-sub">LAST TICK ${ago(city.updatedAt)} // ${city.buildings.length} STRUCTURES</div>${rows}`;
+<div class="hud-sub">${city.day > 60 ? `YEAR ${Math.floor(city.day / 365) + 1} OF THE BOOM // ` : ''}LAST TICK ${ago(city.updatedAt)} // ${city.buildings.length} STRUCTURES</div>${rows}`;
 }
 
 /** Offline progress: what changed since this browser last looked. */

@@ -1,0 +1,86 @@
+[
+ {
+  "title": "FIXTURE: OpenAI releases ChatGPT",
+  "url": "https://example.com/hn/0",
+  "points": 443,
+  "created_at": "2026-01-01T12:00:00Z",
+  "objectID": "0"
+ },
+ {
+  "title": "FIXTURE: Nvidia hits record valuation on AI chip demand",
+  "url": "https://example.com/hn/1",
+  "points": 806,
+  "created_at": "2026-01-02T12:00:00Z",
+  "objectID": "1"
+ },
+ {
+  "title": "FIXTURE: Anthropic raises funding for Claude",
+  "url": "https://example.com/hn/2",
+  "points": 757,
+  "created_at": "2026-01-03T12:00:00Z",
+  "objectID": "2"
+ },
+ {
+  "title": "FIXTURE: EU passes AI Act",
+  "url": "https://example.com/hn/3",
+  "points": 333,
+  "created_at": "2026-01-04T12:00:00Z",
+  "objectID": "3"
+ },
+ {
+  "title": "FIXTURE: Google unveils Gemini",
+  "url": "https://example.com/hn/4",
+  "points": 578,
+  "created_at": "2026-01-05T12:00:00Z",
+  "objectID": "4"
+ },
+ {
+  "title": "FIXTURE: Show HN: My weekend LLM toy",
+  "url": "https://example.com/hn/5",
+  "points": 818,
+  "created_at": "2026-01-01T12:00:00Z",
+  "objectID": "5"
+ },
+ {
+  "title": "FIXTURE: Mistral open-sources new model",
+  "url": "https://example.com/hn/6",
+  "points": 685,
+  "created_at": "2026-01-02T12:00:00Z",
+  "objectID": "6"
+ },
+ {
+  "title": "FIXTURE: Meta announces layoffs",
+  "url": "https://example.com/hn/7",
+  "points": 840,
+  "created_at": "2026-01-03T12:00:00Z",
+  "objectID": "7"
+ },
+ {
+  "title": "FIXTURE: Rust 2.0 released",
+  "url": "https://example.com/hn/8",
+  "points": 794,
+  "created_at": "2026-01-04T12:00:00Z",
+  "objectID": "8"
+ },
+ {
+  "title": "FIXTURE: DeepSeek shocks chip stocks",
+  "url": "https://example.com/hn/9",
+  "points": 267,
+  "created_at": "2026-01-05T12:00:00Z",
+  "objectID": "9"
+ },
+ {
+  "title": "FIXTURE: OpenAI releases ChatGPT!",
+  "url": "https://example.com/hn/dup",
+  "points": 300,
+  "created_at": "2026-01-02T12:00:00Z",
+  "objectID": "99"
+ },
+ {
+  "title": "Ask HN: no link AI",
+  "url": null,
+  "points": 900,
+  "created_at": "2026-01-02T12:00:00Z",
+  "objectID": "98"
+ }
+]

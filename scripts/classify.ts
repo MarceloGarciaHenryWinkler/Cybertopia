@@ -46,6 +46,7 @@ For each numbered real headline, return one JSON object with:
 - entities: ids from the REGISTRY that the headline is about (empty if none)
 - blurb: one in-world line, max 110 characters, noir satire aimed at power and hype.
 Blurb rules: use ONLY the parody names from the REGISTRY, never real company, product or person names.
+Never name any real person or organisation that is not in the REGISTRY: refer to them by role instead ("a co-founder", "a rival lab", "a senator").
 Never invent quotes or put words in any person's mouth. Do not joke about victims of layoffs, deaths or wars; for those, be sober.
 Stay non-partisan. Describe what happened, do not add facts the headline does not state.`;
 

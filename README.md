@@ -12,7 +12,7 @@ RSS feeds ──> scripts/tick.ts ──> public/data/*.json ──> static PWA 
 ```
 
 1. **Daily tick** (`.github/workflows/tick.yml`, 06:17 UTC): pulls the feeds in [`config/sources.json`](config/sources.json), dedupes by canonical link and fuzzy title, then classifies the whole batch with **one** Gemini call into event types (`model_release`, `funding`, `compute`, `regulation`, `geopolitics`, `safety_incident`, `layoffs`, `market`, `other`). No key, or Gemini down? It falls back to a keyword classifier, so the city never stalls.
-2. **World rules** (`shared/city.ts`) map events to the city: funding raises towers, compute builds datacenters, regulation adds drones and civic blocks, safety incidents make buildings glitch, layoffs turn lights off. Metrics decay toward baseline and filler street events keep slow days alive. Same input, same city: the rules are deterministic.
+2. **World rules** (`shared/city.ts`) map events to the city. Each company accrues decaying *influence* (half-life ~140 days) and its towers ease toward heights set by its share, so the skyline shows who matters now. Funding raises towers, compute builds datacenters, regulation adds drones and civic blocks, safety incidents make buildings glitch, layoffs turn lights off. Metrics decay toward baseline and filler street events keep slow days alive. Same input, same city: the rules are deterministic.
 3. **Parody registry** ([`config/parody-registry.json`](config/parody-registry.json)) is the single source of real entity -> parody name, faction, colour and building style. All in-world text passes through it, and the self-test fails if a real name leaks.
 4. **Client** reads only static JSON. One canonical city, shared by every visitor. "While you were away" progress is computed from timestamps in the browser.
 
@@ -31,6 +31,12 @@ git checkout public/data               # back to the real city
 ```
 
 `npm run tick` runs the real pipeline locally (uses `GEMINI_API_KEY` from your environment if set).
+
+## History backfill
+
+`Actions -> Backfill history -> Run workflow` rebuilds the city day by day from ChatGPT's launch (2022-11-30) to yesterday, so the skyline carries four years of the boom. Headlines come from the public Hacker News archive (top AI stories per day by points, settings in [`config/backfill.json`](config/backfill.json)), classified in batches of 120 (~35 Gemini calls for the full range). Live ticks after the window are re-applied on top. Monthly snapshots land in `public/data/history/` for a future time-lapse. Re-running is safe: it rebuilds from scratch.
+
+Locally: `npm run backfill -- --mock --hn-file fixtures/hn.json --from 2026-01-01 --to 2026-01-05 --out .fixture-data`.
 
 ## Setup (one time)
 

@@ -70,6 +70,8 @@ export interface CityState {
   drones: number;
   skycars: number;
   smog: number; // 0..1
+  /** Decaying prominence per registry company id. Drives skyline heights. */
+  influence?: Record<string, number>;
   buildings: Building[];
 }
 

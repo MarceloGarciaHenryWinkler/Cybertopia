@@ -38,7 +38,20 @@ const addDays = (iso: string, n: number) => {
   return d.toISOString().slice(0, 10);
 };
 
-export const MAX_BUILDINGS = 96;
+export const MAX_BUILDINGS = 104;
+const MIN_TENEMENTS = 22;
+const INFLUENCE_DECAY = 0.995; // per day: half-life ~140 days
+const INFLUENCE_WEIGHT: Record<string, number> = {
+  model_release: 1.2,
+  funding: 1.5,
+  compute: 1.2,
+  market: 0.6,
+  safety_incident: 0.5,
+  regulation: 0.3,
+  geopolitics: 0.3,
+  layoffs: 0.3,
+  other: 0.2
+};
 
 const SLOGANS = [
   'THINK LESS',
@@ -94,7 +107,8 @@ export function eventOwner(ev: CityEvent, reg: Map<string, RegistryEntity>): Reg
   }
   for (const id of ev.entities) {
     const e = reg.get(id);
-    if ((e?.kind === 'person' || e?.kind === 'product') && e.org && reg.get(e.org)) return reg.get(e.org)!;
+    const org = (e?.kind === 'person' || e?.kind === 'product') && e.org ? reg.get(e.org) : undefined;
+    if (org && org.kind !== 'state' && org.kind !== 'person') return org;
   }
   return null;
 }
@@ -137,6 +151,10 @@ export function applyEvent(s: CityState, ev: CityEvent, reg: Map<string, Registr
   const owner = eventOwner(ev, reg);
   const style: BuildingStyle = owner?.style ?? 'block';
   const m = s.metrics;
+  if (owner) {
+    s.influence ??= {};
+    s.influence[owner.id] = (s.influence[owner.id] ?? 0) + i * (INFLUENCE_WEIGHT[ev.type] ?? 0.2);
+  }
   switch (ev.type) {
     case 'model_release': {
       bump(m, 'hype', 4 * i);
@@ -194,6 +212,34 @@ export function applyEvent(s: CityState, ev: CityEvent, reg: Map<string, Registr
   }
 }
 
+/**
+ * Long-run shape of the skyline. Each company's towers ease toward heights set by its share of
+ * (decaying) influence, so after years of news the skyline shows who matters *now*, not who
+ * happened to get the most headlines in 2023. Companies that fade lose towers.
+ */
+function settle(s: CityState) {
+  const inf = (s.influence ??= {});
+  for (const k of Object.keys(inf)) {
+    inf[k] = Math.round(inf[k] * INFLUENCE_DECAY * 1000) / 1000;
+    if (inf[k] < 0.05) delete inf[k];
+  }
+  const maxInf = Math.max(1, ...Object.values(inf));
+  const owners = new Set(s.buildings.map((b) => b.owner).filter((o): o is string => !!o));
+  const total = Object.values(inf).reduce((a, b) => a + b, 0) || 1;
+  for (const id of owners) {
+    const share = (inf[id] ?? 0) / maxInf;
+    const mine = s.buildings.filter((b) => b.owner === id).sort((a, b) => b.h - a.h);
+    const flagship = 28 + (MAX_BUILDING_H - 28) * Math.sqrt(share);
+    mine.forEach((b, rank) => {
+      const target = Math.max(16, flagship * Math.pow(0.72, rank));
+      b.h = Math.round(clamp(b.h + (target - b.h) * 0.08, 8, MAX_BUILDING_H));
+    });
+    // Tower count follows share of all influence; faded players get demolished, smallest first.
+    const allowed = Math.round(clamp(((inf[id] ?? 0) / total) * 60, inf[id] ? 1 : 0, 9));
+    for (const b of mine.slice(allowed).reverse().slice(0, 1)) s.buildings.splice(s.buildings.indexOf(b), 1);
+  }
+}
+
 /** Slow drift back to baseline so the city breathes on quiet days. */
 export function decay(s: CityState, day: string) {
   const m = s.metrics;
@@ -207,12 +253,35 @@ export function decay(s: CityState, day: string) {
     b.lit = Math.round(clamp(b.lit + (0.75 - b.lit) * 0.05, 0, 1) * 1000) / 1000;
     if (b.glitchUntil && b.glitchUntil < day) b.glitchUntil = null;
   }
-  // Overcrowding: the oldest small unowned blocks get demolished first.
+  s.skycars = Math.round(s.skycars + (4 + m.hype / 8 - s.skycars) * 0.05);
+  settle(s);
+  // Overcrowding: oldest street blocks go first (keeping a living street), then the weakest towers.
   while (s.buildings.length > MAX_BUILDINGS) {
-    const victims = s.buildings.filter((b) => !b.owner);
-    const pool = victims.length ? victims : s.buildings;
-    const v = pool.reduce((a, b) => (b.h < a.h ? b : a));
+    const street = s.buildings.filter((b) => !b.owner);
+    const inf = s.influence ?? {};
+    const v =
+      street.length > MIN_TENEMENTS
+        ? street.reduce((a, b) => (b.born < a.born ? b : a))
+        : s.buildings.filter((b) => b.owner).reduce((a, b) => ((inf[b.owner!] ?? 0) * 1000 + b.h < (inf[a.owner!] ?? 0) * 1000 + a.h ? b : a));
     s.buildings.splice(s.buildings.indexOf(v), 1);
+  }
+  // Sprawl regrows at street level when there is room.
+  if (s.buildings.filter((b) => !b.owner).length < MIN_TENEMENTS && s.buildings.length < MAX_BUILDINGS) {
+    const r = rng(hashStr('sprawl' + day));
+    const w = 10 + Math.floor(r() * 14);
+    s.buildings.push({
+      id: `t${day}`,
+      owner: null,
+      style: 'tenement',
+      x: Math.floor(r() * (CITY_WIDTH - w)),
+      w,
+      h: 14 + Math.floor(r() * 26),
+      seed: Math.floor(r() * 1e9),
+      born: day,
+      lit: 0.5,
+      glitchUntil: null,
+      ad: null
+    });
   }
 }
 

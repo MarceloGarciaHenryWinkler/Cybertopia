@@ -38,4 +38,15 @@ assert.ok(city.buildings.some((b) => b.owner === 'misanthropic'), 'funding shoul
 // idempotent per day
 execFileSync('npx', ['tsx', 'scripts/tick.ts', '--fixtures', '--mock', '--out', out], { stdio: 'pipe' });
 assert.equal((JSON.parse(readFileSync(join(out, 'city.json'), 'utf8')) as CityState).day, 1);
+
+// backfill replay on fixtures: 12 hits -> drop non-AI titles (Rust, Meta layoffs), no-link (Ask HN), near-dup -> 8 events over 5 days
+const bf = mkdtempSync(join(tmpdir(), 'ct-bf-'));
+execFileSync('npx', ['tsx', 'scripts/backfill.ts', '--mock', '--hn-file', 'fixtures/hn.json', '--from', '2026-01-01', '--to', '2026-01-05', '--out', bf], { stdio: 'pipe' });
+const bcity = JSON.parse(readFileSync(join(bf, 'city.json'), 'utf8')) as CityState;
+const bev = JSON.parse(readFileSync(join(bf, 'events.json'), 'utf8')) as CityEvent[];
+assert.equal(bcity.day, 5);
+assert.equal(bev.length, 8, `backfill events: ${bev.map((e) => e.source?.headline).join(' | ')}`);
+for (const ev of bev) assert.deepEqual(p.leaks(ev.blurb), [], `real name leaked: ${ev.blurb}`);
+const hist = JSON.parse(readFileSync(join(bf, 'history', 'index.json'), 'utf8'));
+assert.equal(hist.months.length, 1);
 console.log('selftest OK');

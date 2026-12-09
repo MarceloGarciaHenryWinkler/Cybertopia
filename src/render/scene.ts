@@ -100,8 +100,11 @@ export class CityScene {
       if (b.glitchUntil && b.glitchUntil >= today) this.glitchy.push(c);
     }
     // Holo-ads: tallest advertisers first, capped and never overlapping, so the skyline stays readable.
+    const advertised = new Set<string | null>();
     for (const b of sorted.filter((b) => b.ad)) {
       if (this.ads.length >= MAX_ADS) break;
+      if (advertised.has(b.owner)) continue; // one sign per brand
+      advertised.add(b.owner);
       this.addAd(b, hex(b.owner ? reg.get(b.owner)?.color : undefined));
     }
     const street = new Graphics();
