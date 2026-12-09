@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Fixture press feed</title>
+<item><title><![CDATA[FIXTURE: Anthropic raises $5 billion at record valuation]]></title><link>https://example.com/f/4</link><pubDate>Mon, 07 Dec 2026 07:00:00 GMT</pubDate></item>
+<item><title>FIXTURE: Nvidia shares fall as chip export controls tighten</title><link>https://example.com/f/5</link><pubDate>Mon, 07 Dec 2026 06:00:00 GMT</pubDate></item>
+<item><title>FIXTURE: EU AI Act compliance deadline approaches for labs</title><link>https://example.com/f/6</link><pubDate>Mon, 07 Dec 2026 05:00:00 GMT</pubDate></item>
+<item><title>FIXTURE: Meta announces layoffs in reality division</title><link>https://example.com/f/7</link><pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate></item>
+<item><title>FIXTURE: Chatbot jailbreak exposes data leak at xAI</title><link>https://example.com/f/8</link><pubDate>Mon, 07 Dec 2026 03:00:00 GMT</pubDate></item>
+</channel></rss>

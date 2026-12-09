@@ -1,0 +1,62 @@
+:root {
+  --neon: #ff3fa4;
+  --cyan: #36f2c4;
+  --amber: #ffb000;
+  --bg: #0a0614;
+  --mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); overflow: hidden; color: var(--cyan); font-family: var(--mono); }
+#stage, #stage canvas { position: fixed; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+
+/* CRT: scanlines + vignette over everything. */
+#crt {
+  position: fixed; inset: 0; pointer-events: none; z-index: 5;
+  background:
+    repeating-linear-gradient(to bottom, rgba(0,0,0,0) 0 2px, rgba(0,0,0,0.22) 2px 3px),
+    radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,0.6) 100%);
+  animation: crt-flicker 6s infinite steps(1);
+}
+@keyframes crt-flicker { 0%, 97% { opacity: 1; } 98% { opacity: 0.85; } }
+
+.panel {
+  position: fixed; z-index: 6; background: rgba(5, 2, 12, 0.72); border: 1px solid rgba(54, 242, 196, 0.45);
+  box-shadow: 0 0 12px rgba(54, 242, 196, 0.25), inset 0 0 18px rgba(255, 63, 164, 0.08);
+  padding: 8px 10px; font-size: 11px; line-height: 1.35; text-shadow: 0 0 4px rgba(54, 242, 196, 0.8);
+}
+#hud { top: max(10px, env(safe-area-inset-top)); left: 10px; white-space: pre; }
+#hud .hud-title { color: var(--neon); text-shadow: 0 0 6px var(--neon); font-weight: bold; letter-spacing: 1px; }
+#hud .hud-sub { opacity: 0.7; margin-bottom: 4px; }
+#away { top: max(10px, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); color: var(--amber); text-shadow: 0 0 5px var(--amber); border-color: rgba(255,176,0,.5); cursor: pointer; }
+#about { right: 10px; bottom: 54px; max-width: min(360px, calc(100vw - 20px)); white-space: normal; }
+#about h2 { margin: 0 0 6px; font-size: 13px; color: var(--neon); }
+#about a, #ticker a { color: var(--amber); }
+
+#controls { position: fixed; z-index: 7; right: 10px; top: max(10px, env(safe-area-inset-top)); display: flex; gap: 6px; }
+#controls button {
+  font: 11px var(--mono); color: var(--cyan); background: rgba(5,2,12,.75); border: 1px solid rgba(54,242,196,.5);
+  padding: 5px 8px; cursor: pointer; text-shadow: 0 0 4px var(--cyan);
+}
+#controls button:hover, #controls button:focus-visible { border-color: var(--neon); color: var(--neon); outline: none; }
+
+#ticker {
+  position: fixed; z-index: 6; left: 0; right: 0; bottom: 0; height: 34px; overflow: hidden;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: linear-gradient(#0b0718, #05030a); border-top: 1px solid rgba(255,63,164,.6);
+  box-shadow: 0 -4px 16px rgba(255,63,164,.2); font-size: 13px; line-height: 34px; white-space: nowrap;
+  color: #a8ffe8; text-shadow: 0 0 5px rgba(54,242,196,.9);
+}
+.tk-track { display: inline-flex; animation: tk-scroll 120s linear infinite; }
+#ticker:hover .tk-track { animation-play-state: paused; }
+.tk-run { display: inline-block; padding-right: 2rem; }
+.tk-item b { color: var(--neon); text-shadow: 0 0 5px var(--neon); margin-right: .4em; }
+.tk-safety_incident b, .tk-geopolitics b { color: #ff4040; }
+.tk-layoffs b { color: #8a8aa0; text-shadow: none; }
+.tk-sep { color: #553366; margin: 0 1rem; }
+@keyframes tk-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .tk-track { animation: none; }
+  #ticker { overflow-x: auto; }
+  #crt { animation: none; }
+}
+@media (max-width: 520px) { #hud { font-size: 9px; } }

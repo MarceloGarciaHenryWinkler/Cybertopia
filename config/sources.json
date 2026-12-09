@@ -1,0 +1,16 @@
+{
+  "$comment": "Feeds the daily tick reads. Edit freely: this list IS the city's bias. Only public RSS/Atom feeds meant for syndication. The tick stores headline, link, date and source only, never article text.",
+  "userAgent": "CybertopiaTick/0.1 (+https://github.com/MarceloGarciaHenryWinkler/Cybertopia)",
+  "maxItemsPerFeed": 12,
+  "maxItemsPerTick": 40,
+  "maxAgeHours": 72,
+  "sources": [
+    { "id": "openai", "name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "kind": "lab", "enabled": true },
+    { "id": "deepmind", "name": "Google DeepMind Blog", "url": "https://deepmind.google/blog/rss.xml", "kind": "lab", "enabled": true },
+    { "id": "huggingface", "name": "Hugging Face Blog", "url": "https://huggingface.co/blog/feed.xml", "kind": "lab", "enabled": true },
+    { "id": "techcrunch-ai", "name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "kind": "press", "enabled": true },
+    { "id": "verge-ai", "name": "The Verge AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "kind": "press", "enabled": true },
+    { "id": "hn-ai", "name": "Hacker News (AI, 150+ pts)", "url": "https://hnrss.org/newest?q=AI&points=150", "kind": "community", "enabled": true },
+    { "id": "arxiv-csai", "name": "arXiv cs.AI", "url": "https://rss.arxiv.org/rss/cs.AI", "kind": "research", "enabled": false, "$comment": "Hundreds of items a day. Off until research gets its own district." }
+  ]
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Fixture atom feed</title>
+<entry><title>FIXTURE: Google DeepMind unveils Gemini research preview</title><link rel="alternate" href="https://example.com/f/3"/><updated>2026-12-07T08:00:00Z</updated></entry>
+<entry><title>FIXTURE: Google DeepMind unveils a Gemini research preview!</title><link rel="alternate" href="https://example.com/f/3b"/><updated>2026-12-07T08:05:00Z</updated></entry>
+</feed>
