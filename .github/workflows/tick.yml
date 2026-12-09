@@ -1,0 +1,63 @@
+name: Daily world tick
+
+on:
+  schedule:
+    - cron: '17 6 * * *' # 06:17 UTC daily (off the hour to dodge the cron rush)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Tick even if today already ticked'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: world-tick
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Run tick
+        env:
+          # Optional. Without it the tick still runs, using the keyword classifier.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: npm run tick -- ${{ inputs.force && '--force' || '' }}
+      - name: Commit city state
+        id: commit
+        run: |
+          git config user.name "cybertopia-tick[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data state
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes."
+          else
+            git commit -m "tick: $(date -u +%Y-%m-%d)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  # Pushes made with GITHUB_TOKEN don't trigger other workflows, so deploy explicitly.
+  deploy:
+    needs: tick
+    if: needs.tick.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

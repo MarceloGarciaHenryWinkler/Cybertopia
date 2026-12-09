@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0614" />
+    <meta name="description" content="An ambient cyberpunk city that grows itself from real AI news. Satire." />
+    <link rel="icon" type="image/png" href="icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
+    <title>Cybertopia</title>
+  </head>
+  <body>
+    <div id="stage"></div>
+    <div id="crt" aria-hidden="true"></div>
+    <div id="hud" class="panel"></div>
+    <div id="away" class="panel" hidden></div>
+    <div id="controls">
+      <button id="sound" type="button" aria-pressed="false">SOUND: OFF</button>
+      <button id="about-btn" type="button" aria-expanded="false">?</button>
+    </div>
+    <div id="about" class="panel" hidden>
+      <h2>CYBERTOPIA</h2>
+      <p>An ambient city that grows itself from real AI news, once a day. You watch; it builds.</p>
+      <p><b>Satire.</b> Every company and person in the city is a fictional parody. Nothing here is endorsed by, affiliated with or a statement about any real entity. In-world lines are fiction; each one links to the real headline that inspired it via its <b>[SRC]</b> tag.</p>
+      <p>All art and sound are generated in code. <a href="https://github.com/MarceloGarciaHenryWinkler/Cybertopia/blob/main/CREDITS.md" target="_blank" rel="noopener">Credits</a> &middot; <a href="https://github.com/MarceloGarciaHenryWinkler/Cybertopia" target="_blank" rel="noopener">Source</a></p>
+    </div>
+    <div id="ticker" role="marquee" aria-label="City news ticker"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

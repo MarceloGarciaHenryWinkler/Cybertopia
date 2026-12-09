@@ -1,0 +1,32 @@
+[
+ {
+  "id": "filler-2026-12-09-0",
+  "date": "2026-12-09",
+  "type": "other",
+  "intensity": 1,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Night market opens early. Bootleg GPUs on every third table.",
+  "source": null
+ },
+ {
+  "id": "filler-2026-12-09-1",
+  "date": "2026-12-09",
+  "type": "other",
+  "intensity": 1,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "A holo-ad loops the same slogan 40,000 times. Still unconvinced.",
+  "source": null
+ },
+ {
+  "id": "filler-2026-12-09-2",
+  "date": "2026-12-09",
+  "type": "other",
+  "intensity": 1,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Acid rain advisory extended over the lower sectors. Umbrellas up.",
+  "source": null
+ }
+]

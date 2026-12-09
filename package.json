@@ -1,0 +1,30 @@
+{
+  "name": "cybertopia",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Ambient cyberpunk idler that grows itself from real AI news. Satire.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "tick": "tsx scripts/tick.ts",
+    "tick:mock": "tsx scripts/tick.ts --fixtures --mock --force --out .fixture-data",
+    "genesis": "tsx scripts/genesis.ts",
+    "demo": "tsx scripts/demo.ts",
+    "test": "tsx scripts/selftest.ts"
+  },
+  "dependencies": {
+    "pixi.js": "^8.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "fast-xml-parser": "^5.12.1",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.2",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}
