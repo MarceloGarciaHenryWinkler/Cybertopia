@@ -1,0 +1,9 @@
+{
+  "$comment": "History replay source: the public Hacker News archive (hn.algolia.com, free, no key). HN skews technical; that bias is visible here and editable. Only title, link, date and 'Hacker News' as source are stored.",
+  "start": "2022-11-30",
+  "query": "ai openai chatgpt gpt llm anthropic claude gemini deepmind nvidia llama mistral deepseek copilot grok agi",
+  "minPoints": 200,
+  "perDay": 3,
+  "classifyBatch": 120,
+  "pauseBetweenCallsMs": 4500
+}

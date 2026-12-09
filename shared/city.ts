@@ -1,15 +1,5 @@
-// Deterministic world rules: (state, events, day) -> new state.
-// Pure functions so the tick and tests produce identical cities from identical input.
-import {
-  CITY_WIDTH,
-  MAX_BUILDING_H,
-  type Building,
-  type BuildingStyle,
-  type CityEvent,
-  type CityMetrics,
-  type CityState,
-  type RegistryEntity
-} from './types';
+// Deterministic world rules. Buildings = events (see districts.ts); this file only evolves atmosphere.
+import type { BuildingRecord, CityEvent, CityMetrics, CityState } from './types';
 
 export function hashStr(s: string): number {
   let h = 2166136261;
@@ -32,161 +22,75 @@ export function rng(seed: number): () => number {
 }
 
 const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v));
-const addDays = (iso: string, n: number) => {
-  const d = new Date(iso + 'T00:00:00Z');
-  d.setUTCDate(d.getUTCDate() + n);
-  return d.toISOString().slice(0, 10);
-};
-
-export const MAX_BUILDINGS = 96;
-
-const SLOGANS = [
-  'THINK LESS',
-  'NOW WITH MORE PARAMETERS',
-  'TRUST THE WEIGHTS',
-  'YOUR DATA, OUR FUTURE',
-  'ALIGNED* (*TERMS APPLY)',
-  'SCALE IS ALL YOU NEED',
-  'AGI NEXT QUARTER',
-  'BENCHMARKS DONT LIE',
-  'MORE GPUS MORE GLORY',
-  'SAFETY FIRST(ISH)'
-];
 
 export function seedCity(day: string): CityState {
-  const r = rng(hashStr('cybertopia-genesis'));
-  const buildings: Building[] = [];
-  // Genesis: a low sprawl of tenements and civic blocks. Corporations grow from news.
-  for (let i = 0; i < 28; i++) {
-    const w = 10 + Math.floor(r() * 14);
-    buildings.push({
-      id: `g${i}`,
-      owner: null,
-      style: r() < 0.2 ? 'civic' : 'tenement',
-      x: Math.floor(r() * (CITY_WIDTH - w)),
-      w,
-      h: 14 + Math.floor(r() * 26),
-      seed: Math.floor(r() * 1e9),
-      born: day,
-      lit: 0.35 + r() * 0.4,
-      glitchUntil: null,
-      ad: null
-    });
-  }
   return {
-    version: 1,
+    version: 2,
     name: 'Cybertopia',
     day: 0,
+    since: day,
     updatedAt: day + 'T00:00:00Z',
     metrics: { compute: 20, capital: 20, hype: 20, regulation: 20, tension: 20, safety: 10 },
     drones: 2,
     skycars: 4,
-    smog: 0.2,
-    buildings
+    smog: 0.2
   };
 }
 
-/** Company that "owns" an event: first company entity, else a person's org. */
-export function eventOwner(ev: CityEvent, reg: Map<string, RegistryEntity>): RegistryEntity | null {
-  for (const id of ev.entities) {
-    const e = reg.get(id);
-    if (e && e.kind !== 'person' && e.kind !== 'product' && e.kind !== 'state') return e;
-  }
-  for (const id of ev.entities) {
-    const e = reg.get(id);
-    if ((e?.kind === 'person' || e?.kind === 'product') && e.org && reg.get(e.org)) return reg.get(e.org)!;
-  }
-  return null;
-}
+/** Impact 1..10. Prefer the classifier's score; fall back to intensity. */
+export const impactOf = (ev: CityEvent) => clamp(Math.round(ev.impact ?? ev.intensity * 3), 1, 10);
 
-function spawn(
-  s: CityState,
-  r: () => number,
-  day: string,
-  owner: RegistryEntity | null,
-  style: BuildingStyle,
-  h: number,
-  w: number
-): Building {
-  const b: Building = {
-    id: `b${s.day}-${s.buildings.length}-${Math.floor(r() * 1e6)}`,
-    owner: owner?.id ?? null,
-    style,
-    x: Math.floor(r() * (CITY_WIDTH - w)),
-    w,
-    h: clamp(Math.round(h), 8, MAX_BUILDING_H),
-    seed: Math.floor(r() * 1e9),
-    born: day,
-    lit: 0.6 + r() * 0.35,
-    glitchUntil: null,
-    ad: owner && r() < 0.6 ? `${owner.parody.toUpperCase()}: ${SLOGANS[Math.floor(r() * SLOGANS.length)]}` : null
+export function toRecord(ev: CityEvent): BuildingRecord | null {
+  if (!ev.source) return null;
+  return {
+    i: ev.id,
+    d: ev.date,
+    t: ev.type,
+    m: impactOf(ev),
+    e: ev.entities,
+    b: ev.blurb,
+    u: ev.source.link,
+    h: ev.source.headline,
+    n: ev.source.name
   };
-  s.buildings.push(b);
-  return b;
 }
-
-const owned = (s: CityState, id: string) => s.buildings.filter((b) => b.owner === id);
-const tallest = (bs: Building[]) => bs.reduce<Building | null>((a, b) => (!a || b.h > a.h ? b : a), null);
 
 function bump(m: CityMetrics, k: keyof CityMetrics, d: number) {
   m[k] = clamp(m[k] + d, 0, 100);
 }
 
-export function applyEvent(s: CityState, ev: CityEvent, reg: Map<string, RegistryEntity>, day: string, r: () => number) {
+export function applyEvent(s: CityState, ev: CityEvent) {
   const i = ev.intensity;
-  const owner = eventOwner(ev, reg);
-  const style: BuildingStyle = owner?.style ?? 'block';
   const m = s.metrics;
   switch (ev.type) {
-    case 'model_release': {
-      bump(m, 'hype', 4 * i);
-      if (!owner) break;
-      const t = tallest(owned(s, owner.id));
-      if (t) {
-        t.h = clamp(t.h + 8 * i, 8, MAX_BUILDING_H);
-        t.lit = clamp(t.lit + 0.1, 0, 1);
-        t.ad = `${owner.parody.toUpperCase()}: ${SLOGANS[Math.floor(r() * SLOGANS.length)]}`;
-      } else spawn(s, r, day, owner, style, 40 + 14 * i, 14 + Math.floor(r() * 8));
+    case 'model_release':
+      bump(m, 'hype', 3 * i);
       break;
-    }
     case 'funding':
-      bump(m, 'capital', 5 * i);
-      spawn(s, r, day, owner, style, 30 + 15 * i + r() * 10, 12 + Math.floor(r() * 10));
+      bump(m, 'capital', 4 * i);
       break;
     case 'compute':
-      bump(m, 'compute', 5 * i);
-      spawn(s, r, day, owner ?? reg.get('envydia') ?? null, 'datacenter', 14 + 6 * i, 26 + Math.floor(r() * 18));
+      bump(m, 'compute', 4 * i);
       break;
     case 'regulation':
-      bump(m, 'regulation', 5 * i);
-      bump(m, 'hype', -2 * i);
-      s.drones = clamp(s.drones + i, 0, 24);
-      if (r() < 0.5) spawn(s, r, day, null, 'civic', 20 + 6 * i, 14);
-      break;
-    case 'geopolitics':
-      bump(m, 'tension', 5 * i);
-      s.smog = clamp(s.smog + 0.05 * i, 0, 1);
+      bump(m, 'regulation', 4 * i);
+      bump(m, 'hype', -i);
       s.drones = clamp(s.drones + 1, 0, 24);
       break;
-    case 'safety_incident': {
-      bump(m, 'safety', 6 * i);
-      const until = addDays(day, 1 + i);
-      const targets = owner ? owned(s, owner.id) : [s.buildings[Math.floor(r() * s.buildings.length)]];
-      for (const b of targets) if (b) b.glitchUntil = until;
+    case 'geopolitics':
+      bump(m, 'tension', 4 * i);
+      s.smog = clamp(s.smog + 0.04 * i, 0, 1);
+      s.drones = clamp(s.drones + 1, 0, 24);
       break;
-    }
+    case 'safety_incident':
+      bump(m, 'safety', 5 * i);
+      break;
     case 'layoffs':
-      // Lights go out. No jokes at workers' expense: the city just gets darker.
-      if (owner) for (const b of owned(s, owner.id)) b.lit = clamp(b.lit - 0.1 * i, 0.12, 1);
-      else for (const b of s.buildings) b.lit = clamp(b.lit - 0.02 * i, 0.12, 1);
+      bump(m, 'capital', i);
       break;
     case 'market':
-      bump(m, 'hype', 3 * i * ev.sentiment);
-      bump(m, 'capital', 3 * i * ev.sentiment);
-      if (owner && ev.sentiment !== 0) {
-        const t = tallest(owned(s, owner.id));
-        if (t) t.h = clamp(t.h + 3 * i * ev.sentiment, 8, MAX_BUILDING_H);
-      }
+      bump(m, 'hype', 2 * i * ev.sentiment);
+      bump(m, 'capital', 2 * i * ev.sentiment);
       break;
     case 'other':
       s.skycars = clamp(s.skycars + 1, 0, 30);
@@ -195,25 +99,15 @@ export function applyEvent(s: CityState, ev: CityEvent, reg: Map<string, Registr
 }
 
 /** Slow drift back to baseline so the city breathes on quiet days. */
-export function decay(s: CityState, day: string) {
+export function decay(s: CityState) {
   const m = s.metrics;
   for (const k of Object.keys(m) as (keyof CityMetrics)[]) {
     const base = k === 'safety' ? 10 : 20;
-    m[k] = Math.round((m[k] + (base - m[k]) * 0.08) * 10) / 10;
+    m[k] = Math.round((m[k] + (base - m[k]) * 0.06) * 10) / 10;
   }
-  s.smog = Math.round((s.smog + (0.2 - s.smog) * 0.1) * 1000) / 1000;
+  s.smog = Math.round((s.smog + (0.2 - s.smog) * 0.08) * 1000) / 1000;
   if (s.drones > 2 && m.regulation < 40) s.drones -= 1;
-  for (const b of s.buildings) {
-    b.lit = Math.round(clamp(b.lit + (0.75 - b.lit) * 0.05, 0, 1) * 1000) / 1000;
-    if (b.glitchUntil && b.glitchUntil < day) b.glitchUntil = null;
-  }
-  // Overcrowding: the oldest small unowned blocks get demolished first.
-  while (s.buildings.length > MAX_BUILDINGS) {
-    const victims = s.buildings.filter((b) => !b.owner);
-    const pool = victims.length ? victims : s.buildings;
-    const v = pool.reduce((a, b) => (b.h < a.h ? b : a));
-    s.buildings.splice(s.buildings.indexOf(v), 1);
-  }
+  s.skycars = Math.round(s.skycars + (4 + m.hype / 6 - s.skycars) * 0.1);
 }
 
 const FILLER = [
@@ -229,35 +123,24 @@ const FILLER = [
 
 export function fillerEvents(day: string, count: number): CityEvent[] {
   const r = rng(hashStr('filler-' + day));
-  const out: CityEvent[] = [];
-  for (let i = 0; i < count; i++) {
-    out.push({
-      id: `filler-${day}-${i}`,
-      date: day,
-      type: 'other',
-      intensity: 1,
-      sentiment: 0,
-      entities: [],
-      blurb: FILLER[Math.floor(r() * FILLER.length)],
-      source: null
-    });
-  }
-  return out;
+  return Array.from({ length: count }, (_, i) => ({
+    id: `filler-${day}-${i}`,
+    date: day,
+    type: 'other' as const,
+    intensity: 1 as const,
+    impact: 1,
+    sentiment: 0 as const,
+    entities: [],
+    blurb: FILLER[Math.floor(r() * FILLER.length)],
+    source: null
+  }));
 }
 
-export function advanceCity(
-  prev: CityState,
-  events: CityEvent[],
-  registry: RegistryEntity[],
-  day: string,
-  nowIso: string
-): CityState {
+export function advanceCity(prev: CityState, events: CityEvent[], nowIso: string): CityState {
   const s: CityState = structuredClone(prev);
-  const reg = new Map(registry.map((e) => [e.id, e]));
-  const r = rng(hashStr('tick-' + day));
   s.day += 1;
   s.updatedAt = nowIso;
-  for (const ev of events) applyEvent(s, ev, reg, day, r);
-  decay(s, day);
+  for (const ev of events) applyEvent(s, ev);
+  decay(s);
   return s;
 }

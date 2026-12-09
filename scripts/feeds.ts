@@ -21,6 +21,7 @@ export interface RawItem {
   published: string; // ISO
   sourceId: string;
   sourceName: string;
+  score?: number; // community votes (HN points) when known
 }
 
 const parser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '@', textNodeName: '#text' });
