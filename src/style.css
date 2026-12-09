@@ -1,3 +1,4 @@
+[hidden] { display: none !important; }
 :root {
   --neon: #ff3fa4;
   --cyan: #36f2c4;
@@ -60,3 +61,12 @@ html, body { margin: 0; height: 100%; background: var(--bg); overflow: hidden; c
   #crt { animation: none; }
 }
 @media (max-width: 520px) { #hud { font-size: 9px; } }
+
+#tip { max-width: min(320px, calc(100vw - 12px)); white-space: normal; pointer-events: auto; z-index: 8; }
+#tip .tip-head { font-weight: bold; margin-bottom: 3px; letter-spacing: .5px; }
+#tip a { color: var(--amber); }
+#replay-bar { position: fixed; z-index: 7; left: 50%; bottom: 48px; transform: translateX(-50%); display: flex; gap: 6px; }
+#replay-bar button { font: 11px var(--mono); color: var(--cyan); background: rgba(5,2,12,.75); border: 1px solid rgba(54,242,196,.5); padding: 5px 8px; cursor: pointer; }
+#headline { position: fixed; z-index: 6; left: 50%; top: 18%; transform: translateX(-50%); max-width: min(560px, 90vw); text-align: center;
+  font-size: 13px; color: #fff; text-shadow: 0 0 8px var(--neon); pointer-events: none; transition: opacity .6s; }
+#headline small { display: block; color: var(--amber); text-shadow: 0 0 6px var(--amber); margin-bottom: 4px; letter-spacing: 1px; }

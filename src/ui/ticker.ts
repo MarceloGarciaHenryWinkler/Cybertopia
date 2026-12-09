@@ -1,6 +1,6 @@
 import type { CityEvent, EventType } from '../../shared/types';
 
-const TAG: Record<EventType, string> = {
+export const TAG: Record<EventType, string> = {
   model_release: 'MODEL',
   funding: 'MONEY',
   compute: 'COMPUTE',

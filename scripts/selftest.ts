@@ -6,7 +6,9 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { makeParodizer } from '../shared/parody';
 import { similar } from './feeds';
-import type { CityEvent, CityState, RegistryEntity } from '../shared/types';
+import type { BuildingRecord, CityEvent, CityState, RegistryEntity } from '../shared/types';
+import { layoutCity } from '../src/render/layout';
+import { districtOf } from '../shared/districts';
 
 const { entities } = JSON.parse(readFileSync('config/parody-registry.json', 'utf8')) as { entities: RegistryEntity[] };
 const p = makeParodizer(entities);
@@ -34,7 +36,9 @@ const events = JSON.parse(readFileSync(join(out, 'events.json'), 'utf8')) as Cit
 assert.equal(city.day, 1);
 assert.equal(events.length, 8, 'near-duplicate fixture should be deduped (9 -> 8)');
 for (const ev of events) assert.deepEqual(p.leaks(ev.blurb), [], `real name leaked: ${ev.blurb}`);
-assert.ok(city.buildings.some((b) => b.owner === 'misanthropic'), 'funding should spawn a tower');
+const bl = JSON.parse(readFileSync(join(out, 'buildings.json'), 'utf8')) as BuildingRecord[];
+assert.equal(bl.length, 8, 'one building per sourced event');
+assert.ok(bl.every((b) => b.m >= 1 && b.m <= 10 && b.u.startsWith('https://')));
 // idempotent per day
 execFileSync('npx', ['tsx', 'scripts/tick.ts', '--fixtures', '--mock', '--out', out], { stdio: 'pipe' });
 assert.equal((JSON.parse(readFileSync(join(out, 'city.json'), 'utf8')) as CityState).day, 1);
@@ -47,6 +51,18 @@ const bev = JSON.parse(readFileSync(join(bf, 'events.json'), 'utf8')) as CityEve
 assert.equal(bcity.day, 5);
 assert.equal(bev.length, 8, `backfill events: ${bev.map((e) => e.source?.headline).join(' | ')}`);
 for (const ev of bev) assert.deepEqual(p.leaks(ev.blurb), [], `real name leaked: ${ev.blurb}`);
-const hist = JSON.parse(readFileSync(join(bf, 'history', 'index.json'), 'utf8'));
-assert.equal(hist.months.length, 1);
+const bb = JSON.parse(readFileSync(join(bf, 'buildings.json'), 'utf8')) as BuildingRecord[];
+assert.equal(bb.length, 8);
+assert.ok(bb.some((b) => b.m >= 4), 'HN points should lift impact');
+
+// districts + layout
+const regMap = new Map(entities.map((e) => [e.id, e]));
+assert.equal(districtOf(['x-chadgpt'], 'model_release', regMap), 'closedai');
+assert.equal(districtOf(['p-amodei'], 'funding', regMap), 'misanthropic');
+assert.equal(districtOf(['g-eu'], 'regulation', regMap), 'civic');
+assert.equal(districtOf(['teasmc'], 'compute', regMap), 'compute');
+assert.equal(districtOf([], 'other', regMap), 'sprawl');
+const lay = layoutCity(bb, entities);
+assert.equal(lay.all.length, bb.length, 'every event gets exactly one building');
+for (const d of lay.districts) for (let i = 1; i < d.buildings.length; i++) assert.ok(d.buildings[i].rec.d >= d.buildings[i - 1].rec.d, 'date order within district');
 console.log('selftest OK');

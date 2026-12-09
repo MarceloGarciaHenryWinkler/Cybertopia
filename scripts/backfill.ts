@@ -1,5 +1,5 @@
-// Replays history: rebuilds the city day by day from `start` (ChatGPT's launch) to yesterday,
-// using real dated headlines from the Hacker News archive, then re-applies any live ticks on top.
+// Replays history: one building per real headline from `start` (ChatGPT's launch) to yesterday,
+// from the Hacker News archive, then keeps any live ticks on top.
 //   tsx scripts/backfill.ts                 HN + Gemini (if GEMINI_API_KEY), writes public/data
 //   --mock                                  keyword classifier only
 //   --hn-file F                             read HN hits from a JSON file instead of the network
@@ -7,9 +7,9 @@
 //   --out DIR                               write elsewhere (tests)
 import { existsSync } from 'node:fs';
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
-import { advanceCity, hashStr, seedCity } from '../shared/city';
+import { advanceCity, hashStr, seedCity, toRecord } from '../shared/city';
 import { makeParodizer } from '../shared/parody';
-import type { CityEvent, CityState, RegistryEntity } from '../shared/types';
+import type { BuildingRecord, CityEvent, CityState, RegistryEntity } from '../shared/types';
 import { geminiClassify, heuristicClassify, type Classified } from './classify';
 import { canonicalLink, dedupe, type RawItem, type SourcesConfig } from './feeds';
 import { hnWeek, topPerDay, type HnHit } from './hn';
@@ -106,38 +106,30 @@ async function main() {
   const byDay = new Map<string, CityEvent[]>();
   for (const e of events) (byDay.get(e.date) ?? byDay.set(e.date, []).get(e.date)!).push(e);
 
-  // 4. Replay day by day. Monthly snapshots let a future time-lapse scrub through history.
-  await rm(`${OUT}/history`, { recursive: true, force: true });
-  await mkdir(`${OUT}/history`, { recursive: true });
+  // 4. Atmosphere replay day by day (buildings are the events themselves).
   await mkdir(STATE_DIR, { recursive: true });
+  await rm(`${OUT}/history`, { recursive: true, force: true }); // superseded by buildings.json
   let city: CityState = seedCity(from);
-  const index: { month: string; day: number; events: number; buildings: number; metrics: CityState['metrics'] }[] = [];
-  let monthEvents: CityEvent[] = [];
-  const flushMonth = async (month: string) => {
-    await writeJson(`${OUT}/history/${month}.json`, { month, events: monthEvents, snapshot: city });
-    index.push({ month, day: city.day, events: monthEvents.length, buildings: city.buildings.length, metrics: city.metrics });
-    monthEvents = [];
-  };
-  for (const d of days) {
-    const evs = byDay.get(d) ?? [];
-    city = advanceCity(city, evs, registry, d, `${d}T06:17:00Z`);
-    monthEvents.push(...evs);
-    if (d === to || dayAdd(d, 1).slice(0, 7) !== d.slice(0, 7)) await flushMonth(d.slice(0, 7));
-  }
-  await writeJson(`${OUT}/history/index.json`, { from, to, source: 'Hacker News (hn.algolia.com)', months: index });
+  for (const d of days) city = advanceCity(city, byDay.get(d) ?? [], `${d}T06:17:00Z`);
 
-  // 5. Re-apply live ticks that happened after the backfill window, in order.
+  // 5. Keep live ticks after the window: re-apply their atmosphere and keep their buildings.
   const live = (await readJson<CityEvent[]>(`${OUT}/events.json`, [])).filter((e) => e.date > to);
   const liveDays = [...new Set(live.map((e) => e.date))].sort();
-  for (const d of liveDays) city = advanceCity(city, live.filter((e) => e.date === d), registry, d, `${d}T06:17:00Z`);
+  for (const d of liveDays) city = advanceCity(city, live.filter((e) => e.date === d), `${d}T06:17:00Z`);
   city.updatedAt = new Date().toISOString();
+  const oldBuildings = await readJson<BuildingRecord[]>(`${OUT}/buildings.json`, []);
+  const liveRecords = oldBuildings.filter((b) => b.d > to);
+  const records = [...events.map(toRecord).filter((b): b is BuildingRecord => !!b), ...liveRecords];
+  const seenIds = new Set<string>();
+  const unique = records.filter((b) => !seenIds.has(b.i) && seenIds.add(b.i));
 
   // 6. Write.
   await writeJson(`${OUT}/city.json`, city);
+  await writeJson(`${OUT}/buildings.json`, unique);
   await writeJson(`${OUT}/events.json`, [...live, ...events.slice().reverse()].slice(0, KEEP_EVENTS));
   const seenFile = await readJson<{ links: string[] }>(`${STATE_DIR}/seen.json`, { links: [] });
   await writeJson(`${STATE_DIR}/seen.json`, { links: [...new Set([...seenFile.links, ...events.map((e) => e.source!.link)])].slice(0, 12000) });
-  console.log(`Done: city day ${city.day}, ${city.buildings.length} buildings, ${events.length} historical events, ${index.length} months.`);
+  console.log(`Done: ${unique.length} buildings, city day ${city.day}.`);
 }
 
 main().catch((e) => {

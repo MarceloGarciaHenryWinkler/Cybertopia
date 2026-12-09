@@ -21,20 +21,24 @@ export function ago(iso: string): string {
   return `${Math.round(s / 86400)}d ago`;
 }
 
-export function renderHud(el: HTMLElement, city: CityState) {
+export function renderHud(el: HTMLElement, city: CityState, buildings: number, replayDate?: string) {
   const rows = LABELS.map(([k, l]) => `<div><span>${l.padEnd(10, ' ')}</span>${bar(city.metrics[k])}</div>`).join('');
   el.innerHTML = `<div class="hud-title">${city.name.toUpperCase()} // DAY ${city.day}</div>
-<div class="hud-sub">${city.day > 60 ? `YEAR ${Math.floor(city.day / 365) + 1} OF THE BOOM // ` : ''}LAST TICK ${ago(city.updatedAt)} // ${city.buildings.length} STRUCTURES</div>${rows}`;
+<div class="hud-sub">${replayDate ? `REPLAYING HISTORY // ${replayDate}` : `${yearLine(city)}LAST TICK ${ago(city.updatedAt)}`} // ${buildings} STRUCTURES</div>${rows}`;
+}
+
+function yearLine(city: CityState): string {
+  const days = Math.floor((Date.now() - Date.parse(city.since + 'T00:00:00Z')) / 86400_000);
+  return days > 60 ? `YEAR ${Math.floor(days / 365) + 1} OF THE BOOM // ` : '';
 }
 
 /** Offline progress: what changed since this browser last looked. */
-export function awayReport(city: CityState): string | null {
+export function awayReport(city: CityState, buildings: number): { text: string | null; firstVisit: boolean } {
   const key = 'cybertopia:lastSeen';
-  const floors = city.buildings.reduce((a, b) => a + Math.floor(b.h / 4), 0);
-  const prev = JSON.parse(localStorage.getItem(key) ?? 'null') as { day: number; floors: number; at: string } | null;
-  localStorage.setItem(key, JSON.stringify({ day: city.day, floors, at: new Date().toISOString() }));
-  if (!prev || prev.day >= city.day) return null;
-  const ticks = city.day - prev.day;
-  const df = floors - prev.floors;
-  return `WHILE YOU WERE AWAY: ${ticks} TICK${ticks > 1 ? 'S' : ''} PASSED. SKYLINE ${df >= 0 ? '+' : ''}${df} FLOORS.`;
+  const prev = JSON.parse(localStorage.getItem(key) ?? 'null') as { day: number; buildings: number } | null;
+  localStorage.setItem(key, JSON.stringify({ day: city.day, buildings, at: new Date().toISOString() }));
+  if (!prev) return { text: null, firstVisit: true };
+  const nb = buildings - (prev.buildings ?? buildings);
+  if (nb <= 0) return { text: null, firstVisit: false };
+  return { text: `WHILE YOU WERE AWAY: ${nb} NEW BUILDING${nb > 1 ? 'S' : ''} WENT UP.`, firstVisit: false };
 }

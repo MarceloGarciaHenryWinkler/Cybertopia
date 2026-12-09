@@ -6,9 +6,9 @@
 //   tsx scripts/tick.ts --out DIR    write to DIR instead of public/data (state/ stays alongside)
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { advanceCity, fillerEvents, hashStr, seedCity } from '../shared/city';
+import { advanceCity, fillerEvents, hashStr, seedCity, toRecord } from '../shared/city';
 import { makeParodizer } from '../shared/parody';
-import type { CityEvent, CityState, RegistryEntity } from '../shared/types';
+import type { BuildingRecord, CityEvent, CityState, RegistryEntity } from '../shared/types';
 import { canonicalLink, dedupe, loadFeed, type RawItem, type SourcesConfig } from './feeds';
 import { geminiClassify, heuristicClassify, type Classified } from './classify';
 
@@ -36,7 +36,13 @@ async function main() {
 
   await mkdir(`${OUT}/ticks`, { recursive: true });
   await mkdir(STATE_DIR, { recursive: true });
-  const city = await readJson<CityState>(`${OUT}/city.json`, seedCity(day));
+  const loaded = await readJson<CityState | null>(`${OUT}/city.json`, null);
+  const city: CityState = loaded?.version === 2 ? loaded : { ...seedCity(day), day: loaded?.day ?? 0, updatedAt: loaded?.updatedAt ?? day };
+  // v1 -> v2 migration: seed the building archive from past sourced events.
+  const buildings = await readJson<BuildingRecord[]>(
+    `${OUT}/buildings.json`,
+    (await readJson<CityEvent[]>(`${OUT}/events.json`, [])).map(toRecord).filter((b): b is BuildingRecord => !!b).reverse()
+  );
   const events = await readJson<CityEvent[]>(`${OUT}/events.json`, []);
   const seen = await readJson<{ links: string[] }>(`${STATE_DIR}/seen.json`, { links: [] });
 
@@ -94,14 +100,17 @@ async function main() {
   if (newEvents.length < MIN_EVENTS) newEvents.push(...fillerEvents(day, MIN_EVENTS - newEvents.length));
 
   // 5. Advance the city and write static files.
-  const next = advanceCity(city, newEvents, registry, day, now.toISOString());
+  const next = advanceCity(city, newEvents, now.toISOString());
+  const known = new Set(buildings.map((b) => b.i));
+  const added = newEvents.map(toRecord).filter((b): b is BuildingRecord => !!b && !known.has(b.i));
   await writeJson(`${OUT}/city.json`, next);
+  await writeFile(`${OUT}/buildings.json`, JSON.stringify([...buildings, ...added]) + '\n');
   await writeJson(`${OUT}/events.json`, [...newEvents, ...events].slice(0, KEEP_EVENTS));
   await writeJson(`${OUT}/ticks/${day}.json`, { day, cityDay: next.day, classifier, events: newEvents });
   await writeJson(`${STATE_DIR}/seen.json`, {
     links: [...items.map((i) => canonicalLink(i.link)), ...seen.links].slice(0, KEEP_SEEN)
   });
-  console.log(`Tick ${next.day} (${day}): ${newEvents.length} events via ${classifier}, ${next.buildings.length} buildings.`);
+  console.log(`Tick ${next.day} (${day}): ${newEvents.length} events via ${classifier}, ${buildings.length + added.length} buildings.`);
 }
 
 main().catch((e) => {

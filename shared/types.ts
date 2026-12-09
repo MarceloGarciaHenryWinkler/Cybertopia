@@ -1,4 +1,4 @@
-// Shared between the tick script (Node) and the client (browser).
+// Shared between the tick scripts (Node) and the client (browser).
 
 export const EVENT_TYPES = [
   'model_release',
@@ -13,15 +13,12 @@ export const EVENT_TYPES = [
 ] as const;
 export type EventType = (typeof EVENT_TYPES)[number];
 
-export type BuildingStyle = 'spire' | 'monolith' | 'block' | 'datacenter' | 'civic' | 'tenement';
-
 export interface RegistryEntity {
   id: string;
   parody: string;
   kind: 'lab' | 'chips' | 'bigtech' | 'platform' | 'product' | 'person' | 'state';
   faction: string;
   color?: string;
-  style?: BuildingStyle;
   org?: string;
   match: string[];
 }
@@ -29,27 +26,27 @@ export interface RegistryEntity {
 /** One real headline, mapped into the fiction. Never stores article text. */
 export interface CityEvent {
   id: string;
-  date: string; // ISO day of the tick
+  date: string; // ISO day
   type: EventType;
   intensity: 1 | 2 | 3;
-  sentiment: -1 | 0 | 1; // mostly for market moves
+  impact?: number; // 1..10, how big a deal. Drives building size.
+  sentiment: -1 | 0 | 1;
   entities: string[]; // registry ids
   blurb: string; // in-world text, parody names only
   source: { headline: string; link: string; published: string; name: string } | null; // null = filler
 }
 
-export interface Building {
-  id: string;
-  owner: string | null; // registry id, null = civic/tenement
-  style: BuildingStyle;
-  x: number; // slot in city units, 0..CITY_WIDTH
-  w: number;
-  h: number;
-  seed: number;
-  born: string;
-  lit: number; // 0..1 fraction of windows lit
-  glitchUntil: string | null; // ISO day
-  ad: string | null; // holo-ad text (parody brand)
+/** Compact archive row: one per sourced event = one building. Stored in public/data/buildings.json. */
+export interface BuildingRecord {
+  i: string; // event id
+  d: string; // date
+  t: EventType;
+  m: number; // impact 1..10
+  e: string[]; // registry ids
+  b: string; // in-world blurb
+  u: string; // source link
+  h: string; // real headline (shown only as the source label)
+  n: string; // source name
 }
 
 export interface CityMetrics {
@@ -58,22 +55,18 @@ export interface CityMetrics {
   hype: number;
   regulation: number;
   tension: number;
-  safety: number; // higher = more incidents recently
+  safety: number;
 }
 
+/** Atmosphere only. The buildings themselves are the event archive. */
 export interface CityState {
-  version: 1;
+  version: 2;
   name: string;
   day: number;
-  updatedAt: string; // ISO timestamp of last tick
+  since: string; // first day of history
+  updatedAt: string;
   metrics: CityMetrics;
   drones: number;
   skycars: number;
   smog: number; // 0..1
-  /** Decaying prominence per registry company id. Drives skyline heights. */
-  influence?: Record<string, number>;
-  buildings: Building[];
 }
-
-export const CITY_WIDTH = 640;
-export const MAX_BUILDING_H = 150;

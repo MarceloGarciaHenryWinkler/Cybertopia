@@ -52,7 +52,8 @@ export function topPerDay(hits: HnHit[], perDay: number): Map<string, RawItem[]>
           link: h.url!,
           published: h.created_at,
           sourceId: 'hn',
-          sourceName: 'Hacker News'
+          sourceName: 'Hacker News',
+          score: h.points
         }))
     );
   }
