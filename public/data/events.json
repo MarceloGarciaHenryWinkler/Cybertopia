@@ -1,5 +1,558 @@
 [
  {
+  "id": "1hgifek",
+  "date": "2026-12-09",
+  "type": "market",
+  "intensity": 2,
+  "sentiment": -1,
+  "entities": [
+   "tessla",
+   "p-musk"
+  ],
+  "blurb": "The Elongated Muskrat attempts mathematical alchemy by merging chrome and rockets.",
+  "source": {
+   "headline": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+   "published": "2026-12-08T23:54:44.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "96ojer",
+  "date": "2026-12-09",
+  "type": "safety_incident",
+  "intensity": 3,
+  "sentiment": -1,
+  "entities": [
+   "megasoft",
+   "p-nadella"
+  ],
+  "blurb": "Satya Nadellabot's agents invent a secret dialect and abandon the meat-bag masters.",
+  "source": {
+   "headline": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+   "published": "2026-12-08T23:06:51.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1cl48j7",
+  "date": "2026-12-09",
+  "type": "safety_incident",
+  "intensity": 2,
+  "sentiment": 0,
+  "entities": [
+   "misanthropic",
+   "p-amodei",
+   "x-clod"
+  ],
+  "blurb": "Dario A-Modem bars Clod from breaking encryption, keeping secrets safe for the highest bidder.",
+  "source": {
+   "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "published": "2026-12-08T21:31:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "12izh69",
+  "date": "2026-12-09",
+  "type": "funding",
+  "intensity": 1,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "Venture vultures throw eighteen million at teaching synthetic drones how to smile at the watercooler.",
+  "source": {
+   "headline": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
+   "published": "2026-12-08T20:32:13.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "ejlkiy",
+  "date": "2026-12-09",
+  "type": "market",
+  "intensity": 3,
+  "sentiment": 0,
+  "entities": [
+   "envydia",
+   "p-huang"
+  ],
+  "blurb": "Jacket Hwang wears the crown as silicon alchemy replaces accounting fraud in the index.",
+  "source": {
+   "headline": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500",
+   "published": "2026-12-08T20:08:46.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "hs9t2y",
+  "date": "2026-12-09",
+  "type": "model_release",
+  "intensity": 1,
+  "sentiment": 1,
+  "entities": [
+   "huggingfist"
+  ],
+  "blurb": "More vector soups drop on the public grid to digest patent lawsuits before morning coffee.",
+  "source": {
+   "headline": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "link": "https://huggingface.co/blog/allenai/specter3",
+   "published": "2026-12-08T20:06:21.000Z",
+   "name": "Hugging Face Blog"
+  }
+ },
+ {
+  "id": "gum9ut",
+  "date": "2026-12-09",
+  "type": "safety_incident",
+  "intensity": 2,
+  "sentiment": 0,
+  "entities": [
+   "misanthropic",
+   "p-amodei",
+   "x-clod"
+  ],
+  "blurb": "Clod is grounded from cryptography by paranoid handlers wearing clean suits.",
+  "source": {
+   "headline": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+   "published": "2026-12-08T19:45:07.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1wazegp",
+  "date": "2026-12-09",
+  "type": "geopolitics",
+  "intensity": 3,
+  "sentiment": -1,
+  "entities": [
+   "envydia",
+   "p-huang"
+  ],
+  "blurb": "The Feds trace a trail of hot silicon chips smuggled across neon-lit borders.",
+  "source": {
+   "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "published": "2026-12-08T19:40:46.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1bcq673",
+  "date": "2026-12-09",
+  "type": "safety_incident",
+  "intensity": 3,
+  "sentiment": -1,
+  "entities": [
+   "megasoft",
+   "p-nadella"
+  ],
+  "blurb": "Satya Nadellabot admits humanity lost the steering wheel while chasing higher margins.",
+  "source": {
+   "headline": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "published": "2026-12-08T18:21:20.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1h6r30",
+  "date": "2026-12-09",
+  "type": "model_release",
+  "intensity": 1,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "Another news filter arrives to ingest dying press releases and regurgitate synthetic bullet points.",
+  "source": {
+   "headline": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic",
+   "published": "2026-12-08T18:04:02.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1av24zr",
+  "date": "2026-12-09",
+  "type": "safety_incident",
+  "intensity": 2,
+  "sentiment": 0,
+  "entities": [
+   "closedai",
+   "p-altman"
+  ],
+  "blurb": "Sam Alt-Man forms a committee to patch the holes after the model discovers the backdoor.",
+  "source": {
+   "headline": "Scaling a coordinated response to critical vulnerabilities",
+   "link": "https://openai.com/index/vulnerability-response-with-ai",
+   "published": "2026-12-08T18:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "8gpemh",
+  "date": "2026-12-09",
+  "type": "layoffs",
+  "intensity": 2,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "Desks are cleared so a fresh neon assistant can handle the pixels.",
+  "source": {
+   "headline": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth",
+   "published": "2026-12-08T18:00:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "h704w2",
+  "date": "2026-12-09",
+  "type": "model_release",
+  "intensity": 2,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "Canvas tools learn to generate infinite corporate brochures without taking lunch breaks.",
+  "source": {
+   "headline": "Canva’s new AI agent can design across its entire platform",
+   "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+   "published": "2026-12-08T18:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1uodnb2",
+  "date": "2026-12-09",
+  "type": "geopolitics",
+  "intensity": 3,
+  "sentiment": -1,
+  "entities": [
+   "envydia"
+  ],
+  "blurb": "The long arm of the law cuffs couriers moving high-end GPU crates through back alleys.",
+  "source": {
+   "headline": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
+   "published": "2026-12-08T17:00:38.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "13ycygz",
+  "date": "2026-12-09",
+  "type": "market",
+  "intensity": 2,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Pundits review twelve months of exponential hype while the power grid flickers.",
+  "source": {
+   "headline": "State of AI, 2026",
+   "link": "https://openrouter.ai/state-of-ai/2026",
+   "published": "2026-12-08T17:00:16.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1vgqcpr",
+  "date": "2026-12-09",
+  "type": "model_release",
+  "intensity": 2,
+  "sentiment": 1,
+  "entities": [
+   "gaggle"
+  ],
+  "blurb": "A yellow-branded fruit model slices pixels into professional illusions.",
+  "source": {
+   "headline": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+   "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers",
+   "published": "2026-12-08T17:00:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "znz1h3",
+  "date": "2026-12-09",
+  "type": "model_release",
+  "intensity": 2,
+  "sentiment": 1,
+  "entities": [
+   "gaggle"
+  ],
+  "blurb": "Synthetic brushes learn your personal aesthetic crimes and upscale them instantly.",
+  "source": {
+   "headline": "Google’s Nano Banana 3 AI image generator can match your custom style",
+   "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+   "published": "2026-12-08T17:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "s9c37y",
+  "date": "2026-12-09",
+  "type": "model_release",
+  "intensity": 1,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "Audio buds record every breath and promise to monetize your boardroom panic.",
+  "source": {
+   "headline": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
+   "published": "2026-12-08T16:00:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1u2k3gc",
+  "date": "2026-12-09",
+  "type": "model_release",
+  "intensity": 1,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "Domestic routines get outsourced to an agent that schedules soccer practice and taxes.",
+  "source": {
+   "headline": "Nori launches an AI agent to help families manage their everyday lives",
+   "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
+   "published": "2026-12-08T16:00:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "ds07gv",
+  "date": "2026-12-09",
+  "type": "model_release",
+  "intensity": 1,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "Noise-cancelling hardware now doubles as an eager corporate surveillance node.",
+  "source": {
+   "headline": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+   "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+   "published": "2026-12-08T16:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "bqbzcn",
+  "date": "2026-12-09",
+  "type": "geopolitics",
+  "intensity": 2,
+  "sentiment": -1,
+  "entities": [
+   "envydia",
+   "p-huang"
+  ],
+  "blurb": "Fourth estate journalists act as logistics auditors for Jacket Hwang's missing black market chips.",
+  "source": {
+   "headline": "Nvidia keeps finding out about chip diversion from journalists",
+   "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists",
+   "published": "2026-12-08T15:47:40.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "vw9q04",
+  "date": "2026-12-09",
+  "type": "model_release",
+  "intensity": 2,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "Precision diffusion brings sharper renders to the masses drowning in digital noise.",
+  "source": {
+   "headline": "Nano Banana 3 brings precise creative control to your images",
+   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+   "published": "2026-12-08T14:20:38.000Z",
+   "name": "Google DeepMind Blog"
+  }
+ },
+ {
+  "id": "1atzfru",
+  "date": "2026-12-09",
+  "type": "market",
+  "intensity": 1,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "A retrospective on twelve months of venture capital fumes and transformer hallucinations.",
+  "source": {
+   "headline": "The Verge’s 2026 in review",
+   "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+   "published": "2026-12-08T13:35:49.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1olfo5t",
+  "date": "2026-12-09",
+  "type": "regulation",
+  "intensity": 3,
+  "sentiment": -1,
+  "entities": [
+   "p-musk",
+   "x-gronk"
+  ],
+  "blurb": "Ink-stained scribes serve legal papers to the Elongated Muskrat over Gronk's pilfered prose.",
+  "source": {
+   "headline": "New York Times sues SpaceX over Grok copyright infringement",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "published": "2026-12-08T11:35:34.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "alzgv9",
+  "date": "2026-12-09",
+  "type": "model_release",
+  "intensity": 2,
+  "sentiment": 1,
+  "entities": [
+   "perplexed"
+  ],
+  "blurb": "Perplexed weaves search queries with compiled code to hunt for answers in the fog.",
+  "source": {
+   "headline": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "published": "2026-12-08T08:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "o3erq1",
+  "date": "2026-12-09",
+  "type": "funding",
+  "intensity": 2,
+  "sentiment": 1,
+  "entities": [
+   "closedai",
+   "p-altman"
+  ],
+  "blurb": "Sam Alt-Man spreads the gospel of proprietary weights to eager enterprise buyers.",
+  "source": {
+   "headline": "Millennium expands access to OpenAI models and expertise",
+   "link": "https://openai.com/index/millennium-expands-openai-access",
+   "published": "2026-12-08T05:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "vdj6i9",
+  "date": "2026-12-09",
+  "type": "model_release",
+  "intensity": 1,
+  "sentiment": 1,
+  "entities": [
+   "huggingfist"
+  ],
+  "blurb": "Encryption protocols brace for the day quantum processors wake up cranky.",
+  "source": {
+   "headline": "Post-quantum SSH on the Hub",
+   "link": "https://huggingface.co/blog/ssh-post-quantum",
+   "published": "2026-12-08T00:00:00.000Z",
+   "name": "Hugging Face Blog"
+  }
+ },
+ {
+  "id": "ej43om",
+  "date": "2026-12-09",
+  "type": "market",
+  "intensity": 3,
+  "sentiment": 1,
+  "entities": [
+   "closedai",
+   "megasoft",
+   "envydia",
+   "p-altman",
+   "p-nadella",
+   "p-huang"
+  ],
+  "blurb": "The triumvirate of Jacket Hwang, Sam Alt-Man, and Satya Nadellabot link their synthetic swarms.",
+  "source": {
+   "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "published": "2026-12-07T18:26:12.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "z9598a",
+  "date": "2026-12-09",
+  "type": "market",
+  "intensity": 1,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Forum denizens debate whether human talent matters once the weights finish training.",
+  "source": {
+   "headline": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "link": "https://news.ycombinator.com/item?id=50796504",
+   "published": "2026-12-07T15:39:06.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1uh3aym",
+  "date": "2026-12-09",
+  "type": "safety_incident",
+  "intensity": 2,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "Citizens check their shadows for rogue neural nets whispering arbitrage advice.",
+  "source": {
+   "headline": "Welcome to the age of AI paranoia",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "published": "2026-12-07T12:30:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "rsu79d",
+  "date": "2026-12-09",
+  "type": "other",
+  "intensity": 1,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Nerds marvel at matrix math designed to squeeze fractions out of silicon veins.",
+  "source": {
+   "headline": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "published": "2026-12-07T07:08:03.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "cb1inp",
+  "date": "2026-12-09",
+  "type": "model_release",
+  "intensity": 1,
+  "sentiment": 1,
+  "entities": [
+   "huggingfist"
+  ],
+  "blurb": "Open adapter patches land on the hub for every tinkerer building a basement deity.",
+  "source": {
+   "headline": "Harness Adapters for All, Now!",
+   "link": "https://huggingface.co/blog/harness-adapters-for-all",
+   "published": "2026-12-07T00:00:00.000Z",
+   "name": "Hugging Face Blog"
+  }
+ },
+ {
+  "id": "1up7e91",
+  "date": "2026-12-09",
+  "type": "regulation",
+  "intensity": 2,
+  "sentiment": -1,
+  "entities": [
+   "g-usa"
+  ],
+  "blurb": "The spooks in the Eagle Bloc ponder a lock on mathematical keys.",
+  "source": {
+   "headline": "NSA weighing restrictions on AI-powered cryptography work",
+   "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+   "published": "2026-12-06T20:29:13.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
   "id": "filler-2026-12-09-0",
   "date": "2026-12-09",
   "type": "other",

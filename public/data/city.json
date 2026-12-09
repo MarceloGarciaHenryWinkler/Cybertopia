@@ -1,19 +1,19 @@
 {
  "version": 1,
  "name": "Cybertopia",
- "day": 0,
- "updatedAt": "2026-12-09T01:15:58.852Z",
+ "day": 1,
+ "updatedAt": "2026-12-09T01:27:41.286Z",
  "metrics": {
   "compute": 20,
-  "capital": 20,
-  "hype": 20,
-  "regulation": 20,
-  "tension": 20,
-  "safety": 10
+  "capital": 36.6,
+  "hype": 76.1,
+  "regulation": 43,
+  "tension": 56.8,
+  "safety": 87.3
  },
- "drones": 2,
- "skycars": 4,
- "smog": 0.2,
+ "drones": 10,
+ "skycars": 5,
+ "smog": 0.56,
  "buildings": [
   {
    "id": "g0",
@@ -24,7 +24,7 @@
    "h": 39,
    "seed": 209563749,
    "born": "2026-12-09",
-   "lit": 0.7211234829388559,
+   "lit": 0.685,
    "glitchUntil": null,
    "ad": null
   },
@@ -37,7 +37,7 @@
    "h": 34,
    "seed": 683665527,
    "born": "2026-12-09",
-   "lit": 0.7389187833294273,
+   "lit": 0.701,
    "glitchUntil": null,
    "ad": null
   },
@@ -50,7 +50,7 @@
    "h": 19,
    "seed": 931200953,
    "born": "2026-12-09",
-   "lit": 0.4048848029226064,
+   "lit": 0.384,
    "glitchUntil": null,
    "ad": null
   },
@@ -63,7 +63,7 @@
    "h": 26,
    "seed": 866784086,
    "born": "2026-12-09",
-   "lit": 0.49788829246535893,
+   "lit": 0.472,
    "glitchUntil": null,
    "ad": null
   },
@@ -76,7 +76,7 @@
    "h": 36,
    "seed": 825014790,
    "born": "2026-12-09",
-   "lit": 0.6115355869755148,
+   "lit": 0.58,
    "glitchUntil": null,
    "ad": null
   },
@@ -89,7 +89,7 @@
    "h": 38,
    "seed": 224112330,
    "born": "2026-12-09",
-   "lit": 0.36822026157751675,
+   "lit": 0.349,
    "glitchUntil": null,
    "ad": null
   },
@@ -102,7 +102,7 @@
    "h": 18,
    "seed": 806431910,
    "born": "2026-12-09",
-   "lit": 0.6424088231287897,
+   "lit": 0.61,
    "glitchUntil": null,
    "ad": null
   },
@@ -115,7 +115,7 @@
    "h": 39,
    "seed": 678334725,
    "born": "2026-12-09",
-   "lit": 0.4658672106452286,
+   "lit": 0.442,
    "glitchUntil": null,
    "ad": null
   },
@@ -128,7 +128,7 @@
    "h": 38,
    "seed": 683208135,
    "born": "2026-12-09",
-   "lit": 0.691531543713063,
+   "lit": 0.656,
    "glitchUntil": null,
    "ad": null
   },
@@ -141,7 +141,7 @@
    "h": 34,
    "seed": 664207911,
    "born": "2026-12-09",
-   "lit": 0.674943171441555,
+   "lit": 0.641,
    "glitchUntil": null,
    "ad": null
   },
@@ -154,7 +154,7 @@
    "h": 16,
    "seed": 433977149,
    "born": "2026-12-09",
-   "lit": 0.42839439744129776,
+   "lit": 0.406,
    "glitchUntil": null,
    "ad": null
   },
@@ -167,7 +167,7 @@
    "h": 20,
    "seed": 80298370,
    "born": "2026-12-09",
-   "lit": 0.4599348925985396,
+   "lit": 0.436,
    "glitchUntil": null,
    "ad": null
   },
@@ -180,7 +180,7 @@
    "h": 37,
    "seed": 18665201,
    "born": "2026-12-09",
-   "lit": 0.5637531965970993,
+   "lit": 0.535,
    "glitchUntil": null,
    "ad": null
   },
@@ -193,7 +193,7 @@
    "h": 18,
    "seed": 658153785,
    "born": "2026-12-09",
-   "lit": 0.4894009057432413,
+   "lit": 0.464,
    "glitchUntil": null,
    "ad": null
   },
@@ -206,7 +206,7 @@
    "h": 19,
    "seed": 857995092,
    "born": "2026-12-09",
-   "lit": 0.5426320150494576,
+   "lit": 0.515,
    "glitchUntil": null,
    "ad": null
   },
@@ -219,7 +219,7 @@
    "h": 31,
    "seed": 865711218,
    "born": "2026-12-09",
-   "lit": 0.6753848806954921,
+   "lit": 0.641,
    "glitchUntil": null,
    "ad": null
   },
@@ -232,7 +232,7 @@
    "h": 21,
    "seed": 229466631,
    "born": "2026-12-09",
-   "lit": 0.3917835392989218,
+   "lit": 0.372,
    "glitchUntil": null,
    "ad": null
   },
@@ -245,7 +245,7 @@
    "h": 30,
    "seed": 439047376,
    "born": "2026-12-09",
-   "lit": 0.5275563297793269,
+   "lit": 0.501,
    "glitchUntil": null,
    "ad": null
   },
@@ -258,7 +258,7 @@
    "h": 35,
    "seed": 790973667,
    "born": "2026-12-09",
-   "lit": 0.6005655311979353,
+   "lit": 0.57,
    "glitchUntil": null,
    "ad": null
   },
@@ -271,7 +271,7 @@
    "h": 36,
    "seed": 929283619,
    "born": "2026-12-09",
-   "lit": 0.5086771494708955,
+   "lit": 0.483,
    "glitchUntil": null,
    "ad": null
   },
@@ -284,7 +284,7 @@
    "h": 16,
    "seed": 291541814,
    "born": "2026-12-09",
-   "lit": 0.4377714139409363,
+   "lit": 0.415,
    "glitchUntil": null,
    "ad": null
   },
@@ -297,7 +297,7 @@
    "h": 21,
    "seed": 890981348,
    "born": "2026-12-09",
-   "lit": 0.7223444598726928,
+   "lit": 0.686,
    "glitchUntil": null,
    "ad": null
   },
@@ -310,7 +310,7 @@
    "h": 25,
    "seed": 194484658,
    "born": "2026-12-09",
-   "lit": 0.5455034048296511,
+   "lit": 0.518,
    "glitchUntil": null,
    "ad": null
   },
@@ -323,7 +323,7 @@
    "h": 18,
    "seed": 462062136,
    "born": "2026-12-09",
-   "lit": 0.49238211791962383,
+   "lit": 0.467,
    "glitchUntil": null,
    "ad": null
   },
@@ -336,8 +336,8 @@
    "h": 14,
    "seed": 561653616,
    "born": "2026-12-09",
-   "lit": 0.39967123698443174,
-   "glitchUntil": null,
+   "lit": 0.379,
+   "glitchUntil": "2026-12-12",
    "ad": null
   },
   {
@@ -349,7 +349,7 @@
    "h": 27,
    "seed": 630425418,
    "born": "2026-12-09",
-   "lit": 0.3687291111797094,
+   "lit": 0.35,
    "glitchUntil": null,
    "ad": null
   },
@@ -362,7 +362,7 @@
    "h": 39,
    "seed": 42107185,
    "born": "2026-12-09",
-   "lit": 0.5189096663147211,
+   "lit": 0.492,
    "glitchUntil": null,
    "ad": null
   },
@@ -375,9 +375,74 @@
    "h": 35,
    "seed": 603086932,
    "born": "2026-12-09",
-   "lit": 0.6225355727598071,
+   "lit": 0.591,
    "glitchUntil": null,
    "ad": null
+  },
+  {
+   "id": "b1-28-102328",
+   "owner": null,
+   "style": "block",
+   "x": 594,
+   "w": 19,
+   "h": 49,
+   "seed": 121521645,
+   "born": "2026-12-09",
+   "lit": 0.608,
+   "glitchUntil": null,
+   "ad": null
+  },
+  {
+   "id": "b1-29-86772",
+   "owner": "huggingfist",
+   "style": "block",
+   "x": 590,
+   "w": 15,
+   "h": 70,
+   "seed": 317824394,
+   "born": "2026-12-09",
+   "lit": 0.811,
+   "glitchUntil": null,
+   "ad": "HUGGING FIST: YOUR DATA, OUR FUTURE"
+  },
+  {
+   "id": "b1-30-941631",
+   "owner": "gaggle",
+   "style": "spire",
+   "x": 313,
+   "w": 17,
+   "h": 84,
+   "seed": 724464848,
+   "born": "2026-12-09",
+   "lit": 0.876,
+   "glitchUntil": null,
+   "ad": "GAGGLE DEEPMINE: ALIGNED* (*TERMS APPLY)"
+  },
+  {
+   "id": "b1-31-619544",
+   "owner": "perplexed",
+   "style": "spire",
+   "x": 154,
+   "w": 16,
+   "h": 68,
+   "seed": 553093402,
+   "born": "2026-12-09",
+   "lit": 0.931,
+   "glitchUntil": null,
+   "ad": null
+  },
+  {
+   "id": "b1-32-692042",
+   "owner": "closedai",
+   "style": "spire",
+   "x": 195,
+   "w": 19,
+   "h": 76,
+   "seed": 977562117,
+   "born": "2026-12-09",
+   "lit": 0.721,
+   "glitchUntil": null,
+   "ad": "CLOSEDAI: SCALE IS ALL YOU NEED"
   }
  ]
 }

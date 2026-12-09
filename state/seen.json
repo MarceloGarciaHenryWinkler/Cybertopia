@@ -1,1 +1,37 @@
-{ "links": [] }
+{
+ "links": [
+  "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+  "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+  "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+  "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
+  "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500",
+  "https://huggingface.co/blog/allenai/specter3",
+  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+  "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+  "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+  "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic",
+  "https://openai.com/index/vulnerability-response-with-ai",
+  "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth",
+  "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+  "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
+  "https://openrouter.ai/state-of-ai/2026",
+  "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers",
+  "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
+  "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
+  "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+  "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists",
+  "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+  "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+  "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "https://openai.com/index/millennium-expands-openai-access",
+  "https://huggingface.co/blog/ssh-post-quantum",
+  "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+  "https://news.ycombinator.com/item?id=50796504",
+  "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+  "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+  "https://huggingface.co/blog/harness-adapters-for-all",
+  "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06"
+ ]
+}
