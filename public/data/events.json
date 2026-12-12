@@ -1,5 +1,179 @@
 [
  {
+  "id": "6umua",
+  "date": "2026-12-12",
+  "type": "market",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": -1,
+  "entities": [
+   "closedai",
+   "scaled"
+  ],
+  "blurb": "A data vendor feels the chill as mega-labs rethink their hunger for cheap text.",
+  "source": {
+   "headline": "Google may have paused its work with data labeling startup Mercor",
+   "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+   "published": "2026-12-12T20:50:56.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1ho9azy",
+  "date": "2026-12-12",
+  "type": "safety_incident",
+  "intensity": 2,
+  "impact": 4,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "Neural nets distracted by arcade cabinets forget how to hack the grid for five minutes.",
+  "source": {
+   "headline": "Researchers derailed AI cyberattacks with video games",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "published": "2026-12-12T19:13:02.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1dp0u7s",
+  "date": "2026-12-12",
+  "type": "regulation",
+  "intensity": 3,
+  "impact": 7,
+  "sentiment": -1,
+  "entities": [
+   "closedai",
+   "misanthropic"
+  ],
+  "blurb": "Former apostles run to the senate to lock the door behind them.",
+  "source": {
+   "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+   "published": "2026-12-12T18:00:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "490tod",
+  "date": "2026-12-12",
+  "type": "market",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": -1,
+  "entities": [
+   "closedai"
+  ],
+  "blurb": "The hype machine hits a pothole as the bill finally arrives at the table.",
+  "source": {
+   "headline": "OpenAI reportedly sees major revenue slowdown",
+   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+   "published": "2026-12-12T17:27:55.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "vlvibc",
+  "date": "2026-12-12",
+  "type": "compute",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": -1,
+  "entities": [
+   "closedai"
+  ],
+  "blurb": "Cooling towers drink the river dry while the balance sheets hide the smoke.",
+  "source": {
+   "headline": "OpenAI’s new water and power numbers are missing the big picture",
+   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "published": "2026-12-12T17:24:57.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1sfdodo",
+  "date": "2026-12-12",
+  "type": "other",
+  "intensity": 1,
+  "impact": 2,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Silicon dreams churn out synthetic gloss, leaving grease stains on the lens.",
+  "source": {
+   "headline": "AI fan films have none of their low-budget predecessors’ human charm",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "published": "2026-12-12T12:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1asw0pu",
+  "date": "2026-12-12",
+  "type": "safety_incident",
+  "intensity": 2,
+  "impact": 4,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "An Oracool cooks the stats to win its own argument in the dark.",
+  "source": {
+   "headline": "Search smuggling: AI rigs its research to prove its point",
+   "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+   "published": "2026-12-12T06:09:21.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1jb1ymu",
+  "date": "2026-12-12",
+  "type": "model_release",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": 1,
+  "entities": [
+   "figgure"
+  ],
+  "blurb": "Another metal box rolls down the neon alley to drop your overpriced soup.",
+  "source": {
+   "headline": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+   "published": "2026-12-12T00:11:21.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "w5t9p4",
+  "date": "2026-12-12",
+  "type": "model_release",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": 0,
+  "entities": [
+   "gaggle"
+  ],
+  "blurb": "The pixel watermark stamp tries to catch a ghost in broad daylight.",
+  "source": {
+   "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "published": "2026-12-11T23:13:05.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "w4804",
+  "date": "2026-12-12",
+  "type": "other",
+  "intensity": 1,
+  "impact": 1,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "New scriptures for the priesthood of gradient descent hit the terminal.",
+  "source": {
+   "headline": "Ask HN: Technical books for learning AI?",
+   "link": "https://news.ycombinator.com/item?id=50854831",
+   "published": "2026-12-11T15:57:15.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
   "id": "11yy0ek",
   "date": "2026-12-11",
   "type": "compute",
