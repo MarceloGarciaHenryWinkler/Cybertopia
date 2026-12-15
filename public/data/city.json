@@ -1,18 +1,18 @@
 {
  "version": 2,
  "name": "Cybertopia",
- "day": 5,
+ "day": 6,
  "since": "2026-12-10",
- "updatedAt": "2026-12-13T21:29:58.981Z",
+ "updatedAt": "2026-12-15T01:34:45.577Z",
  "metrics": {
-  "compute": 58.7,
-  "capital": 35.4,
-  "hype": 90.1,
-  "regulation": 86.6,
-  "tension": 26.7,
-  "safety": 55.8
+  "compute": 56.4,
+  "capital": 55.2,
+  "hype": 95.2,
+  "regulation": 82.6,
+  "tension": 26.3,
+  "safety": 76.6
  },
  "drones": 11,
- "skycars": 18,
- "smog": 0.263
+ "skycars": 21,
+ "smog": 0.258
 }
