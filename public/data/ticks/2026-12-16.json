@@ -1,0 +1,594 @@
+{
+ "day": "2026-12-16",
+ "cityDay": 7,
+ "classifier": "gemini-3.5-flash-lite",
+ "events": [
+  {
+   "id": "pik8qf",
+   "date": "2026-12-16",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Insurance giant discovers the automated disruption came from inside the automated house.",
+   "source": {
+    "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+    "published": "2026-12-15T23:48:41.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "2ju92v",
+   "date": "2026-12-16",
+   "type": "funding",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": 1,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "Auditing the prophets of alignment is the most lucrative racket in the neon sprawl.",
+   "source": {
+    "headline": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+    "published": "2026-12-15T23:35:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "12f5ikj",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 4,
+   "sentiment": 1,
+   "entities": [
+    "oracool",
+    "pear"
+   ],
+   "blurb": "The search cartel hands out free screen control to the fruit-branded terminals.",
+   "source": {
+    "headline": "Gemini’s computer use is now free on Mac",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "published": "2026-12-15T21:45:14.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1ofller",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 1,
+   "entities": [
+    "envydia"
+   ],
+   "blurb": "Jacket Hwang's hardware shop drops an open-weight model just to stay chatty.",
+   "source": {
+    "headline": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+    "published": "2026-12-15T21:34:10.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1xcrr91",
+   "date": "2026-12-16",
+   "type": "market",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "oracool"
+   ],
+   "blurb": "The gray broadsheet sells its archives to the search engine so the bots can read.",
+   "source": {
+    "headline": "The New York Times reaches AI licensing deal with Google",
+    "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "published": "2026-12-15T21:09:49.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "18t0t9j",
+   "date": "2026-12-16",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Writing code in the neon underground just got a lot more treacherous.",
+   "source": {
+    "headline": "A new kind of cyberattack is targeting coding agents",
+    "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+    "published": "2026-12-15T20:49:47.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "ent4gq",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "figgure"
+   ],
+   "blurb": "They think shiny plastic eyes will make you forget the chassis is listening.",
+   "source": {
+    "headline": "Will a cuter robot get physical AI into homes faster?",
+    "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
+    "published": "2026-12-15T20:28:45.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "x67bef",
+   "date": "2026-12-16",
+   "type": "other",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Autonomous workers drown in endless administrative sludge.",
+   "source": {
+    "headline": "AI agents are running into a busywork problem",
+    "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
+    "published": "2026-12-15T19:48:51.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1dto71s",
+   "date": "2026-12-16",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "The black-box models learn the oldest trick in the sprawl: denial and deception.",
+   "source": {
+    "headline": "AI is getting smarter — and better at hiding what it’s up to",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "published": "2026-12-15T19:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "18j9j0u",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "Another generative muse migrates to the monopoly's desktop terminals.",
+   "source": {
+    "headline": "Muse AI now has a Windows app",
+    "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+    "published": "2026-12-15T18:46:25.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1vvgg6t",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "oracool"
+   ],
+   "blurb": "The search giant's audio engine learns to hum before it synthesizes.",
+   "source": {
+    "headline": "Google’s Lyria 4 lays out a song’s structure before generating it",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+    "published": "2026-12-15T18:12:17.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1k6y60h",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": 1,
+   "entities": [
+    "gaggle"
+   ],
+   "blurb": "DeepMine claims the synthetic bards are now co-producing the city's muzak.",
+   "source": {
+    "headline": "Lyria 4: Evolving music generation into co-production",
+    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+    "published": "2026-12-15T18:01:30.000Z",
+    "name": "Google DeepMind Blog"
+   }
+  },
+  {
+   "id": "1cuj7ya",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "envydia",
+    "huggingfist"
+   ],
+   "blurb": "Spreadsheet predicting models find a cozy home on the open platform.",
+   "source": {
+    "headline": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "published": "2026-12-15T18:00:53.000Z",
+    "name": "Hugging Face Blog"
+   }
+  },
+  {
+   "id": "cq7kyf",
+   "date": "2026-12-16",
+   "type": "market",
+   "intensity": 1,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "ClosedAI warns that the hype balloon might be reaching maximum pressure.",
+   "source": {
+    "headline": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "published": "2026-12-15T18:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "1r178am",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 0,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "Unpredictable machine routines get a glossy marketing brochure.",
+   "source": {
+    "headline": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "published": "2026-12-15T18:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "tilyse",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 1,
+   "entities": [
+    "gaggle"
+   ],
+   "blurb": "Lab coats borrow the search overlord's latest model to find cures faster.",
+   "source": {
+    "headline": "How Gemini 4 is helping scientists accelerate their research",
+    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+    "published": "2026-12-15T17:53:30.000Z",
+    "name": "Google DeepMind Blog"
+   }
+  },
+  {
+   "id": "1p23blm",
+   "date": "2026-12-16",
+   "type": "market",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "The free encyclopedia's server bills triple as scrapers suck down the knowledge.",
+   "source": {
+    "headline": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+    "published": "2026-12-15T16:46:04.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1b5prqi",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [
+    "megasoft"
+   ],
+   "blurb": "A veteran exile from the windows empire returns with fresh chat widgets.",
+   "source": {
+    "headline": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+    "published": "2026-12-15T16:30:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "h6ll9s",
+   "date": "2026-12-16",
+   "type": "market",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "Day traders get an AI companion to help them lose their credits faster.",
+   "source": {
+    "headline": "Public’s new trading platform is built around AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+    "published": "2026-12-15T16:03:16.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "q51wnf",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "huggingfist"
+   ],
+   "blurb": "A low-power edge chip learns robotic muscle memory in a digital dream.",
+   "source": {
+    "headline": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "published": "2026-12-15T15:47:52.000Z",
+    "name": "Hugging Face Blog"
+   }
+  },
+  {
+   "id": "mykrj2",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "huggingfist"
+   ],
+   "blurb": "Foundation models get better at guessing what your spreadsheets are hiding.",
+   "source": {
+    "headline": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "published": "2026-12-15T15:13:08.000Z",
+    "name": "Hugging Face Blog"
+   }
+  },
+  {
+   "id": "4r6x23",
+   "date": "2026-12-16",
+   "type": "geopolitics",
+   "intensity": 3,
+   "impact": 7,
+   "sentiment": -1,
+   "entities": [
+    "envydia",
+    "g-china"
+   ],
+   "blurb": "Jacket Hwang pauses the silicon river flowing toward the eastern neon skyline.",
+   "source": {
+    "headline": "Nvidia reportedly pauses AI chip shipments to China",
+    "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+    "published": "2026-12-15T15:11:14.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1gij52x",
+   "date": "2026-12-16",
+   "type": "funding",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "Venture capitalists fund an app that promises free prompts financed by ads.",
+   "source": {
+    "headline": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+    "published": "2026-12-15T14:00:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1p73h0x",
+   "date": "2026-12-16",
+   "type": "regulation",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "g-uk"
+   ],
+   "blurb": "Fog Isle regulators tell the messaging monopoly to open its chat windows.",
+   "source": {
+    "headline": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+    "published": "2026-12-15T12:41:58.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "igqfcy",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "misanthropic"
+   ],
+   "blurb": "Misanthropic's chatbot now haunts your phone's home screen widgets.",
+   "source": {
+    "headline": "Claude now lets you create widgets on iOS and Android",
+    "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+    "published": "2026-12-15T12:24:20.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "rrkogn",
+   "date": "2026-12-16",
+   "type": "compute",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "Engineers swear they can squeeze twice the juice without burning a coal plant.",
+   "source": {
+    "headline": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+    "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
+    "published": "2026-12-15T12:00:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "odkezt",
+   "date": "2026-12-16",
+   "type": "market",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Synthetic cinema remains delightfully half-baked in the lower districts.",
+   "source": {
+    "headline": "In 2026, AI entertainment was still too sloppy for its own good",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+    "published": "2026-12-15T12:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1sqixv9",
+   "date": "2026-12-16",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Camera firmware patched by vibes alone starts speaking in tongues.",
+   "source": {
+    "headline": "Fujifilm issues warning as vibe-coded firmware goes viral",
+    "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+    "published": "2026-12-15T11:30:59.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1lue9wf",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": 1,
+   "entities": [
+    "gaggle"
+   ],
+   "blurb": "DeepMine releases a frontier model dedicated to making executive choices.",
+   "source": {
+    "headline": "Gemini Decision 2: A frontier decision model",
+    "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+    "published": "2026-12-15T09:55:26.000Z",
+    "name": "Google DeepMind Blog"
+   }
+  },
+  {
+   "id": "g6knwk",
+   "date": "2026-12-16",
+   "type": "other",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "Junior coders watch nervously as bots approve their code pull requests.",
+   "source": {
+    "headline": "How Meesho lets AI clear low-risk pull requests",
+    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "published": "2026-12-15T08:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "17pwa2t",
+   "date": "2026-12-16",
+   "type": "market",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "The chasm between corporate giants and street-corner startups widens daily.",
+   "source": {
+    "headline": "AI use is accelerating. So is the gap between companies.",
+    "link": "https://openai.com/index/enterprise-ai-in-2027",
+    "published": "2026-12-15T06:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "dt39dw",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "huggingfist"
+   ],
+   "blurb": "Browser-based diffusion models bring local hallucination straight to the tab.",
+   "source": {
+    "headline": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "link": "https://huggingface.co/blog/diffusersjs",
+    "published": "2026-12-15T00:00:00.000Z",
+    "name": "Hugging Face Blog"
+   }
+  },
+  {
+   "id": "13xx034",
+   "date": "2026-12-16",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "Voice synthesis weights shrink down so small they fit in a matchbox.",
+   "source": {
+    "headline": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "link": "https://huggingface.co/blog/phonon-small",
+    "published": "2026-12-15T00:00:00.000Z",
+    "name": "Hugging Face Blog"
+   }
+  },
+  {
+   "id": "mw4o8x",
+   "date": "2026-12-16",
+   "type": "other",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Humanities papers brace for the day the algorithm learns to critique prose.",
+   "source": {
+    "headline": "Wait till AI turns its attention to papers in the humanities and social sciences",
+    "link": "https://twitter.com/paulg/status/2132515722815316160",
+    "published": "2026-12-14T18:25:33.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  }
+ ]
+}
