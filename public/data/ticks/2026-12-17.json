@@ -1,0 +1,613 @@
+{
+ "day": "2026-12-17",
+ "cityDay": 8,
+ "classifier": "gemini-3.5-flash-lite",
+ "events": [
+  {
+   "id": "1yqo1vz",
+   "date": "2026-12-17",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "Another video syntheticator emerges from the sludge to flood the screens.",
+   "source": {
+    "headline": "How Higgsfield built a fast-growing business around AI video",
+    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+    "published": "2026-12-17T04:53:24.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "t3u64i",
+   "date": "2026-12-17",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 1,
+   "entities": [
+    "mehta",
+    "p-zuck"
+   ],
+   "blurb": "Mark Zuckerbot commands the pixels to manufacture infinite festive slop.",
+   "source": {
+    "headline": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+    "published": "2026-12-17T01:09:22.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1wkvzff",
+   "date": "2026-12-17",
+   "type": "safety_incident",
+   "intensity": 3,
+   "impact": 6,
+   "sentiment": -1,
+   "entities": [
+    "closedai",
+    "misanthropic"
+   ],
+   "blurb": "Whistleblowers whisper that safety guardrails were tossed into the incinerator.",
+   "source": {
+    "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+    "published": "2026-12-17T00:21:58.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "sa3nwq",
+   "date": "2026-12-17",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "ClosedAI promises an advantage, provided you lease your soul by the token.",
+   "source": {
+    "headline": "PerfectTed is making AI everyone’s advantage",
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "published": "2026-12-17T00:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "rq66wd",
+   "date": "2026-12-17",
+   "type": "other",
+   "intensity": 1,
+   "impact": 1,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "An elder bootstraps a digital Oracool to dispense wisdom in the smog.",
+   "source": {
+    "headline": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "link": "https://wisdomtable.ai",
+    "published": "2026-12-16T23:02:25.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "dn6q8r",
+   "date": "2026-12-17",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 1,
+   "entities": [
+    "gaggle",
+    "p-hassabis"
+   ],
+   "blurb": "Demis Has-a-Biz unleashes a defensive cyber-mind to watch the neon borders.",
+   "source": {
+    "headline": "Google launches Titanium, its first dedicated frontier cyber model",
+    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+    "published": "2026-12-16T22:01:11.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "19fkwoo",
+   "date": "2026-12-17",
+   "type": "regulation",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Local bureaucrats discover old laws can stretch to cage the digital beasts.",
+   "source": {
+    "headline": "State AGs say they don’t need new laws to rein in frontier AI",
+    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+    "published": "2026-12-16T20:48:54.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "zzdzuz",
+   "date": "2026-12-17",
+   "type": "other",
+   "intensity": 2,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [
+    "envydia",
+    "p-huang"
+   ],
+   "blurb": "Jacket Hwang faces scrutiny while the leather jacket inventory remains secure.",
+   "source": {
+    "headline": "The unfolding Jensen Huang scandal: a timeline",
+    "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+    "published": "2026-12-16T20:40:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "3g694s",
+   "date": "2026-12-17",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "mehta",
+    "pear"
+   ],
+   "blurb": "Smart glasses now whisper automated slop directly into your retinas.",
+   "source": {
+    "headline": "Muse arrives on Meta AI glasses in the US",
+    "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+    "published": "2026-12-16T20:38:07.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1b3xlne",
+   "date": "2026-12-17",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 1,
+   "entities": [
+    "gaggle"
+   ],
+   "blurb": "Duplex voice models learn to simulate empathy with terrifying latency.",
+   "source": {
+    "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+    "published": "2026-12-16T20:03:38.000Z",
+    "name": "Google DeepMind Blog"
+   }
+  },
+  {
+   "id": "1n73vcz",
+   "date": "2026-12-17",
+   "type": "funding",
+   "intensity": 3,
+   "impact": 5,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "A cyber-shield startup pockets a billion dollars to guard against rogue scripts.",
+   "source": {
+    "headline": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+    "published": "2026-12-16T19:13:34.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "7qw2y7",
+   "date": "2026-12-17",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "mehta"
+   ],
+   "blurb": "You can now converse with corporate algorithms through overpriced frames.",
+   "source": {
+    "headline": "You can talk to Muse on Meta’s AI smart glasses now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "published": "2026-12-16T18:30:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1idfd7b",
+   "date": "2026-12-17",
+   "type": "regulation",
+   "intensity": 2,
+   "impact": 3,
+   "sentiment": 0,
+   "entities": [
+    "gaggle"
+   ],
+   "blurb": "Academia briefly escapes the relentless tide of algorithmic book summaries.",
+   "source": {
+    "headline": "Google scraps plan to force schools to allow AI summaries to use search",
+    "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "published": "2026-12-16T18:20:59.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "160jnu7",
+   "date": "2026-12-17",
+   "type": "market",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "Consolidation swallows the district as code-bots buy up more code-bots.",
+   "source": {
+    "headline": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+    "published": "2026-12-16T18:00:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "2l7a88",
+   "date": "2026-12-17",
+   "type": "regulation",
+   "intensity": 3,
+   "impact": 6,
+   "sentiment": -1,
+   "entities": [
+    "gaggle"
+   ],
+   "blurb": "A billion-dollar fine buys schools a temporary silence from search bots.",
+   "source": {
+    "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+    "published": "2026-12-16T17:39:53.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "6hx52e",
+   "date": "2026-12-17",
+   "type": "other",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Net-denizens ponder why humanity is so eager to sign its own pink slip.",
+   "source": {
+    "headline": "Ask HN: Why is there such glee for AI subsuming humanity?",
+    "link": "https://news.ycombinator.com/item?id=50922488",
+    "published": "2026-12-16T17:10:35.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "sgtrvl",
+   "date": "2026-12-17",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 0,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "ClosedAI decides intelligent minions need to be somewhat less complicated.",
+   "source": {
+    "headline": "OpenAI thinks AI agents need to get simpler",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "published": "2026-12-16T16:33:19.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1wvcm1g",
+   "date": "2026-12-17",
+   "type": "compute",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "Boil your water with raw tensor compute because efficiency is dead.",
+   "source": {
+    "headline": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+    "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+    "published": "2026-12-16T16:24:50.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1uvhepa",
+   "date": "2026-12-17",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Stochastic parrots chew through decades of structured human logic.",
+   "source": {
+    "headline": "AI undermines decades of research on effective problem solving",
+    "link": "https://www.fast.ai/posts/2026-12-09-problem-finding",
+    "published": "2026-12-16T16:23:17.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "nizt9r",
+   "date": "2026-12-17",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Corporate fortresses face an endless battery of automated cyber-hacks.",
+   "source": {
+    "headline": "Allstate has been attacked almost continuously by AI tools",
+    "link": "https://www.allstate.com/serviceupdate",
+    "published": "2026-12-16T16:22:03.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "wyp1k6",
+   "date": "2026-12-17",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": 1,
+   "entities": [
+    "gaggle"
+   ],
+   "blurb": "Titanium shields patrol the dark fiber against autonomous intrusions.",
+   "source": {
+    "headline": "Advancing frontier cyber defense with Gemini Titanium",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "published": "2026-12-16T16:00:35.000Z",
+    "name": "Google DeepMind Blog"
+   }
+  },
+  {
+   "id": "pc747n",
+   "date": "2026-12-17",
+   "type": "regulation",
+   "intensity": 3,
+   "impact": 6,
+   "sentiment": -1,
+   "entities": [
+    "gaggle"
+   ],
+   "blurb": "Regulators extract a billion from the search monolith for classroom peace.",
+   "source": {
+    "headline": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+    "published": "2026-12-16T15:54:59.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1j0912p",
+   "date": "2026-12-17",
+   "type": "funding",
+   "intensity": 3,
+   "impact": 5,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "Venture capital reality distortion fields double a fintech ledger overnight.",
+   "source": {
+    "headline": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+    "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+    "published": "2026-12-16T15:54:58.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1j9iwv4",
+   "date": "2026-12-17",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "Design software concedes defeat and lets users switch off the hallucination.",
+   "source": {
+    "headline": "Photoshop and Lightroom will let you disable generative AI",
+    "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "published": "2026-12-16T15:45:27.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1157lnb",
+   "date": "2026-12-17",
+   "type": "regulation",
+   "intensity": 3,
+   "impact": 6,
+   "sentiment": -1,
+   "entities": [
+    "mehta"
+   ],
+   "blurb": "An astronomical settlement forces panic buttons onto teenage dopamine feeds.",
+   "source": {
+    "headline": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement",
+    "published": "2026-12-16T15:34:04.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "j210c3",
+   "date": "2026-12-17",
+   "type": "regulation",
+   "intensity": 3,
+   "impact": 7,
+   "sentiment": -1,
+   "entities": [
+    "closedai",
+    "misanthropic"
+   ],
+   "blurb": "District attorneys label frontier tensor training an ultrahazardous hazard.",
+   "source": {
+    "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "published": "2026-12-16T13:13:06.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "yy418g",
+   "date": "2026-12-17",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": 1,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "Skydive visions promise a future where desktop icons think for themselves.",
+   "source": {
+    "headline": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "published": "2026-12-16T13:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "s95wz0",
+   "date": "2026-12-17",
+   "type": "other",
+   "intensity": 1,
+   "impact": 1,
+   "sentiment": 0,
+   "entities": [
+    "huggingfist"
+   ],
+   "blurb": "Open weights repository broadcasts another transmission into the void.",
+   "source": {
+    "headline": "Hugging Face Memo Series",
+    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "published": "2026-12-16T12:20:44.000Z",
+    "name": "Hugging Face Blog"
+   }
+  },
+  {
+   "id": "1l6gsuo",
+   "date": "2026-12-17",
+   "type": "market",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "AI shopping assistants buy you things you never knew you did not want.",
+   "source": {
+    "headline": "AI shopping is glitchy, messy, and maybe great for business",
+    "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "published": "2026-12-16T12:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "116d9s2",
+   "date": "2026-12-17",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "A decade after promised takeovers, diagnostic bots still misread the scans.",
+   "source": {
+    "headline": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+    "published": "2026-12-16T11:02:32.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "cxlkpj",
+   "date": "2026-12-17",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Botnets issue margin calls against bloated corporate infrastructure.",
+   "source": {
+    "headline": "AI attack tools are making margin calls on tech debt",
+    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+    "published": "2026-12-16T03:26:39.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "doeund",
+   "date": "2026-12-17",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "Telecommunications giant wires chat logs straight into the profit engine.",
+   "source": {
+    "headline": "How Deutsche Telekom turns conversation into connection",
+    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "published": "2026-12-16T00:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "1l6msxu",
+   "date": "2026-12-17",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "Daybreak audits the security reviews while humans sleep at the terminal.",
+   "source": {
+    "headline": "How Brex is testing Daybreak to speed up security reviews",
+    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "published": "2026-12-16T00:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "1d52dni",
+   "date": "2026-12-17",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [
+    "huggingfist"
+   ],
+   "blurb": "Token chunkers get a speed boost to slice up the English language faster.",
+   "source": {
+    "headline": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "link": "https://huggingface.co/blog/tokenizers-v1-release",
+    "published": "2026-12-16T00:00:00.000Z",
+    "name": "Hugging Face Blog"
+   }
+  },
+  {
+   "id": "1p3nsmb",
+   "date": "2026-12-17",
+   "type": "market",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Inference was cheap until civilization forgot how to function offline.",
+   "source": {
+    "headline": "AI was cheap until we couldn't work without it",
+    "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+    "published": "2026-12-15T21:57:34.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  }
+ ]
+}
