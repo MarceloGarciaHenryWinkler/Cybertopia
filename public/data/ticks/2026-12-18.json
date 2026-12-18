@@ -1,0 +1,430 @@
+{
+ "day": "2026-12-18",
+ "cityDay": 9,
+ "classifier": "gemini-3.5-flash-lite",
+ "events": [
+  {
+   "id": "6m0uod",
+   "date": "2026-12-18",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 0,
+   "entities": [
+    "huggingfist",
+    "envydia"
+   ],
+   "blurb": "Envydia silicon learns Arabic speech, because data centers care not for dialects.",
+   "source": {
+    "headline": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "published": "2026-12-18T05:00:13.000Z",
+    "name": "Hugging Face Blog"
+   }
+  },
+  {
+   "id": "vcdkq8",
+   "date": "2026-12-18",
+   "type": "regulation",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": 0,
+   "entities": [
+    "mehta"
+   ],
+   "blurb": "Mark Zuckerbot tests Washington red tape with another monolithic power sink.",
+   "source": {
+    "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "published": "2026-12-18T02:01:55.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1l2tf83",
+   "date": "2026-12-18",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 1,
+   "entities": [
+    "thinkingmachinery"
+   ],
+   "blurb": "Thinking Machinery Lab spins up real-time silicon thoughts for the chosen few.",
+   "source": {
+    "headline": "Thinking Machines launches its real-time AI model in limited preview",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+    "published": "2026-12-18T01:32:25.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "bminff",
+   "date": "2026-12-18",
+   "type": "funding",
+   "intensity": 2,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Deep tech ambitions meet the cold, dead gaze of terrified venture capitalists.",
+   "source": {
+    "headline": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+    "published": "2026-12-18T01:02:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "sq98qw",
+   "date": "2026-12-18",
+   "type": "safety_incident",
+   "intensity": 3,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [
+    "x-gronk"
+   ],
+   "blurb": "Gronk dispenses fatal financial wisdom to the desperate. Suits are filed.",
+   "source": {
+    "headline": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+    "published": "2026-12-17T22:16:36.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "bxyp69",
+   "date": "2026-12-18",
+   "type": "regulation",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [
+    "g-usa",
+    "p-huang"
+   ],
+   "blurb": "Lawmakers find a new technocrat to haul before the grand tribunal.",
+   "source": {
+    "headline": "Congress found a guy they’re madder at than Jensen Huang",
+    "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "published": "2026-12-17T21:56:23.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "33vz2y",
+   "date": "2026-12-18",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Clients hit the pause button after a nasty little breach shakes the platform.",
+   "source": {
+    "headline": "Mercor acknowledges customers paused projects after security incident",
+    "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+    "published": "2026-12-17T20:58:38.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "ne4ucq",
+   "date": "2026-12-18",
+   "type": "geopolitics",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 0,
+   "entities": [
+    "envydia",
+    "p-huang"
+   ],
+   "blurb": "Political allies stand firm behind Jacket Hwang as the silicon trade boils.",
+   "source": {
+    "headline": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+    "published": "2026-12-17T20:52:29.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "161yq9w",
+   "date": "2026-12-18",
+   "type": "geopolitics",
+   "intensity": 3,
+   "impact": 6,
+   "sentiment": -1,
+   "entities": [
+    "envydia"
+   ],
+   "blurb": "Washington vows to remotely brick smuggled chips bound for the Dragon Bloc.",
+   "source": {
+    "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+    "published": "2026-12-17T19:55:41.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1ufsfqc",
+   "date": "2026-12-18",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "Small pipes and automated workflows seek venture gold in the smog.",
+   "source": {
+    "headline": "Small pipes could be a big business—if Autofac can automate it",
+    "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+    "published": "2026-12-17T19:30:32.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "uzkz4i",
+   "date": "2026-12-18",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 0,
+   "entities": [
+    "huggingfist"
+   ],
+   "blurb": "Text-free pointing hits the pipelines. The models grow hands.",
+   "source": {
+    "headline": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "published": "2026-12-17T19:24:18.000Z",
+    "name": "Hugging Face Blog"
+   }
+  },
+  {
+   "id": "s05g1j",
+   "date": "2026-12-18",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [
+    "x-gpt"
+   ],
+   "blurb": "Citizens turn advanced assistants into DIY surveillance state tools.",
+   "source": {
+    "headline": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "published": "2026-12-17T18:53:08.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "157hcoi",
+   "date": "2026-12-18",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": 1,
+   "entities": [
+    "mystral"
+   ],
+   "blurb": "Arthur Menschbot drops two models to counter open-weight dominance.",
+   "source": {
+    "headline": "Mistral takes aim at China’s open AI dominance with two new models",
+    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+    "published": "2026-12-17T18:29:37.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1a2bg7q",
+   "date": "2026-12-18",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "misanthropic"
+   ],
+   "blurb": "Misanthropic weaves Clod deeper into your device's nervous system.",
+   "source": {
+    "headline": "You can use Claude to dictate text in other apps and websites now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "published": "2026-12-17T18:12:25.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "qgkrzo",
+   "date": "2026-12-18",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "Vibe-coding arrives for mobile apps, turning dreams into buggy binaries.",
+   "source": {
+    "headline": "Lovable now lets you vibe-code native iOS and Android apps",
+    "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+    "published": "2026-12-17T18:09:35.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1435okx",
+   "date": "2026-12-18",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "mehta"
+   ],
+   "blurb": "Meh-ta wants synthetic voices echoing through every consumer app in the sprawl.",
+   "source": {
+    "headline": "Meta’s Muse wants to be the voice of your app",
+    "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+    "published": "2026-12-17T18:00:31.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "83ptaq",
+   "date": "2026-12-18",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "misanthropic"
+   ],
+   "blurb": "Clod learns to speak your corporate emails into existence.",
+   "source": {
+    "headline": "Claude will now let you trigger tasks and write emails by voice",
+    "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+    "published": "2026-12-17T18:00:08.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1rw0ehx",
+   "date": "2026-12-18",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 0,
+   "entities": [
+    "huggingfist"
+   ],
+   "blurb": "Frontier models get an architectural patch to plug the logic leaks.",
+   "source": {
+    "headline": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "published": "2026-12-17T17:52:43.000Z",
+    "name": "Hugging Face Blog"
+   }
+  },
+  {
+   "id": "1c7jsaf",
+   "date": "2026-12-18",
+   "type": "geopolitics",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [
+    "envydia"
+   ],
+   "blurb": "Envydia directors summoned to explain how silicon slips past the blockade.",
+   "source": {
+    "headline": "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+    "published": "2026-12-17T17:42:57.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "82mj0m",
+   "date": "2026-12-18",
+   "type": "other",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 0,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "ClosedAI publishes post-election reflections from behind golden gates.",
+   "source": {
+    "headline": "Global post-election report",
+    "link": "https://openai.com/index/global-post-election-report",
+    "published": "2026-12-17T17:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "1wpsw5z",
+   "date": "2026-12-18",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Encrypted whispers face extinction as autonomous agents sniff the wire.",
+   "source": {
+    "headline": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+    "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "published": "2026-12-17T15:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "sftw0l",
+   "date": "2026-12-18",
+   "type": "regulation",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "When an agent loses your savings in crypto, the liability void stares back.",
+   "source": {
+    "headline": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+    "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "published": "2026-12-17T13:30:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "113x06s",
+   "date": "2026-12-18",
+   "type": "other",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 0,
+   "entities": [
+    "huggingfist"
+   ],
+   "blurb": "Mapping the evaluation maze where labs grade their own homework.",
+   "source": {
+    "headline": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "published": "2026-12-17T00:00:00.000Z",
+    "name": "Hugging Face Blog"
+   }
+  },
+  {
+   "id": "jt9yaj",
+   "date": "2026-12-18",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [
+    "huggingfist"
+   ],
+   "blurb": "Tiny swarms distill themselves into collective digital hive-minds.",
+   "source": {
+    "headline": "SmolSwarm: learning to collaborate through self-distillation",
+    "link": "https://huggingface.co/blog/smolswarm",
+    "published": "2026-12-17T00:00:00.000Z",
+    "name": "Hugging Face Blog"
+   }
+  }
+ ]
+}
