@@ -1,0 +1,347 @@
+{
+ "day": "2026-12-19",
+ "cityDay": 10,
+ "classifier": "keywords",
+ "events": [
+  {
+   "id": "k5foa6",
+   "date": "2026-12-19",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Expanding our safeguards on AI research",
+   "source": {
+    "headline": "Expanding our safeguards on AI research",
+    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "published": "2026-12-19T01:45:19.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1c411to",
+   "date": "2026-12-19",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "source": {
+    "headline": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+    "published": "2026-12-18T23:43:27.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1vbhcsk",
+   "date": "2026-12-19",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "x-chadgpt"
+   ],
+   "blurb": "ChadGPT’s Skydive voice control is now on Windows",
+   "source": {
+    "headline": "ChatGPT’s Skydive voice control is now on Windows",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "published": "2026-12-18T23:04:08.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "opsvm2",
+   "date": "2026-12-19",
+   "type": "regulation",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "source": {
+    "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "published": "2026-12-18T22:37:33.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "197ok4i",
+   "date": "2026-12-19",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "gaggle"
+   ],
+   "blurb": "EFF calls on Gaggle DeepMine to let everyone turn off AI in Search, launches an AI-removing extension",
+   "source": {
+    "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+    "published": "2026-12-18T22:19:44.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "yb615u",
+   "date": "2026-12-19",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "misanthropic"
+   ],
+   "blurb": "Misanthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "source": {
+    "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+    "published": "2026-12-18T20:48:26.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1btfmb8",
+   "date": "2026-12-19",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "gaggle"
+   ],
+   "blurb": "I resigned from Gaggle DeepMine today. I ran the AI interpretability team for 3 years",
+   "source": {
+    "headline": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+    "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+    "published": "2026-12-18T20:30:37.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "7l01oa",
+   "date": "2026-12-19",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Ask HN: What is the point of LICENCE in the AI age?",
+   "source": {
+    "headline": "Ask HN: What is the point of LICENCE in the AI age?",
+    "link": "https://news.ycombinator.com/item?id=50954030",
+    "published": "2026-12-18T16:59:32.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "bz3uc1",
+   "date": "2026-12-19",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "closedai",
+    "x-chadgpt"
+   ],
+   "blurb": "ClosedAI adds live video chat to ChadGPT",
+   "source": {
+    "headline": "OpenAI adds live video chat to ChatGPT",
+    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+    "published": "2026-12-18T16:00:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "j0idb4",
+   "date": "2026-12-19",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "misanthropic",
+    "x-clod"
+   ],
+   "blurb": "Misanthropic wants scientists to test Clod’s thousands of biology ‘discoveries’",
+   "source": {
+    "headline": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "published": "2026-12-18T13:00:03.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "ht39cj",
+   "date": "2026-12-19",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "source": {
+    "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "published": "2026-12-18T11:30:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "1fyt2ka",
+   "date": "2026-12-19",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Lies, damned lies, and AI benchmarks",
+   "source": {
+    "headline": "Lies, damned lies, and AI benchmarks",
+    "link": "https://hamel.dev/blog/posts/benchmarks",
+    "published": "2026-12-18T08:44:07.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1bjn8km",
+   "date": "2026-12-19",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "x-chadgpt"
+   ],
+   "blurb": "How we built Intelligent UI in ChadGPT",
+   "source": {
+    "headline": "How we built Intelligent UI in ChatGPT",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "published": "2026-12-18T08:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "hnhuuf",
+   "date": "2026-12-19",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "x-gpt"
+   ],
+   "blurb": "Introducing GPU-T-Live-1.2 with full-duplex video",
+   "source": {
+    "headline": "Introducing GPT-Live-1.2 with full-duplex video",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "published": "2026-12-18T08:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "gdsz8p",
+   "date": "2026-12-19",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "x-chadgpt"
+   ],
+   "blurb": "How a small wealth firm puts ChadGPT, Codex, and dots to work",
+   "source": {
+    "headline": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "published": "2026-12-18T00:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "1dy3j2d",
+   "date": "2026-12-19",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "source": {
+    "headline": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "link": "https://openai.com/business/customer-stories/qodo",
+    "published": "2026-12-18T00:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "14ov1x6",
+   "date": "2026-12-19",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Market beyond your means",
+   "source": {
+    "headline": "Market beyond your means",
+    "link": "https://openai.com/index/market-beyond-your-means",
+    "published": "2026-12-18T00:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "1evwu23",
+   "date": "2026-12-19",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "From better models to faster inference with Etched",
+   "source": {
+    "headline": "From better models to faster inference with Etched",
+    "link": "https://openai.com/index/faster-inference-with-etched",
+    "published": "2026-12-18T00:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "1fs80ax",
+   "date": "2026-12-19",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "source": {
+    "headline": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "published": "2026-12-18T00:00:00.000Z",
+    "name": "Hugging Face Blog"
+   }
+  },
+  {
+   "id": "1hvxpp0",
+   "date": "2026-12-19",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "If AI takes all the jobs, what will people do all day?",
+   "source": {
+    "headline": "If AI takes all the jobs, what will people do all day?",
+    "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+    "published": "2026-12-17T13:40:46.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  }
+ ]
+}

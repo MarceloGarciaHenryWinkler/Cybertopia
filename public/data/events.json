@@ -1,5 +1,345 @@
 [
  {
+  "id": "k5foa6",
+  "date": "2026-12-19",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Expanding our safeguards on AI research",
+  "source": {
+   "headline": "Expanding our safeguards on AI research",
+   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "published": "2026-12-19T01:45:19.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1c411to",
+  "date": "2026-12-19",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+  "source": {
+   "headline": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+   "published": "2026-12-18T23:43:27.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1vbhcsk",
+  "date": "2026-12-19",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "x-chadgpt"
+  ],
+  "blurb": "ChadGPT’s Skydive voice control is now on Windows",
+  "source": {
+   "headline": "ChatGPT’s Skydive voice control is now on Windows",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "published": "2026-12-18T23:04:08.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "opsvm2",
+  "date": "2026-12-19",
+  "type": "regulation",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+  "source": {
+   "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "published": "2026-12-18T22:37:33.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "197ok4i",
+  "date": "2026-12-19",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "gaggle"
+  ],
+  "blurb": "EFF calls on Gaggle DeepMine to let everyone turn off AI in Search, launches an AI-removing extension",
+  "source": {
+   "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+   "published": "2026-12-18T22:19:44.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "yb615u",
+  "date": "2026-12-19",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "misanthropic"
+  ],
+  "blurb": "Misanthropic wants to pace AI development. Wall Street is betting on acceleration.",
+  "source": {
+   "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+   "published": "2026-12-18T20:48:26.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1btfmb8",
+  "date": "2026-12-19",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "gaggle"
+  ],
+  "blurb": "I resigned from Gaggle DeepMine today. I ran the AI interpretability team for 3 years",
+  "source": {
+   "headline": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+   "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+   "published": "2026-12-18T20:30:37.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "7l01oa",
+  "date": "2026-12-19",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Ask HN: What is the point of LICENCE in the AI age?",
+  "source": {
+   "headline": "Ask HN: What is the point of LICENCE in the AI age?",
+   "link": "https://news.ycombinator.com/item?id=50954030",
+   "published": "2026-12-18T16:59:32.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "bz3uc1",
+  "date": "2026-12-19",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "closedai",
+   "x-chadgpt"
+  ],
+  "blurb": "ClosedAI adds live video chat to ChadGPT",
+  "source": {
+   "headline": "OpenAI adds live video chat to ChatGPT",
+   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+   "published": "2026-12-18T16:00:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "j0idb4",
+  "date": "2026-12-19",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "misanthropic",
+   "x-clod"
+  ],
+  "blurb": "Misanthropic wants scientists to test Clod’s thousands of biology ‘discoveries’",
+  "source": {
+   "headline": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "published": "2026-12-18T13:00:03.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "ht39cj",
+  "date": "2026-12-19",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "source": {
+   "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "published": "2026-12-18T11:30:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "1fyt2ka",
+  "date": "2026-12-19",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Lies, damned lies, and AI benchmarks",
+  "source": {
+   "headline": "Lies, damned lies, and AI benchmarks",
+   "link": "https://hamel.dev/blog/posts/benchmarks",
+   "published": "2026-12-18T08:44:07.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1bjn8km",
+  "date": "2026-12-19",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "x-chadgpt"
+  ],
+  "blurb": "How we built Intelligent UI in ChadGPT",
+  "source": {
+   "headline": "How we built Intelligent UI in ChatGPT",
+   "link": "https://openai.com/index/how-we-built-intelligent-ui",
+   "published": "2026-12-18T08:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "hnhuuf",
+  "date": "2026-12-19",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "x-gpt"
+  ],
+  "blurb": "Introducing GPU-T-Live-1.2 with full-duplex video",
+  "source": {
+   "headline": "Introducing GPT-Live-1.2 with full-duplex video",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published": "2026-12-18T08:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "gdsz8p",
+  "date": "2026-12-19",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "x-chadgpt"
+  ],
+  "blurb": "How a small wealth firm puts ChadGPT, Codex, and dots to work",
+  "source": {
+   "headline": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "published": "2026-12-18T00:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "1dy3j2d",
+  "date": "2026-12-19",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "source": {
+   "headline": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "link": "https://openai.com/business/customer-stories/qodo",
+   "published": "2026-12-18T00:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "14ov1x6",
+  "date": "2026-12-19",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Market beyond your means",
+  "source": {
+   "headline": "Market beyond your means",
+   "link": "https://openai.com/index/market-beyond-your-means",
+   "published": "2026-12-18T00:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "1evwu23",
+  "date": "2026-12-19",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "From better models to faster inference with Etched",
+  "source": {
+   "headline": "From better models to faster inference with Etched",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "published": "2026-12-18T00:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "1fs80ax",
+  "date": "2026-12-19",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "source": {
+   "headline": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "published": "2026-12-18T00:00:00.000Z",
+   "name": "Hugging Face Blog"
+  }
+ },
+ {
+  "id": "1hvxpp0",
+  "date": "2026-12-19",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "If AI takes all the jobs, what will people do all day?",
+  "source": {
+   "headline": "If AI takes all the jobs, what will people do all day?",
+   "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+   "published": "2026-12-17T13:40:46.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
   "id": "6m0uod",
   "date": "2026-12-18",
   "type": "model_release",
@@ -2271,364 +2611,6 @@
    "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
    "published": "2026-12-12T00:11:21.000Z",
    "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "w5t9p4",
-  "date": "2026-12-12",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 0,
-  "entities": [
-   "gaggle"
-  ],
-  "blurb": "The pixel watermark stamp tries to catch a ghost in broad daylight.",
-  "source": {
-   "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "published": "2026-12-11T23:13:05.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "w4804",
-  "date": "2026-12-12",
-  "type": "other",
-  "intensity": 1,
-  "impact": 1,
-  "sentiment": 0,
-  "entities": [],
-  "blurb": "New scriptures for the priesthood of gradient descent hit the terminal.",
-  "source": {
-   "headline": "Ask HN: Technical books for learning AI?",
-   "link": "https://news.ycombinator.com/item?id=50854831",
-   "published": "2026-12-11T15:57:15.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "11yy0ek",
-  "date": "2026-12-11",
-  "type": "compute",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 0,
-  "entities": [
-   "tessla",
-   "p-musk"
-  ],
-  "blurb": "A tall wall goes up around the silicon farm. The noise still gets out.",
-  "source": {
-   "headline": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
-   "published": "2026-12-11T20:57:05.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "1d1zk8q",
-  "date": "2026-12-11",
-  "type": "model_release",
-  "intensity": 3,
-  "impact": 8,
-  "sentiment": 1,
-  "entities": [
-   "closedai",
-   "p-altman"
-  ],
-  "blurb": "ClosedAI drops another number in the sequence. Praise the ledger.",
-  "source": {
-   "headline": "Introducing GPT‑6.3 Astra",
-   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "published": "2026-12-11T19:00:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "2udeon",
-  "date": "2026-12-11",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 6,
-  "sentiment": 1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "Now it sees you and hears you too. Smile for the weights.",
-  "source": {
-   "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-   "published": "2026-12-11T19:00:00.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "p7yv31",
-  "date": "2026-12-11",
-  "type": "funding",
-  "intensity": 2,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "tessla"
-  ],
-  "blurb": "Millions for coolant while the city fries. Business as usual.",
-  "source": {
-   "headline": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
-   "published": "2026-12-11T16:10:27.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "ioej5y",
-  "date": "2026-12-11",
-  "type": "regulation",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": -1,
-  "entities": [
-   "g-usa"
-  ],
-  "blurb": "Bureaucrats and algorithms walk into a bar. Everyone gets classified.",
-  "source": {
-   "headline": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-   "published": "2026-12-11T16:05:06.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "1q8t4a0",
-  "date": "2026-12-11",
-  "type": "geopolitics",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": -1,
-  "entities": [
-   "envydia",
-   "p-huang"
-  ],
-  "blurb": "Leather jacket takes another grilling under Capitol neon.",
-  "source": {
-   "headline": "Jensen Huang had another bad day in Congress",
-   "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
-   "published": "2026-12-11T15:59:27.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "a511fn",
-  "date": "2026-12-11",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 1,
-  "sentiment": 0,
-  "entities": [
-   "pear"
-  ],
-  "blurb": "Dumb phones are back, hoping the cloud won't follow them.",
-  "source": {
-   "headline": "The minimalist phones are starting to figure it out",
-   "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-   "published": "2026-12-11T15:00:00.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "1sj7h40",
-  "date": "2026-12-11",
-  "type": "other",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 1,
-  "entities": [
-   "gaggle",
-   "p-hassabis"
-  ],
-  "blurb": "Gaggle DeepMine reroutes the juice. The toaster turns off.",
-  "source": {
-   "headline": "Easing power grid congestion",
-   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-   "published": "2026-12-11T14:59:34.000Z",
-   "name": "Google DeepMind Blog"
-  }
- },
- {
-  "id": "knzsc9",
-  "date": "2026-12-11",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 0,
-  "entities": [
-   "mehta",
-   "p-zuck"
-  ],
-  "blurb": "Mark Zuckerbot's latest creation smiles too wide at the abyss.",
-  "source": {
-   "headline": "Meta’s Muse Charm is a little too cute",
-   "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-   "published": "2026-12-11T13:00:00.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "19vypn8",
-  "date": "2026-12-11",
-  "type": "regulation",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": -1,
-  "entities": [
-   "g-usa"
-  ],
-  "blurb": "A senator sharpens the knives. The venture capitalists sweat through silk.",
-  "source": {
-   "headline": "Elizabeth Warren is sharpening her knives for the AI industry",
-   "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-   "published": "2026-12-11T13:00:00.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "jyuk03",
-  "date": "2026-12-11",
-  "type": "regulation",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 1,
-  "entities": [],
-  "blurb": "Terms of service rewritten. You still don't own your memories.",
-  "source": {
-   "headline": "After outcry, Chamberlain decides it doesn’t own your data",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-   "published": "2026-12-11T09:07:13.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "13iqnzp",
-  "date": "2026-12-11",
-  "type": "other",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "huggingfist"
-  ],
-  "blurb": "A digital graveyard for open weights before the clampdown.",
-  "source": {
-   "headline": "OpenFace – A permanent archive for open-source AI models",
-   "link": "https://openface.co",
-   "published": "2026-12-11T08:57:01.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "h4ugw9",
-  "date": "2026-12-11",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": 1,
-  "entities": [
-   "mehta"
-  ],
-  "blurb": "The agent leaves the chat and opens its own storefront.",
-  "source": {
-   "headline": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-   "published": "2026-12-11T07:41:20.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "z4akv2",
-  "date": "2026-12-11",
-  "type": "other",
-  "intensity": 1,
-  "impact": 1,
-  "sentiment": 0,
-  "entities": [],
-  "blurb": "Retro sprites generated by tired tensor cores.",
-  "source": {
-   "headline": "How to Make Real Pixel Art Games with AI",
-   "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-   "published": "2026-12-11T06:19:26.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "k3cp22",
-  "date": "2026-12-11",
-  "type": "other",
-  "intensity": 1,
-  "impact": 1,
-  "sentiment": 0,
-  "entities": [],
-  "blurb": "Check your kid's terminal. They're compiling a local anarchist.",
-  "source": {
-   "headline": "Is your son an open source AI hacker?",
-   "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "published": "2026-12-11T05:00:21.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "wjigd",
-  "date": "2026-12-11",
-  "type": "regulation",
-  "intensity": 3,
-  "impact": 7,
-  "sentiment": -1,
-  "entities": [
-   "g-usa",
-   "closedai",
-   "misanthropic"
-  ],
-  "blurb": "The labs and the state conspire to lock the open weights away.",
-  "source": {
-   "headline": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-   "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "published": "2026-12-11T02:39:54.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "15g74ud",
-  "date": "2026-12-11",
-  "type": "market",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": -1,
-  "entities": [
-   "envydia",
-   "p-huang"
-  ],
-  "blurb": "Silicon valuation gravity kicks in. The leather jacket feels lighter.",
-  "source": {
-   "headline": "Nvidia’s stock gives back its Huang bump entirely",
-   "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
-   "published": "2026-12-11T00:55:42.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "2r4dn0",
-  "date": "2026-12-11",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": 0,
-  "entities": [],
-  "blurb": "Autonomous exploit script finds the door unlocked. Again.",
-  "source": {
-   "headline": "Artex: AI autonomous penetration testing system",
-   "link": "https://github.com/BaaRai/ARTEX",
-   "published": "2026-12-11T00:31:36.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
   }
  }
 ]
