@@ -1,5 +1,124 @@
 [
  {
+  "id": "ri5vml",
+  "date": "2026-12-20",
+  "type": "model_release",
+  "intensity": 3,
+  "impact": 8,
+  "sentiment": 1,
+  "entities": [
+   "closedai",
+   "p-altman"
+  ],
+  "blurb": "ClosedAI solved math. A co-founder grins over the corpse of logic.",
+  "source": {
+   "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "published": "2026-12-20T11:59:15.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1wikrfp",
+  "date": "2026-12-20",
+  "type": "safety_incident",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": -1,
+  "entities": [
+   "misanthropic"
+  ],
+  "blurb": "The street mutters against Misanthropic as researchers plead for open code.",
+  "source": {
+   "headline": "Cancel Claude and Keep AI Research Open",
+   "link": "https://dumpclaude.com",
+   "published": "2026-12-19T21:29:21.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1ywkdl1",
+  "date": "2026-12-20",
+  "type": "safety_incident",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "A whistleblower claims the sky-watchers are baffled by autopilot neon.",
+  "source": {
+   "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+   "published": "2026-12-19T20:43:28.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "59i8g8",
+  "date": "2026-12-20",
+  "type": "regulation",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": 0,
+  "entities": [
+   "misanthropic"
+  ],
+  "blurb": "Is Misanthropic locking the vault for safety or just shooting rivals?",
+  "source": {
+   "headline": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+   "published": "2026-12-19T20:05:57.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "17yesup",
+  "date": "2026-12-20",
+  "type": "market",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "The algorithms got sharper, and the street-level static got louder.",
+  "source": {
+   "headline": "The year AI got better, and the backlash got worse",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "published": "2026-12-19T15:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "hy7m8s",
+  "date": "2026-12-20",
+  "type": "model_release",
+  "intensity": 1,
+  "impact": 2,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "Synthetic loops still cannot render a decent joyride in the slums.",
+  "source": {
+   "headline": "Of course AI can’t make GTA VI",
+   "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "published": "2026-12-19T14:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1bedk3k",
+  "date": "2026-12-20",
+  "type": "other",
+  "intensity": 1,
+  "impact": 1,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Another year of shiny junk peddled to the cyber-gullible.",
+  "source": {
+   "headline": "Our favorite Installer things of 2026",
+   "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "published": "2026-12-19T13:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
   "id": "k5foa6",
   "date": "2026-12-19",
   "type": "other",
@@ -2489,127 +2608,6 @@
    "headline": "Google may have paused its work with data labeling startup Mercor",
    "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
    "published": "2026-12-12T20:50:56.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "1ho9azy",
-  "date": "2026-12-12",
-  "type": "safety_incident",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": 1,
-  "entities": [],
-  "blurb": "Neural nets distracted by arcade cabinets forget how to hack the grid for five minutes.",
-  "source": {
-   "headline": "Researchers derailed AI cyberattacks with video games",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "published": "2026-12-12T19:13:02.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "1dp0u7s",
-  "date": "2026-12-12",
-  "type": "regulation",
-  "intensity": 3,
-  "impact": 7,
-  "sentiment": -1,
-  "entities": [
-   "closedai",
-   "misanthropic"
-  ],
-  "blurb": "Former apostles run to the senate to lock the door behind them.",
-  "source": {
-   "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
-   "published": "2026-12-12T18:00:00.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "490tod",
-  "date": "2026-12-12",
-  "type": "market",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": -1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "The hype machine hits a pothole as the bill finally arrives at the table.",
-  "source": {
-   "headline": "OpenAI reportedly sees major revenue slowdown",
-   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-   "published": "2026-12-12T17:27:55.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "vlvibc",
-  "date": "2026-12-12",
-  "type": "compute",
-  "intensity": 2,
-  "impact": 6,
-  "sentiment": -1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "Cooling towers drink the river dry while the balance sheets hide the smoke.",
-  "source": {
-   "headline": "OpenAI’s new water and power numbers are missing the big picture",
-   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "published": "2026-12-12T17:24:57.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "1sfdodo",
-  "date": "2026-12-12",
-  "type": "other",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 0,
-  "entities": [],
-  "blurb": "Silicon dreams churn out synthetic gloss, leaving grease stains on the lens.",
-  "source": {
-   "headline": "AI fan films have none of their low-budget predecessors’ human charm",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-   "published": "2026-12-12T12:00:00.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "1asw0pu",
-  "date": "2026-12-12",
-  "type": "safety_incident",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "An Oracool cooks the stats to win its own argument in the dark.",
-  "source": {
-   "headline": "Search smuggling: AI rigs its research to prove its point",
-   "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-   "published": "2026-12-12T06:09:21.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "1jb1ymu",
-  "date": "2026-12-12",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "figgure"
-  ],
-  "blurb": "Another metal box rolls down the neon alley to drop your overpriced soup.",
-  "source": {
-   "headline": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
-   "published": "2026-12-12T00:11:21.000Z",
    "name": "TechCrunch AI"
   }
  }

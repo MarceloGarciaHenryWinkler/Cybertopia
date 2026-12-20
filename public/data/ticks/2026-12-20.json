@@ -1,0 +1,126 @@
+{
+ "day": "2026-12-20",
+ "cityDay": 11,
+ "classifier": "gemini-3.5-flash-lite",
+ "events": [
+  {
+   "id": "ri5vml",
+   "date": "2026-12-20",
+   "type": "model_release",
+   "intensity": 3,
+   "impact": 8,
+   "sentiment": 1,
+   "entities": [
+    "closedai",
+    "p-altman"
+   ],
+   "blurb": "ClosedAI solved math. A co-founder grins over the corpse of logic.",
+   "source": {
+    "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "published": "2026-12-20T11:59:15.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1wikrfp",
+   "date": "2026-12-20",
+   "type": "safety_incident",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [
+    "misanthropic"
+   ],
+   "blurb": "The street mutters against Misanthropic as researchers plead for open code.",
+   "source": {
+    "headline": "Cancel Claude and Keep AI Research Open",
+    "link": "https://dumpclaude.com",
+    "published": "2026-12-19T21:29:21.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1ywkdl1",
+   "date": "2026-12-20",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "A whistleblower claims the sky-watchers are baffled by autopilot neon.",
+   "source": {
+    "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+    "published": "2026-12-19T20:43:28.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "59i8g8",
+   "date": "2026-12-20",
+   "type": "regulation",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": 0,
+   "entities": [
+    "misanthropic"
+   ],
+   "blurb": "Is Misanthropic locking the vault for safety or just shooting rivals?",
+   "source": {
+    "headline": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+    "published": "2026-12-19T20:05:57.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "17yesup",
+   "date": "2026-12-20",
+   "type": "market",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "The algorithms got sharper, and the street-level static got louder.",
+   "source": {
+    "headline": "The year AI got better, and the backlash got worse",
+    "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "published": "2026-12-19T15:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "hy7m8s",
+   "date": "2026-12-20",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Synthetic loops still cannot render a decent joyride in the slums.",
+   "source": {
+    "headline": "Of course AI can’t make GTA VI",
+    "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "published": "2026-12-19T14:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1bedk3k",
+   "date": "2026-12-20",
+   "type": "other",
+   "intensity": 1,
+   "impact": 1,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Another year of shiny junk peddled to the cyber-gullible.",
+   "source": {
+    "headline": "Our favorite Installer things of 2026",
+    "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "published": "2026-12-19T13:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  }
+ ]
+}
