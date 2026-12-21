@@ -1,5 +1,295 @@
 [
  {
+  "id": "1snl9i4",
+  "date": "2026-12-21",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "amazoom"
+  ],
+  "blurb": "AI agent Instinct now lets you browse Amazoom, but you’ll need to use Alexa to check out",
+  "source": {
+   "headline": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+   "published": "2026-12-21T14:52:36.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1091eux",
+  "date": "2026-12-21",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "closedai",
+   "perplexed"
+  ],
+  "blurb": "ClosedAI thinks ‘Perplexed’ could help put a speed limit on AI. Researchers see some blind spots",
+  "source": {
+   "headline": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+   "published": "2026-12-21T14:34:10.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1pc6n22",
+  "date": "2026-12-21",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "closedai"
+  ],
+  "blurb": "Introducing ClosedAI Voyager",
+  "source": {
+   "headline": "Introducing OpenAI Voyager",
+   "link": "https://openai.com/index/voyager",
+   "published": "2026-12-21T14:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "1xj3axe",
+  "date": "2026-12-21",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "When we look at AI all we see is ourselves",
+  "source": {
+   "headline": "When we look at AI all we see is ourselves",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "published": "2026-12-21T12:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1ptzocn",
+  "date": "2026-12-21",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "x-gpt"
+  ],
+  "blurb": "GPU-T-Ada helps physicists make progress on decades-old problems",
+  "source": {
+   "headline": "GPT-Ada helps physicists make progress on decades-old problems",
+   "link": "https://openai.com/index/gpt-ada-physics",
+   "published": "2026-12-21T06:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "17zhu9y",
+  "date": "2026-12-21",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "The next generation of game development",
+  "source": {
+   "headline": "The next generation of game development",
+   "link": "https://openai.com/index/next-generation-game-development",
+   "published": "2026-12-21T05:44:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "oaexp0",
+  "date": "2026-12-21",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "closedai"
+  ],
+  "blurb": "ClosedAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+  "source": {
+   "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "published": "2026-12-21T02:03:04.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1ythcn8",
+  "date": "2026-12-21",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "EY study finds AI value is lost where work hasn’t been redesigned",
+  "source": {
+   "headline": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "published": "2026-12-21T01:58:31.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1vlvawl",
+  "date": "2026-12-21",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "closedai"
+  ],
+  "blurb": "ClosedAI halts AI experiment after agents begin pursuing own goals",
+  "source": {
+   "headline": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
+   "published": "2026-12-21T01:45:19.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "osy8te",
+  "date": "2026-12-21",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "misanthropic",
+   "x-clod"
+  ],
+  "blurb": "Misanthropic to block Clod from being used to pretrain new AI models",
+  "source": {
+   "headline": "Anthropic to block Claude from being used to pretrain new AI models",
+   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "published": "2026-12-21T01:30:52.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1wgnjkt",
+  "date": "2026-12-21",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+  "source": {
+   "headline": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+   "published": "2026-12-21T01:00:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "yef7k1",
+  "date": "2026-12-21",
+  "type": "regulation",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "misanthropic"
+  ],
+  "blurb": "Misanthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+  "source": {
+   "headline": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "published": "2026-12-21T00:41:17.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1t1j4an",
+  "date": "2026-12-21",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "‘Dune’ director says ‘there’s no AI in the film’",
+  "source": {
+   "headline": "‘Dune’ director says ‘there’s no AI in the film’",
+   "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+   "published": "2026-12-20T21:48:42.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "30nnso",
+  "date": "2026-12-21",
+  "type": "geopolitics",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "US Senate passes new chip export controls",
+  "source": {
+   "headline": "US Senate passes new chip export controls",
+   "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+   "published": "2026-12-20T21:05:06.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "x7pom",
+  "date": "2026-12-21",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+  "source": {
+   "headline": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+   "published": "2026-12-20T17:26:34.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "6qi1lz",
+  "date": "2026-12-21",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+  "source": {
+   "headline": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+   "published": "2026-12-20T16:10:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1ac4o7b",
+  "date": "2026-12-21",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Ask HN: Future of AI?",
+  "source": {
+   "headline": "Ask HN: Future of AI?",
+   "link": "https://news.ycombinator.com/item?id=50977135",
+   "published": "2026-12-20T14:12:38.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
   "id": "ri5vml",
   "date": "2026-12-20",
   "type": "model_release",
@@ -2305,309 +2595,6 @@
    "headline": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
    "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
    "published": "2026-12-14T17:00:00.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "ft7qfc",
-  "date": "2026-12-15",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 6,
-  "sentiment": 1,
-  "entities": [
-   "gaggle"
-  ],
-  "blurb": "Gaggle DeepMine rolls out agents to chase shadows.",
-  "source": {
-   "headline": "Google’s new Gemini agent takes on Muse and Instinct",
-   "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
-   "published": "2026-12-14T17:00:00.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "96dgfh",
-  "date": "2026-12-15",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 4,
-  "sentiment": 1,
-  "entities": [
-   "gaggle"
-  ],
-  "blurb": "Gaggle DeepMine gives its search engine a fresh coat of autonomy.",
-  "source": {
-   "headline": "Gemini AI is getting a Muse-like agentic makeover",
-   "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-   "published": "2026-12-14T17:00:00.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "lsmgsj",
-  "date": "2026-12-15",
-  "type": "safety_incident",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": -1,
-  "entities": [
-   "mehta"
-  ],
-  "blurb": "Meh-ta caught scanning millions of titles while nobody was looking.",
-  "source": {
-   "headline": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-   "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-   "published": "2026-12-14T15:27:04.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "17dmsdx",
-  "date": "2026-12-15",
-  "type": "market",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "Stack boss insists the forum is fine despite the synth-plague.",
-  "source": {
-   "headline": "Stack Overflow’s boss insists it isn’t dying",
-   "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-   "published": "2026-12-14T15:00:00.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "xqp5yg",
-  "date": "2026-12-15",
-  "type": "other",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "Coders seek solace from the incoming silicon wave on forums.",
-  "source": {
-   "headline": "Ask HN: How do you deal with AI anxiety?",
-   "link": "https://news.ycombinator.com/item?id=50890747",
-   "published": "2026-12-14T14:50:12.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "1ejwf81",
-  "date": "2026-12-15",
-  "type": "other",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 0,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "ClosedAI ponders humanity's fate while cashing the compute invoice.",
-  "source": {
-   "headline": "Preserving human understanding in the age of superintelligence",
-   "link": "https://openai.com/index/preserving-human-understanding",
-   "published": "2026-12-14T12:00:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "1vpdd9p",
-  "date": "2026-12-15",
-  "type": "market",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "Younger eyes grow weary of endless algorithmic sludge.",
-  "source": {
-   "headline": "Young viewers are losing interest in AI-made content",
-   "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-   "published": "2026-12-14T01:37:28.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "1lyuetb",
-  "date": "2026-12-15",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "ClosedAI code-gen finds a home in distant software shops.",
-  "source": {
-   "headline": "How teams across MIXI build software with Codex",
-   "link": "https://openai.com/business/customer-stories/mixi-codex",
-   "published": "2026-12-14T00:00:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "2o43cw",
-  "date": "2026-12-15",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "Designers turn daydreams into boilerplate with ClosedAI gear.",
-  "source": {
-   "headline": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "published": "2026-12-14T00:00:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "bwqdql",
-  "date": "2026-12-15",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "Ollive AI keeps rogue agents chained using API tokens.",
-  "source": {
-   "headline": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "published": "2026-12-14T00:00:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "4bjxhk",
-  "date": "2026-12-15",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 4,
-  "sentiment": 1,
-  "entities": [
-   "pear"
-  ],
-  "blurb": "Pear Inc teases smart glasses and endless iterations of rectangles.",
-  "source": {
-   "headline": "In 2027, Apple could launch smart glasses and so many iPhones",
-   "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-   "published": "2026-12-13T21:51:05.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "149berv",
-  "date": "2026-12-15",
-  "type": "safety_incident",
-  "intensity": 2,
-  "impact": 6,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "An autonomous agent cracks copy protection using stolen monitor keys.",
-  "source": {
-   "headline": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-   "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
-   "published": "2026-12-12T21:18:38.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "1dos36n",
-  "date": "2026-12-13",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 0,
-  "entities": [
-   "misanthropic",
-   "p-amodei",
-   "x-clod"
-  ],
-  "blurb": "Users swear they just want safety while the model quietly reads their souls.",
-  "source": {
-   "headline": "Claude users’ biggest request is AI safety",
-   "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-   "published": "2026-12-13T19:33:17.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "1sramyz",
-  "date": "2026-12-13",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": 1,
-  "entities": [
-   "huggingfist"
-  ],
-  "blurb": "Infinite noise generated in record time to drown out what little truth remained.",
-  "source": {
-   "headline": "AI is writing the equivalent of the public internet every 15 days",
-   "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-   "published": "2026-12-13T19:06:06.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "1057jjy",
-  "date": "2026-12-13",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": -1,
-  "entities": [
-   "midjourneyman",
-   "stabbility"
-  ],
-  "blurb": "More horned warlords on neon steeds roll off the synthetic assembly line.",
-  "source": {
-   "headline": "There’s more to the AI viking slop that’s circulating the internet",
-   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
-   "published": "2026-12-13T16:00:00.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "1c75pq7",
-  "date": "2026-12-13",
-  "type": "safety_incident",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 0,
-  "entities": [
-   "closedai",
-   "misanthropic"
-  ],
-  "blurb": "Hackerbots distracted by falling blocks temporarily forget to steal your assets.",
-  "source": {
-   "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-   "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
-   "published": "2026-12-13T15:00:00.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "6umua",
-  "date": "2026-12-12",
-  "type": "market",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": -1,
-  "entities": [
-   "closedai",
-   "scaled"
-  ],
-  "blurb": "A data vendor feels the chill as mega-labs rethink their hunger for cheap text.",
-  "source": {
-   "headline": "Google may have paused its work with data labeling startup Mercor",
-   "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
-   "published": "2026-12-12T20:50:56.000Z",
    "name": "TechCrunch AI"
   }
  }

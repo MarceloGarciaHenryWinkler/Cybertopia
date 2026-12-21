@@ -1,0 +1,297 @@
+{
+ "day": "2026-12-21",
+ "cityDay": 12,
+ "classifier": "keywords",
+ "events": [
+  {
+   "id": "1snl9i4",
+   "date": "2026-12-21",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "amazoom"
+   ],
+   "blurb": "AI agent Instinct now lets you browse Amazoom, but you’ll need to use Alexa to check out",
+   "source": {
+    "headline": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+    "published": "2026-12-21T14:52:36.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1091eux",
+   "date": "2026-12-21",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "closedai",
+    "perplexed"
+   ],
+   "blurb": "ClosedAI thinks ‘Perplexed’ could help put a speed limit on AI. Researchers see some blind spots",
+   "source": {
+    "headline": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+    "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+    "published": "2026-12-21T14:34:10.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1pc6n22",
+   "date": "2026-12-21",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "Introducing ClosedAI Voyager",
+   "source": {
+    "headline": "Introducing OpenAI Voyager",
+    "link": "https://openai.com/index/voyager",
+    "published": "2026-12-21T14:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "1xj3axe",
+   "date": "2026-12-21",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "When we look at AI all we see is ourselves",
+   "source": {
+    "headline": "When we look at AI all we see is ourselves",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "published": "2026-12-21T12:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1ptzocn",
+   "date": "2026-12-21",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "x-gpt"
+   ],
+   "blurb": "GPU-T-Ada helps physicists make progress on decades-old problems",
+   "source": {
+    "headline": "GPT-Ada helps physicists make progress on decades-old problems",
+    "link": "https://openai.com/index/gpt-ada-physics",
+    "published": "2026-12-21T06:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "17zhu9y",
+   "date": "2026-12-21",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "The next generation of game development",
+   "source": {
+    "headline": "The next generation of game development",
+    "link": "https://openai.com/index/next-generation-game-development",
+    "published": "2026-12-21T05:44:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "oaexp0",
+   "date": "2026-12-21",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "ClosedAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "source": {
+    "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "published": "2026-12-21T02:03:04.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1ythcn8",
+   "date": "2026-12-21",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "source": {
+    "headline": "EY study finds AI value is lost where work hasn’t been redesigned",
+    "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "published": "2026-12-21T01:58:31.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1vlvawl",
+   "date": "2026-12-21",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "ClosedAI halts AI experiment after agents begin pursuing own goals",
+   "source": {
+    "headline": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
+    "published": "2026-12-21T01:45:19.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "osy8te",
+   "date": "2026-12-21",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "misanthropic",
+    "x-clod"
+   ],
+   "blurb": "Misanthropic to block Clod from being used to pretrain new AI models",
+   "source": {
+    "headline": "Anthropic to block Claude from being used to pretrain new AI models",
+    "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "published": "2026-12-21T01:30:52.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1wgnjkt",
+   "date": "2026-12-21",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "source": {
+    "headline": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+    "published": "2026-12-21T01:00:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "yef7k1",
+   "date": "2026-12-21",
+   "type": "regulation",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "misanthropic"
+   ],
+   "blurb": "Misanthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "source": {
+    "headline": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "published": "2026-12-21T00:41:17.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1t1j4an",
+   "date": "2026-12-21",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "‘Dune’ director says ‘there’s no AI in the film’",
+   "source": {
+    "headline": "‘Dune’ director says ‘there’s no AI in the film’",
+    "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+    "published": "2026-12-20T21:48:42.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "30nnso",
+   "date": "2026-12-21",
+   "type": "geopolitics",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "US Senate passes new chip export controls",
+   "source": {
+    "headline": "US Senate passes new chip export controls",
+    "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+    "published": "2026-12-20T21:05:06.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "x7pom",
+   "date": "2026-12-21",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "source": {
+    "headline": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+    "published": "2026-12-20T17:26:34.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "6qi1lz",
+   "date": "2026-12-21",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "source": {
+    "headline": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+    "published": "2026-12-20T16:10:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1ac4o7b",
+   "date": "2026-12-21",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Ask HN: Future of AI?",
+   "source": {
+    "headline": "Ask HN: Future of AI?",
+    "link": "https://news.ycombinator.com/item?id=50977135",
+    "published": "2026-12-20T14:12:38.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  }
+ ]
+}
