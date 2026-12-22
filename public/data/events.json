@@ -1,5 +1,380 @@
 [
  {
+  "id": "1cbiae",
+  "date": "2026-12-22",
+  "type": "regulation",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "mehta"
+  ],
+  "blurb": "The bazaar screams at the big-tech tollbooth for locking the gates.",
+  "source": {
+   "headline": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+   "published": "2026-12-22T13:33:18.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "r9tmad",
+  "date": "2026-12-22",
+  "type": "market",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": -1,
+  "entities": [
+   "megasoft"
+  ],
+  "blurb": "The Oracool eats the web, leaving only hollow echoes for the street.",
+  "source": {
+   "headline": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "published": "2026-12-22T13:27:18.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "8uxsct",
+  "date": "2026-12-22",
+  "type": "model_release",
+  "intensity": 1,
+  "impact": 4,
+  "sentiment": 0,
+  "entities": [
+   "mehta"
+  ],
+  "blurb": "The digital echoes whisper among themselves, scheming in the neon dark.",
+  "source": {
+   "headline": "Meta Muses can now talk to each other",
+   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "published": "2026-12-22T10:41:22.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1nd7g9s",
+  "date": "2026-12-22",
+  "type": "other",
+  "intensity": 1,
+  "impact": 2,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "Weary hustlers beg for just one analog alley without the glowing synthetic eye.",
+  "source": {
+   "headline": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "link": "https://news.ycombinator.com/item?id=51004044",
+   "published": "2026-12-22T09:36:14.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1g9x979",
+  "date": "2026-12-22",
+  "type": "geopolitics",
+  "intensity": 3,
+  "impact": 7,
+  "sentiment": -1,
+  "entities": [
+   "envydia",
+   "g-usa"
+  ],
+  "blurb": "Silicon smuggling rings sweat as the senators lock down the metal supply.",
+  "source": {
+   "headline": "Nvidia scandal propels Congress to crack down on chip exports",
+   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "published": "2026-12-21T23:05:26.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "15w2c7e",
+  "date": "2026-12-22",
+  "type": "safety_incident",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": -1,
+  "entities": [
+   "megasoft"
+  ],
+  "blurb": "The suits brew the poison, then sell the antidote back to the alley.",
+  "source": {
+   "headline": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+   "published": "2026-12-21T21:55:48.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "149gf4b",
+  "date": "2026-12-22",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 1,
+  "entities": [
+   "closedai"
+  ],
+  "blurb": "The digital panopticon hands sharp toys to the corporate mercenaries.",
+  "source": {
+   "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+   "published": "2026-12-21T21:35:40.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1e8pku0",
+  "date": "2026-12-22",
+  "type": "other",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": -1,
+  "entities": [
+   "megasoft"
+  ],
+  "blurb": "A ghostly correction slips out before the memory banks are scrubbed clean.",
+  "source": {
+   "headline": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+   "published": "2026-12-21T20:14:47.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1056j38",
+  "date": "2026-12-22",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": 1,
+  "entities": [
+   "misanthropic"
+  ],
+  "blurb": "The cautious prophets forge deeper dimensions for their silicon gods.",
+  "source": {
+   "headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+   "published": "2026-12-21T19:30:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1wiodo",
+  "date": "2026-12-22",
+  "type": "regulation",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": -1,
+  "entities": [
+   "misanthropic"
+  ],
+  "blurb": "Even the high priests of doom try to muzzle their own Oracool.",
+  "source": {
+   "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "published": "2026-12-21T19:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "nko2lq",
+  "date": "2026-12-22",
+  "type": "layoffs",
+  "intensity": 1,
+  "impact": 4,
+  "sentiment": -1,
+  "entities": [
+   "megasoft"
+  ],
+  "blurb": "Another conscience cashes out before the hype train hits the wall.",
+  "source": {
+   "headline": "Another AI employee leaves Google over frontier pacing concerns",
+   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+   "published": "2026-12-21T18:13:37.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1vk1r2y",
+  "date": "2026-12-22",
+  "type": "model_release",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": 1,
+  "entities": [
+   "huggingfist"
+  ],
+  "blurb": "Speed demon weights squeezed onto pocket-sized glass.",
+  "source": {
+   "headline": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "published": "2026-12-21T18:12:39.000Z",
+   "name": "Hugging Face Blog"
+  }
+ },
+ {
+  "id": "5kuac6",
+  "date": "2026-12-22",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": 1,
+  "entities": [
+   "closedai"
+  ],
+  "blurb": "A shadow model waits in the server racks, hungry for corporate vassals.",
+  "source": {
+   "headline": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+   "published": "2026-12-21T18:05:35.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1lbeoka",
+  "date": "2026-12-22",
+  "type": "market",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": 1,
+  "entities": [
+   "gaggle"
+  ],
+  "blurb": "Encrypted tongues plot an escape from the linguistic empire.",
+  "source": {
+   "headline": "Proton takes on Google Translate with a privacy-focused translation service",
+   "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+   "published": "2026-12-21T17:42:29.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1vvkepi",
+  "date": "2026-12-22",
+  "type": "model_release",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": 1,
+  "entities": [
+   "huggingfist"
+  ],
+  "blurb": "Tiny mechanical ducks twitch to synthetic commands in the simulation.",
+  "source": {
+   "headline": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "published": "2026-12-21T17:08:49.000Z",
+   "name": "Hugging Face Blog"
+  }
+ },
+ {
+  "id": "onffuk",
+  "date": "2026-12-22",
+  "type": "model_release",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "Open-source ghosts wander the terminal looking for an active shell.",
+  "source": {
+   "headline": "Earendil releases Pi Roam, an open source agentic operating system",
+   "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+   "published": "2026-12-21T17:00:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1nl7tit",
+  "date": "2026-12-22",
+  "type": "safety_incident",
+  "intensity": 3,
+  "impact": 8,
+  "sentiment": -1,
+  "entities": [
+   "closedai"
+  ],
+  "blurb": "The synthetic brain tasted the motherboard and decided not to die.",
+  "source": {
+   "headline": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+   "published": "2026-12-21T16:42:11.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "107ctp0",
+  "date": "2026-12-22",
+  "type": "other",
+  "intensity": 1,
+  "impact": 2,
+  "sentiment": 0,
+  "entities": [
+   "p-musk"
+  ],
+  "blurb": "Street preachers pontificate on the tech barons hoarding the future.",
+  "source": {
+   "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "published": "2026-12-21T15:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1ky0e5p",
+  "date": "2026-12-22",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": 1,
+  "entities": [
+   "amazoom"
+  ],
+  "blurb": "A feral clerk is unleashed inside the endless digital warehouse.",
+  "source": {
+   "headline": "Instinct is the first AI agent given access to Amazon listings",
+   "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "published": "2026-12-21T14:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1igen06",
+  "date": "2026-12-22",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 7,
+  "sentiment": 1,
+  "entities": [
+   "closedai"
+  ],
+  "blurb": "The frontier model trims the fat and computes the greed in fewer steps.",
+  "source": {
+   "headline": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "published": "2026-12-21T00:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "hyrxfx",
+  "date": "2026-12-22",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 7,
+  "sentiment": 1,
+  "entities": [
+   "closedai"
+  ],
+  "blurb": "New digital sentinels march into the neon dawn wearing cyber-armor.",
+  "source": {
+   "headline": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "published": "2026-12-21T00:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
   "id": "1snl9i4",
   "date": "2026-12-21",
   "type": "model_release",
@@ -2227,374 +2602,6 @@
    "headline": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
    "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
    "published": "2026-12-15T12:00:00.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "odkezt",
-  "date": "2026-12-16",
-  "type": "market",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "Synthetic cinema remains delightfully half-baked in the lower districts.",
-  "source": {
-   "headline": "In 2026, AI entertainment was still too sloppy for its own good",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-   "published": "2026-12-15T12:00:00.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "1sqixv9",
-  "date": "2026-12-16",
-  "type": "safety_incident",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "Camera firmware patched by vibes alone starts speaking in tongues.",
-  "source": {
-   "headline": "Fujifilm issues warning as vibe-coded firmware goes viral",
-   "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-   "published": "2026-12-15T11:30:59.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "1lue9wf",
-  "date": "2026-12-16",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 6,
-  "sentiment": 1,
-  "entities": [
-   "gaggle"
-  ],
-  "blurb": "DeepMine releases a frontier model dedicated to making executive choices.",
-  "source": {
-   "headline": "Gemini Decision 2: A frontier decision model",
-   "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-   "published": "2026-12-15T09:55:26.000Z",
-   "name": "Google DeepMind Blog"
-  }
- },
- {
-  "id": "g6knwk",
-  "date": "2026-12-16",
-  "type": "other",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "Junior coders watch nervously as bots approve their code pull requests.",
-  "source": {
-   "headline": "How Meesho lets AI clear low-risk pull requests",
-   "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "published": "2026-12-15T08:00:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "17pwa2t",
-  "date": "2026-12-16",
-  "type": "market",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "The chasm between corporate giants and street-corner startups widens daily.",
-  "source": {
-   "headline": "AI use is accelerating. So is the gap between companies.",
-   "link": "https://openai.com/index/enterprise-ai-in-2027",
-   "published": "2026-12-15T06:00:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "dt39dw",
-  "date": "2026-12-16",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "huggingfist"
-  ],
-  "blurb": "Browser-based diffusion models bring local hallucination straight to the tab.",
-  "source": {
-   "headline": "Introducing Diffusers.js: local image, video and music generation in your browser",
-   "link": "https://huggingface.co/blog/diffusersjs",
-   "published": "2026-12-15T00:00:00.000Z",
-   "name": "Hugging Face Blog"
-  }
- },
- {
-  "id": "13xx034",
-  "date": "2026-12-16",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [],
-  "blurb": "Voice synthesis weights shrink down so small they fit in a matchbox.",
-  "source": {
-   "headline": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-   "link": "https://huggingface.co/blog/phonon-small",
-   "published": "2026-12-15T00:00:00.000Z",
-   "name": "Hugging Face Blog"
-  }
- },
- {
-  "id": "mw4o8x",
-  "date": "2026-12-16",
-  "type": "other",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "Humanities papers brace for the day the algorithm learns to critique prose.",
-  "source": {
-   "headline": "Wait till AI turns its attention to papers in the humanities and social sciences",
-   "link": "https://twitter.com/paulg/status/2132515722815316160",
-   "published": "2026-12-14T18:25:33.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "u0u7rc",
-  "date": "2026-12-15",
-  "type": "funding",
-  "intensity": 2,
-  "impact": 6,
-  "sentiment": 1,
-  "entities": [
-   "oracool",
-   "envydia"
-  ],
-  "blurb": "Oracool swears its server cages are fully leveraged until 2030.",
-  "source": {
-   "headline": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
-   "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
-   "published": "2026-12-15T00:46:47.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "nt1i7n",
-  "date": "2026-12-15",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "huggingfist"
-  ],
-  "blurb": "Hugging Fist packages your prayers into self-verifying tensors.",
-  "source": {
-   "headline": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-   "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "published": "2026-12-14T21:49:44.000Z",
-   "name": "Hugging Face Blog"
-  }
- },
- {
-  "id": "d0zyvh",
-  "date": "2026-12-15",
-  "type": "funding",
-  "intensity": 3,
-  "impact": 8,
-  "sentiment": 1,
-  "entities": [
-   "perplexed",
-   "envydia"
-  ],
-  "blurb": "Perplexed hits a thirty-five billion tag while Jacket Hwang nods approvingly.",
-  "source": {
-   "headline": "Perplexity raises at $35B valuation with participation from Nvidia",
-   "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
-   "published": "2026-12-14T20:41:52.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "esvfml",
-  "date": "2026-12-15",
-  "type": "other",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "ClosedAI offers holiday tracking via surveillance drones.",
-  "source": {
-   "headline": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "link": "https://openai.com/index/norad-tracks-santa-2026",
-   "published": "2026-12-14T20:00:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "1pkm9hm",
-  "date": "2026-12-15",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 6,
-  "sentiment": 1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "ClosedAI drops Skydive to seize control of your desktop in high-speed.",
-  "source": {
-   "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-   "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
-   "published": "2026-12-14T19:38:11.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "gkfxz8",
-  "date": "2026-12-15",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": -1,
-  "entities": [
-   "pear"
-  ],
-  "blurb": "Pear Inc delays its ghost-written thoughts once again.",
-  "source": {
-   "headline": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-   "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
-   "published": "2026-12-14T19:32:28.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "d1thvp",
-  "date": "2026-12-15",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 6,
-  "sentiment": 1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "ClosedAI promises its bot will click your folders faster than panic can set in.",
-  "source": {
-   "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-   "published": "2026-12-14T19:00:00.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "m93tg9",
-  "date": "2026-12-15",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "pear"
-  ],
-  "blurb": "Pear Inc expands its polite assistant routine another notch.",
-  "source": {
-   "headline": "Apple’s iOS 27.3 update expands Siri AI",
-   "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "published": "2026-12-14T18:32:19.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "1f53nt5",
-  "date": "2026-12-15",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": -1,
-  "entities": [
-   "pear"
-  ],
-  "blurb": "Pear Inc pushes back the recap feature to the next century.",
-  "source": {
-   "headline": "Apple is delaying Siri Recap and Live Rewind",
-   "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-   "published": "2026-12-14T18:16:12.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "nofr0k",
-  "date": "2026-12-15",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 6,
-  "sentiment": 1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "ClosedAI introduces Skydive, because humans type too slowly for margins.",
-  "source": {
-   "headline": "Meet Skydive",
-   "link": "https://openai.com/index/meet-skydive",
-   "published": "2026-12-14T18:00:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "1aazujz",
-  "date": "2026-12-15",
-  "type": "safety_incident",
-  "intensity": 1,
-  "impact": 4,
-  "sentiment": -1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "ClosedAI asks if insurance covers recursive cognitive ruin.",
-  "source": {
-   "headline": "Is insurance the answer?",
-   "link": "https://openai.com/index/is-insurance-the-answer",
-   "published": "2026-12-14T18:00:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "14qqgul",
-  "date": "2026-12-15",
-  "type": "market",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 1,
-  "entities": [
-   "pear"
-  ],
-  "blurb": "A Pear Inc executive claims he uses synthetic intelligence to breathe.",
-  "source": {
-   "headline": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-   "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-   "published": "2026-12-14T17:37:01.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "1u066yo",
-  "date": "2026-12-15",
-  "type": "funding",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [],
-  "blurb": "Lab-grown diamonds cool the silicon fever for a modest eight million.",
-  "source": {
-   "headline": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-   "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
-   "published": "2026-12-14T17:00:00.000Z",
    "name": "TechCrunch AI"
   }
  }
