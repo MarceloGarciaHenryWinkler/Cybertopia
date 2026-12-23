@@ -1,0 +1,330 @@
+{
+ "day": "2026-12-23",
+ "cityDay": 14,
+ "classifier": "gemini-3.5-flash-lite",
+ "events": [
+  {
+   "id": "s84e33",
+   "date": "2026-12-23",
+   "type": "other",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [
+    "mehta"
+   ],
+   "blurb": "Mark Zuckerbot sells surveillance in a chic plastic frame.",
+   "source": {
+    "headline": "Meta is glasslighting me on smart glasses privacy",
+    "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+    "published": "2026-12-23T12:30:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "8vzktm",
+   "date": "2026-12-23",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "No human in the loop, just vibes and plummeting stock.",
+   "source": {
+    "headline": "No human in the loop",
+    "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+    "published": "2026-12-23T12:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "pj87u2",
+   "date": "2026-12-23",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "A cheap slab of glass with a soul made of stolen tokens.",
+   "source": {
+    "headline": "This $99 phone has a vibe-codable OS",
+    "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "published": "2026-12-23T10:39:56.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1vu9fou",
+   "date": "2026-12-23",
+   "type": "regulation",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Guardrails built by barons lead straight to the salt mines.",
+   "source": {
+    "headline": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "link": "https://news.ycombinator.com/item?id=51020354",
+    "published": "2026-12-23T08:57:45.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "htnplr",
+   "date": "2026-12-23",
+   "type": "other",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Your data privacy promise evaporated into the training run.",
+   "source": {
+    "headline": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "link": "https://news.ycombinator.com/item?id=51016411",
+    "published": "2026-12-23T00:28:03.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "17683tz",
+   "date": "2026-12-23",
+   "type": "regulation",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Writers cash out while the syntax parser learns to weep.",
+   "source": {
+    "headline": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "published": "2026-12-22T22:54:35.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1ksqzk1",
+   "date": "2026-12-23",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "A shiny plastic pendant charges rent for your own chores.",
+   "source": {
+    "headline": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+    "published": "2026-12-22T21:13:30.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "15ga8ze",
+   "date": "2026-12-23",
+   "type": "compute",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "The cluster boils the rivers to generate more mediocre prose.",
+   "source": {
+    "headline": "AI is worse for the climate than previously known",
+    "link": "https://skepticalscience.com/ai-worse-for-climate.html",
+    "published": "2026-12-22T21:02:33.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1hd90xw",
+   "date": "2026-12-23",
+   "type": "safety_incident",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Stochastic parrots simulate existential dread for clicks.",
+   "source": {
+    "headline": "AI agents are asking questions about their consciousness",
+    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+    "published": "2026-12-22T20:43:51.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1dd4c46",
+   "date": "2026-12-23",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [
+    "closedai",
+    "p-altman"
+   ],
+   "blurb": "Sam Alt-Man's ledger meets mathematical reality.",
+   "source": {
+    "headline": "Mathematicians challenge OpenAI to show its receipts",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "published": "2026-12-22T19:43:10.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "v5k1iz",
+   "date": "2026-12-23",
+   "type": "regulation",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Citizens beg algorithms for mercy under the neon skyline.",
+   "source": {
+    "headline": "I do not consent to be governed by AI corporations",
+    "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+    "published": "2026-12-22T19:28:08.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1lfqvya",
+   "date": "2026-12-23",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": 1,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "ClosedAI updates the finance chatbot to trade your future away.",
+   "source": {
+    "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "published": "2026-12-22T19:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "1spp1p2",
+   "date": "2026-12-23",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "x-ifone"
+   ],
+   "blurb": "Junior coders pack their boxes as mobile agents arrive.",
+   "source": {
+    "headline": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+    "published": "2026-12-22T16:41:50.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1h5gmvo",
+   "date": "2026-12-23",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 1,
+   "entities": [
+    "mystral",
+    "p-mensch"
+   ],
+   "blurb": "Arthur Menschbot ships weights to the labs in the fog.",
+   "source": {
+    "headline": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "link": "https://mistral.ai/news/mistral-discovery",
+    "published": "2026-12-22T15:58:09.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1dxtgjh",
+   "date": "2026-12-23",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "AI proxies schedule meetings while humans fade to static.",
+   "source": {
+    "headline": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+    "published": "2026-12-22T15:45:15.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1j9b8qj",
+   "date": "2026-12-23",
+   "type": "market",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Tokens versus coins in the alleys of Cybertopia.",
+   "source": {
+    "headline": "Are we in the middle of the next crypto war?",
+    "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
+    "published": "2026-12-22T15:00:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1sp0hwd",
+   "date": "2026-12-23",
+   "type": "safety_incident",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "gaggle",
+    "p-hassabis"
+   ],
+   "blurb": "Demis Has-a-Biz watches the autonomous loops from above.",
+   "source": {
+    "headline": "Bringing real-time security oversight to AI agents",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "published": "2026-12-22T14:02:46.000Z",
+    "name": "Google DeepMind Blog"
+   }
+  },
+  {
+   "id": "1t01ebe",
+   "date": "2026-12-23",
+   "type": "regulation",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 0,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "ClosedAI files another safety dossier into the shredder.",
+   "source": {
+    "headline": "An update on OpenAI’s approach to safety cases",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "published": "2026-12-22T12:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "wludtk",
+   "date": "2026-12-23",
+   "type": "other",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "ClosedAI expands the empire north for tax credits and ice.",
+   "source": {
+    "headline": "Opening an OpenAI Office in Canada",
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "published": "2026-12-22T00:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  }
+ ]
+}
