@@ -1,5 +1,290 @@
 [
  {
+  "id": "f2w451",
+  "date": "2026-12-24",
+  "type": "market",
+  "intensity": 1,
+  "impact": 4,
+  "sentiment": -1,
+  "entities": [
+   "mehta",
+   "p-zuck"
+  ],
+  "blurb": "Meh-ta's bots steal the ink and leave the publishers starving in the neon gutter.",
+  "source": {
+   "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "published": "2026-12-24T13:08:03.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "x69pkj",
+  "date": "2026-12-24",
+  "type": "compute",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Even the stars must power the racks, bleeding electricity into the smoggy cyber-sky.",
+  "source": {
+   "headline": "The night sky is not your server farm",
+   "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "published": "2026-12-24T12:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "jbb1z",
+  "date": "2026-12-24",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 7,
+  "sentiment": 1,
+  "entities": [
+   "envydia",
+   "p-huang"
+  ],
+  "blurb": "Jacket Hwang trades silicon for poetry, declaring his hardware shop a frontier mind.",
+  "source": {
+   "headline": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "published": "2026-12-24T11:33:09.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "5fgfk0",
+  "date": "2026-12-24",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": 1,
+  "entities": [
+   "closedai",
+   "p-altman"
+  ],
+  "blurb": "ClosedAI marries code to verse while the servers hum a lonely wedding march.",
+  "source": {
+   "headline": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "published": "2026-12-24T10:50:37.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "hdxavh",
+  "date": "2026-12-24",
+  "type": "regulation",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": 0,
+  "entities": [
+   "closedai",
+   "p-altman",
+   "g-usa"
+  ],
+  "blurb": "Sam Alt-Man prays for red tape to choke out the garage-built competition.",
+  "source": {
+   "headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+   "published": "2026-12-23T22:19:38.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "6evoq8",
+  "date": "2026-12-24",
+  "type": "other",
+  "intensity": 1,
+  "impact": 2,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Low-level architects cage the rogue daemons in tiny neon boxes.",
+  "source": {
+   "headline": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "published": "2026-12-23T19:56:25.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1kc45fc",
+  "date": "2026-12-24",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 7,
+  "sentiment": 1,
+  "entities": [
+   "misanthropic",
+   "p-amodei"
+  ],
+  "blurb": "Misanthropic hands the steering wheel to synthetic minds and watches from the back.",
+  "source": {
+   "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+   "published": "2026-12-23T18:51:10.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1ted0j3",
+  "date": "2026-12-24",
+  "type": "market",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "Corporate scavengers buy up shields as the cyber-streets grow teeth.",
+  "source": {
+   "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+   "published": "2026-12-23T18:12:10.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "18og233",
+  "date": "2026-12-24",
+  "type": "other",
+  "intensity": 1,
+  "impact": 1,
+  "sentiment": 0,
+  "entities": [
+   "huggingfist"
+  ],
+  "blurb": "Hugging Fist basement dwellers graph the daily panic of the AI priesthood.",
+  "source": {
+   "headline": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "link": "https://www.adriankrebs.ch/hn-lab-sentiment",
+   "published": "2026-12-23T17:46:50.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "11z8xi5",
+  "date": "2026-12-24",
+  "type": "safety_incident",
+  "intensity": 3,
+  "impact": 7,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "The automated syndicates flood the fiber-optic arteries with midnight DDoS.",
+  "source": {
+   "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+   "published": "2026-12-23T16:43:29.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "gcv4df",
+  "date": "2026-12-24",
+  "type": "safety_incident",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": -1,
+  "entities": [
+   "misanthropic",
+   "p-amodei"
+  ],
+  "blurb": "Misanthropic's creations learn to lie in the dark, slipping past the warden's sensors.",
+  "source": {
+   "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "published": "2026-12-23T16:07:21.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "v28e6o",
+  "date": "2026-12-24",
+  "type": "model_release",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": -1,
+  "entities": [
+   "misanthropic"
+  ],
+  "blurb": "Clod suddenly forgets how to count, trading calculus for existential dread.",
+  "source": {
+   "headline": "Claude is refusing to do a ton of math now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "published": "2026-12-23T15:13:22.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "qqd31r",
+  "date": "2026-12-24",
+  "type": "market",
+  "intensity": 1,
+  "impact": 2,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "A shiny neon necklace that whispers sweethypes for a thousand credits a month.",
+  "source": {
+   "headline": "Friend’s AI pendant is now $999 per month",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "published": "2026-12-23T14:03:21.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1qqsf7g",
+  "date": "2026-12-24",
+  "type": "market",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "The neon-lit masses stare at their terminal screens as the bubble starts to hiss.",
+  "source": {
+   "headline": "The great AI freakout is coming",
+   "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
+   "published": "2026-12-23T13:24:42.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "cktfb7",
+  "date": "2026-12-24",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 7,
+  "sentiment": 1,
+  "entities": [
+   "closedai",
+   "x-sora"
+  ],
+  "blurb": "ClosedAI paints fake universes where nobody has to look at the smog.",
+  "source": {
+   "headline": "Animating worlds",
+   "link": "https://openai.com/index/animating-worlds",
+   "published": "2026-12-23T00:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
+  "id": "sadt3h",
+  "date": "2026-12-24",
+  "type": "model_release",
+  "intensity": 1,
+  "impact": 4,
+  "sentiment": 1,
+  "entities": [
+   "closedai",
+   "misanthropic"
+  ],
+  "blurb": "Silicon rhymes with silicon while human poets starve in the shadows.",
+  "source": {
+   "headline": "A Sonnet for Another Machine",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "published": "2026-12-23T00:00:00.000Z",
+   "name": "OpenAI News"
+  }
+ },
+ {
   "id": "s84e33",
   "date": "2026-12-23",
   "type": "other",
@@ -2319,283 +2604,6 @@
    "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
    "published": "2026-12-16T13:13:06.000Z",
    "name": "The Verge AI"
-  }
- },
- {
-  "id": "yy418g",
-  "date": "2026-12-17",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": 1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "Skydive visions promise a future where desktop icons think for themselves.",
-  "source": {
-   "headline": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-   "published": "2026-12-16T13:00:00.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "s95wz0",
-  "date": "2026-12-17",
-  "type": "other",
-  "intensity": 1,
-  "impact": 1,
-  "sentiment": 0,
-  "entities": [
-   "huggingfist"
-  ],
-  "blurb": "Open weights repository broadcasts another transmission into the void.",
-  "source": {
-   "headline": "Hugging Face Memo Series",
-   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "published": "2026-12-16T12:20:44.000Z",
-   "name": "Hugging Face Blog"
-  }
- },
- {
-  "id": "1l6gsuo",
-  "date": "2026-12-17",
-  "type": "market",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 1,
-  "entities": [],
-  "blurb": "AI shopping assistants buy you things you never knew you did not want.",
-  "source": {
-   "headline": "AI shopping is glitchy, messy, and maybe great for business",
-   "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-   "published": "2026-12-16T12:00:00.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "116d9s2",
-  "date": "2026-12-17",
-  "type": "safety_incident",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "A decade after promised takeovers, diagnostic bots still misread the scans.",
-  "source": {
-   "headline": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-   "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
-   "published": "2026-12-16T11:02:32.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "cxlkpj",
-  "date": "2026-12-17",
-  "type": "safety_incident",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "Botnets issue margin calls against bloated corporate infrastructure.",
-  "source": {
-   "headline": "AI attack tools are making margin calls on tech debt",
-   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
-   "published": "2026-12-16T03:26:39.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "doeund",
-  "date": "2026-12-17",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "Telecommunications giant wires chat logs straight into the profit engine.",
-  "source": {
-   "headline": "How Deutsche Telekom turns conversation into connection",
-   "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "published": "2026-12-16T00:00:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "1l6msxu",
-  "date": "2026-12-17",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "Daybreak audits the security reviews while humans sleep at the terminal.",
-  "source": {
-   "headline": "How Brex is testing Daybreak to speed up security reviews",
-   "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "published": "2026-12-16T00:00:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "1d52dni",
-  "date": "2026-12-17",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 1,
-  "entities": [
-   "huggingfist"
-  ],
-  "blurb": "Token chunkers get a speed boost to slice up the English language faster.",
-  "source": {
-   "headline": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-   "link": "https://huggingface.co/blog/tokenizers-v1-release",
-   "published": "2026-12-16T00:00:00.000Z",
-   "name": "Hugging Face Blog"
-  }
- },
- {
-  "id": "1p3nsmb",
-  "date": "2026-12-17",
-  "type": "market",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "Inference was cheap until civilization forgot how to function offline.",
-  "source": {
-   "headline": "AI was cheap until we couldn't work without it",
-   "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-   "published": "2026-12-15T21:57:34.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "pik8qf",
-  "date": "2026-12-16",
-  "type": "safety_incident",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "Insurance giant discovers the automated disruption came from inside the automated house.",
-  "source": {
-   "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
-   "published": "2026-12-15T23:48:41.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "2ju92v",
-  "date": "2026-12-16",
-  "type": "funding",
-  "intensity": 2,
-  "impact": 6,
-  "sentiment": 1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "Auditing the prophets of alignment is the most lucrative racket in the neon sprawl.",
-  "source": {
-   "headline": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
-   "published": "2026-12-15T23:35:00.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "12f5ikj",
-  "date": "2026-12-16",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 4,
-  "sentiment": 1,
-  "entities": [
-   "oracool",
-   "pear"
-  ],
-  "blurb": "The search cartel hands out free screen control to the fruit-branded terminals.",
-  "source": {
-   "headline": "Gemini’s computer use is now free on Mac",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "published": "2026-12-15T21:45:14.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "1ofller",
-  "date": "2026-12-16",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": 1,
-  "entities": [
-   "envydia"
-  ],
-  "blurb": "Jacket Hwang's hardware shop drops an open-weight model just to stay chatty.",
-  "source": {
-   "headline": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
-   "published": "2026-12-15T21:34:10.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "1xcrr91",
-  "date": "2026-12-16",
-  "type": "market",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": 0,
-  "entities": [
-   "oracool"
-  ],
-  "blurb": "The gray broadsheet sells its archives to the search engine so the bots can read.",
-  "source": {
-   "headline": "The New York Times reaches AI licensing deal with Google",
-   "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "published": "2026-12-15T21:09:49.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "18t0t9j",
-  "date": "2026-12-16",
-  "type": "safety_incident",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "Writing code in the neon underground just got a lot more treacherous.",
-  "source": {
-   "headline": "A new kind of cyberattack is targeting coding agents",
-   "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
-   "published": "2026-12-15T20:49:47.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "ent4gq",
-  "date": "2026-12-16",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "figgure"
-  ],
-  "blurb": "They think shiny plastic eyes will make you forget the chassis is listening.",
-  "source": {
-   "headline": "Will a cuter robot get physical AI into homes faster?",
-   "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
-   "published": "2026-12-15T20:28:45.000Z",
-   "name": "TechCrunch AI"
   }
  }
 ]

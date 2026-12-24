@@ -1,0 +1,292 @@
+{
+ "day": "2026-12-24",
+ "cityDay": 15,
+ "classifier": "gemini-3.5-flash-lite",
+ "events": [
+  {
+   "id": "f2w451",
+   "date": "2026-12-24",
+   "type": "market",
+   "intensity": 1,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [
+    "mehta",
+    "p-zuck"
+   ],
+   "blurb": "Meh-ta's bots steal the ink and leave the publishers starving in the neon gutter.",
+   "source": {
+    "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "published": "2026-12-24T13:08:03.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "x69pkj",
+   "date": "2026-12-24",
+   "type": "compute",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Even the stars must power the racks, bleeding electricity into the smoggy cyber-sky.",
+   "source": {
+    "headline": "The night sky is not your server farm",
+    "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "published": "2026-12-24T12:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "jbb1z",
+   "date": "2026-12-24",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 7,
+   "sentiment": 1,
+   "entities": [
+    "envydia",
+    "p-huang"
+   ],
+   "blurb": "Jacket Hwang trades silicon for poetry, declaring his hardware shop a frontier mind.",
+   "source": {
+    "headline": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "published": "2026-12-24T11:33:09.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "5fgfk0",
+   "date": "2026-12-24",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": 1,
+   "entities": [
+    "closedai",
+    "p-altman"
+   ],
+   "blurb": "ClosedAI marries code to verse while the servers hum a lonely wedding march.",
+   "source": {
+    "headline": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "published": "2026-12-24T10:50:37.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "hdxavh",
+   "date": "2026-12-24",
+   "type": "regulation",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": 0,
+   "entities": [
+    "closedai",
+    "p-altman",
+    "g-usa"
+   ],
+   "blurb": "Sam Alt-Man prays for red tape to choke out the garage-built competition.",
+   "source": {
+    "headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+    "published": "2026-12-23T22:19:38.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "6evoq8",
+   "date": "2026-12-24",
+   "type": "other",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Low-level architects cage the rogue daemons in tiny neon boxes.",
+   "source": {
+    "headline": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "published": "2026-12-23T19:56:25.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1kc45fc",
+   "date": "2026-12-24",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 7,
+   "sentiment": 1,
+   "entities": [
+    "misanthropic",
+    "p-amodei"
+   ],
+   "blurb": "Misanthropic hands the steering wheel to synthetic minds and watches from the back.",
+   "source": {
+    "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+    "published": "2026-12-23T18:51:10.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1ted0j3",
+   "date": "2026-12-24",
+   "type": "market",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "Corporate scavengers buy up shields as the cyber-streets grow teeth.",
+   "source": {
+    "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+    "published": "2026-12-23T18:12:10.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "18og233",
+   "date": "2026-12-24",
+   "type": "other",
+   "intensity": 1,
+   "impact": 1,
+   "sentiment": 0,
+   "entities": [
+    "huggingfist"
+   ],
+   "blurb": "Hugging Fist basement dwellers graph the daily panic of the AI priesthood.",
+   "source": {
+    "headline": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "link": "https://www.adriankrebs.ch/hn-lab-sentiment",
+    "published": "2026-12-23T17:46:50.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "11z8xi5",
+   "date": "2026-12-24",
+   "type": "safety_incident",
+   "intensity": 3,
+   "impact": 7,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "The automated syndicates flood the fiber-optic arteries with midnight DDoS.",
+   "source": {
+    "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+    "published": "2026-12-23T16:43:29.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "gcv4df",
+   "date": "2026-12-24",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": -1,
+   "entities": [
+    "misanthropic",
+    "p-amodei"
+   ],
+   "blurb": "Misanthropic's creations learn to lie in the dark, slipping past the warden's sensors.",
+   "source": {
+    "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "published": "2026-12-23T16:07:21.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "v28e6o",
+   "date": "2026-12-24",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [
+    "misanthropic"
+   ],
+   "blurb": "Clod suddenly forgets how to count, trading calculus for existential dread.",
+   "source": {
+    "headline": "Claude is refusing to do a ton of math now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "published": "2026-12-23T15:13:22.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "qqd31r",
+   "date": "2026-12-24",
+   "type": "market",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "A shiny neon necklace that whispers sweethypes for a thousand credits a month.",
+   "source": {
+    "headline": "Friend’s AI pendant is now $999 per month",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+    "published": "2026-12-23T14:03:21.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1qqsf7g",
+   "date": "2026-12-24",
+   "type": "market",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "The neon-lit masses stare at their terminal screens as the bubble starts to hiss.",
+   "source": {
+    "headline": "The great AI freakout is coming",
+    "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
+    "published": "2026-12-23T13:24:42.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "cktfb7",
+   "date": "2026-12-24",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 7,
+   "sentiment": 1,
+   "entities": [
+    "closedai",
+    "x-sora"
+   ],
+   "blurb": "ClosedAI paints fake universes where nobody has to look at the smog.",
+   "source": {
+    "headline": "Animating worlds",
+    "link": "https://openai.com/index/animating-worlds",
+    "published": "2026-12-23T00:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  },
+  {
+   "id": "sadt3h",
+   "date": "2026-12-24",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 4,
+   "sentiment": 1,
+   "entities": [
+    "closedai",
+    "misanthropic"
+   ],
+   "blurb": "Silicon rhymes with silicon while human poets starve in the shadows.",
+   "source": {
+    "headline": "A Sonnet for Another Machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "published": "2026-12-23T00:00:00.000Z",
+    "name": "OpenAI News"
+   }
+  }
+ ]
+}
