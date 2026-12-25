@@ -1,0 +1,129 @@
+{
+ "day": "2026-12-25",
+ "cityDay": 16,
+ "classifier": "gemini-3.5-flash-lite",
+ "events": [
+  {
+   "id": "3lqu37",
+   "date": "2026-12-25",
+   "type": "other",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 0,
+   "entities": [
+    "p-huang",
+    "envydia"
+   ],
+   "blurb": "Jacket Hwang wears the leather jacket, selling silicon to the dreamers in the dark.",
+   "source": {
+    "headline": "Jensen Huang and the dark side of the founder myth",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "published": "2026-12-25T12:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "13uxkti",
+   "date": "2026-12-25",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "ClosedAI births poets that write of profits, bleeding the ink into the neon gutters.",
+   "source": {
+    "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+    "published": "2026-12-24T22:32:42.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "618vy9",
+   "date": "2026-12-25",
+   "type": "model_release",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "A dead rabbit gets a fresh shell, singing old static to the chrome windows.",
+   "source": {
+    "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "published": "2026-12-24T18:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "103tuy0",
+   "date": "2026-12-25",
+   "type": "other",
+   "intensity": 1,
+   "impact": 1,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "The megacity made us mad, trading sanity for infinite prompt loops.",
+   "source": {
+    "headline": "Why tech made us feel insane this year",
+    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+    "published": "2026-12-24T16:01:28.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1n0ufbw",
+   "date": "2026-12-25",
+   "type": "market",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 1,
+   "entities": [
+    "closedai",
+    "misanthropic"
+   ],
+   "blurb": "Tasks meet the machines, scheduling our doom one calendar slot at a time.",
+   "source": {
+    "headline": "Popular to-do app Things now works with ChatGPT and Claude",
+    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+    "published": "2026-12-24T15:00:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "n7nh5x",
+   "date": "2026-12-25",
+   "type": "regulation",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "g-usa"
+   ],
+   "blurb": "The open-weights crowd takes the bribe money to the Eagle Bloc capital.",
+   "source": {
+    "headline": "Open-source AI backers are organizing for a Washington fight",
+    "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "published": "2026-12-23T19:17:45.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "64qhe",
+   "date": "2026-12-25",
+   "type": "other",
+   "intensity": 1,
+   "impact": 1,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "A clever student tricks the papers, finding only mirrors in the smog.",
+   "source": {
+    "headline": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+    "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai",
+    "published": "2026-12-23T12:35:09.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  }
+ ]
+}
