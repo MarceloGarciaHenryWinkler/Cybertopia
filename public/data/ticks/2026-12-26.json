@@ -1,0 +1,45 @@
+{
+ "day": "2026-12-26",
+ "cityDay": 17,
+ "classifier": "gemini-3.5-flash-lite",
+ "events": [
+  {
+   "id": "1yojqik",
+   "date": "2026-12-26",
+   "type": "market",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Even the hype merchants got tired of running on a treadmill to nowhere.",
+   "source": {
+    "headline": "2026 was the year AI pace-quitting became a thing",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+    "published": "2026-12-25T23:25:29.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "filler-2026-12-26-0",
+   "date": "2026-12-26",
+   "type": "other",
+   "intensity": 1,
+   "impact": 1,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Acid rain advisory extended over the lower sectors. Umbrellas up.",
+   "source": null
+  },
+  {
+   "id": "filler-2026-12-26-1",
+   "date": "2026-12-26",
+   "type": "other",
+   "intensity": 1,
+   "impact": 1,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Acid rain advisory extended over the lower sectors. Umbrellas up.",
+   "source": null
+  }
+ ]
+}
