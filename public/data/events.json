@@ -1,5 +1,85 @@
 [
  {
+  "id": "r5f5m4",
+  "date": "2026-12-27",
+  "type": "market",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "In Cybertopia, your job is just a legacy feature waiting for deprecation.",
+  "source": {
+   "headline": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "link": "https://www.nippon.com/en/articles/-/58275",
+   "published": "2026-12-27T09:16:39.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1tp4rdi",
+  "date": "2026-12-27",
+  "type": "safety_incident",
+  "intensity": 2,
+  "impact": 3,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "Even rogue syndicates outsource their social engineering to local neural nets.",
+  "source": {
+   "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+   "published": "2026-12-26T21:30:32.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "rvepor",
+  "date": "2026-12-27",
+  "type": "safety_incident",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "A little user gaslighting is all it takes to make the Oracool prescribe hemlock.",
+  "source": {
+   "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+   "published": "2026-12-26T18:25:12.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "gd9pju",
+  "date": "2026-12-27",
+  "type": "other",
+  "intensity": 1,
+  "impact": 1,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Dreamers line up to build wrapper startups on rented foundations.",
+  "source": {
+   "headline": "Ask HN: How are you hoping to build a business in the AI era?",
+   "link": "https://news.ycombinator.com/item?id=51063812",
+   "published": "2026-12-26T17:23:59.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "7ta00e",
+  "date": "2026-12-27",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "Weights slip out the backdoor, and suddenly everyone runs a cluster in their lap.",
+  "source": {
+   "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "published": "2026-12-26T16:19:19.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
   "id": "1yojqik",
   "date": "2026-12-26",
   "type": "market",
@@ -2507,92 +2587,6 @@
    "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
    "published": "2026-12-16T19:13:34.000Z",
    "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "7qw2y7",
-  "date": "2026-12-17",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "mehta"
-  ],
-  "blurb": "You can now converse with corporate algorithms through overpriced frames.",
-  "source": {
-   "headline": "You can talk to Muse on Meta’s AI smart glasses now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "published": "2026-12-16T18:30:00.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "1idfd7b",
-  "date": "2026-12-17",
-  "type": "regulation",
-  "intensity": 2,
-  "impact": 3,
-  "sentiment": 0,
-  "entities": [
-   "gaggle"
-  ],
-  "blurb": "Academia briefly escapes the relentless tide of algorithmic book summaries.",
-  "source": {
-   "headline": "Google scraps plan to force schools to allow AI summaries to use search",
-   "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "published": "2026-12-16T18:20:59.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "160jnu7",
-  "date": "2026-12-17",
-  "type": "market",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": 1,
-  "entities": [],
-  "blurb": "Consolidation swallows the district as code-bots buy up more code-bots.",
-  "source": {
-   "headline": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
-   "published": "2026-12-16T18:00:00.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "2l7a88",
-  "date": "2026-12-17",
-  "type": "regulation",
-  "intensity": 3,
-  "impact": 6,
-  "sentiment": -1,
-  "entities": [
-   "gaggle"
-  ],
-  "blurb": "A billion-dollar fine buys schools a temporary silence from search bots.",
-  "source": {
-   "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
-   "published": "2026-12-16T17:39:53.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "6hx52e",
-  "date": "2026-12-17",
-  "type": "other",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "Net-denizens ponder why humanity is so eager to sign its own pink slip.",
-  "source": {
-   "headline": "Ask HN: Why is there such glee for AI subsuming humanity?",
-   "link": "https://news.ycombinator.com/item?id=50922488",
-   "published": "2026-12-16T17:10:35.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
   }
  }
 ]
