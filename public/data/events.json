@@ -1,5 +1,210 @@
 [
  {
+  "id": "c1okw3",
+  "date": "2026-12-28",
+  "type": "geopolitics",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [
+   "g-usa"
+  ],
+  "blurb": "The Eagle Bloc's Chief Executive lets the silicon leash tighten itself quietly from the desk.",
+  "source": {
+   "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "published": "2026-12-28T15:13:10.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "dm9vn0",
+  "date": "2026-12-28",
+  "type": "other",
+  "intensity": 1,
+  "impact": 2,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Another weary user surrenders their digital correspondence to the nearest auto-responder.",
+  "source": {
+   "headline": "I’m ready to hand my inbox over to AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "published": "2026-12-28T13:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "hb2kck",
+  "date": "2026-12-28",
+  "type": "other",
+  "intensity": 1,
+  "impact": 1,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "A satirical reversal where fragile human meat-sacks simulate the cold efficiency of models.",
+  "source": {
+   "headline": "SomebodyGPT – Humans Replace AI",
+   "link": "https://somebodygpt.com",
+   "published": "2026-12-28T12:39:41.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1sh0z4i",
+  "date": "2026-12-28",
+  "type": "other",
+  "intensity": 2,
+  "impact": 4,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "Synthetic slop floods the gutters, drowning the last legible sentences in Cybertopia.",
+  "source": {
+   "headline": "The year AI broke our faith in the written world",
+   "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "published": "2026-12-28T12:30:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "vrlp23",
+  "date": "2026-12-28",
+  "type": "market",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Trillions burn in the furnace while the labs sprint toward a horizon of pure compute fog.",
+  "source": {
+   "headline": "The AI race to where?",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "published": "2026-12-28T12:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1fju5fg",
+  "date": "2026-12-28",
+  "type": "other",
+  "intensity": 1,
+  "impact": 2,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Futurists gaze into the cathode tube and hallucinate utopian server racks in the sky.",
+  "source": {
+   "headline": "AI in 2050: Three obsessions and a utopia",
+   "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+   "published": "2026-12-28T00:19:36.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "izxmow",
+  "date": "2026-12-28",
+  "type": "geopolitics",
+  "intensity": 3,
+  "impact": 8,
+  "sentiment": -1,
+  "entities": [
+   "g-china"
+  ],
+  "blurb": "Silicon bottlenecks and island tensions cast long shadows across the neon foundry floor.",
+  "source": {
+   "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+   "published": "2026-12-27T22:15:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1luqydp",
+  "date": "2026-12-28",
+  "type": "safety_incident",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": 0,
+  "entities": [
+   "gaggle",
+   "oracool"
+  ],
+  "blurb": "MegaSoft patches the locks on the vault, hoping the Oracool keeps its cryptographic secrets.",
+  "source": {
+   "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+   "published": "2026-12-27T19:32:22.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1slno87",
+  "date": "2026-12-28",
+  "type": "market",
+  "intensity": 2,
+  "impact": 4,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "Insurers price the risk of hallucinating trillion-dollar losses on toxic model debt.",
+  "source": {
+   "headline": "AI debt insurance cost surges to record level",
+   "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "published": "2026-12-27T19:28:49.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1v5cg60",
+  "date": "2026-12-28",
+  "type": "safety_incident",
+  "intensity": 2,
+  "impact": 4,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "The Pacific rim blinks under red alert as neural probes scan every firewall in sight.",
+  "source": {
+   "headline": "Asia-Pacific ends 2026 on high cyber alert",
+   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+   "published": "2026-12-27T17:00:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1xsa3n1",
+  "date": "2026-12-28",
+  "type": "safety_incident",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": 0,
+  "entities": [
+   "gaggle",
+   "oracool"
+  ],
+  "blurb": "Guards are bolted to the neural weights so the digital Oracool stops leaking cypher keys.",
+  "source": {
+   "headline": "Dedicated cryptanalysis safeguards for Gemini",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "published": "2026-12-27T14:50:31.000Z",
+   "name": "Google DeepMind Blog"
+  }
+ },
+ {
+  "id": "1tmuuc",
+  "date": "2026-12-28",
+  "type": "compute",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": 0,
+  "entities": [
+   "envydia",
+   "teasmc"
+  ],
+  "blurb": "Jacket Hwang's silicon hungry empire devours the planet's extreme ultraviolet lithography.",
+  "source": {
+   "headline": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "published": "2026-12-27T13:29:24.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
   "id": "r5f5m4",
   "date": "2026-12-27",
   "type": "market",
@@ -2374,219 +2579,6 @@
    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
    "published": "2026-12-17T00:00:00.000Z",
    "name": "Hugging Face Blog"
-  }
- },
- {
-  "id": "jt9yaj",
-  "date": "2026-12-18",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 1,
-  "entities": [
-   "huggingfist"
-  ],
-  "blurb": "Tiny swarms distill themselves into collective digital hive-minds.",
-  "source": {
-   "headline": "SmolSwarm: learning to collaborate through self-distillation",
-   "link": "https://huggingface.co/blog/smolswarm",
-   "published": "2026-12-17T00:00:00.000Z",
-   "name": "Hugging Face Blog"
-  }
- },
- {
-  "id": "1yqo1vz",
-  "date": "2026-12-17",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [],
-  "blurb": "Another video syntheticator emerges from the sludge to flood the screens.",
-  "source": {
-   "headline": "How Higgsfield built a fast-growing business around AI video",
-   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
-   "published": "2026-12-17T04:53:24.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "t3u64i",
-  "date": "2026-12-17",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": 1,
-  "entities": [
-   "mehta",
-   "p-zuck"
-  ],
-  "blurb": "Mark Zuckerbot commands the pixels to manufacture infinite festive slop.",
-  "source": {
-   "headline": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
-   "published": "2026-12-17T01:09:22.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "1wkvzff",
-  "date": "2026-12-17",
-  "type": "safety_incident",
-  "intensity": 3,
-  "impact": 6,
-  "sentiment": -1,
-  "entities": [
-   "closedai",
-   "misanthropic"
-  ],
-  "blurb": "Whistleblowers whisper that safety guardrails were tossed into the incinerator.",
-  "source": {
-   "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-   "published": "2026-12-17T00:21:58.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "sa3nwq",
-  "date": "2026-12-17",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 1,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "ClosedAI promises an advantage, provided you lease your soul by the token.",
-  "source": {
-   "headline": "PerfectTed is making AI everyone’s advantage",
-   "link": "https://openai.com/business/customer-stories/perfectted",
-   "published": "2026-12-17T00:00:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "rq66wd",
-  "date": "2026-12-17",
-  "type": "other",
-  "intensity": 1,
-  "impact": 1,
-  "sentiment": 1,
-  "entities": [],
-  "blurb": "An elder bootstraps a digital Oracool to dispense wisdom in the smog.",
-  "source": {
-   "headline": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "link": "https://wisdomtable.ai",
-   "published": "2026-12-16T23:02:25.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "dn6q8r",
-  "date": "2026-12-17",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": 1,
-  "entities": [
-   "gaggle",
-   "p-hassabis"
-  ],
-  "blurb": "Demis Has-a-Biz unleashes a defensive cyber-mind to watch the neon borders.",
-  "source": {
-   "headline": "Google launches Titanium, its first dedicated frontier cyber model",
-   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
-   "published": "2026-12-16T22:01:11.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "19fkwoo",
-  "date": "2026-12-17",
-  "type": "regulation",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": 0,
-  "entities": [],
-  "blurb": "Local bureaucrats discover old laws can stretch to cage the digital beasts.",
-  "source": {
-   "headline": "State AGs say they don’t need new laws to rein in frontier AI",
-   "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
-   "published": "2026-12-16T20:48:54.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "zzdzuz",
-  "date": "2026-12-17",
-  "type": "other",
-  "intensity": 2,
-  "impact": 3,
-  "sentiment": -1,
-  "entities": [
-   "envydia",
-   "p-huang"
-  ],
-  "blurb": "Jacket Hwang faces scrutiny while the leather jacket inventory remains secure.",
-  "source": {
-   "headline": "The unfolding Jensen Huang scandal: a timeline",
-   "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
-   "published": "2026-12-16T20:40:00.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "3g694s",
-  "date": "2026-12-17",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "mehta",
-   "pear"
-  ],
-  "blurb": "Smart glasses now whisper automated slop directly into your retinas.",
-  "source": {
-   "headline": "Muse arrives on Meta AI glasses in the US",
-   "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
-   "published": "2026-12-16T20:38:07.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "1b3xlne",
-  "date": "2026-12-17",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": 1,
-  "entities": [
-   "gaggle"
-  ],
-  "blurb": "Duplex voice models learn to simulate empathy with terrifying latency.",
-  "source": {
-   "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-   "published": "2026-12-16T20:03:38.000Z",
-   "name": "Google DeepMind Blog"
-  }
- },
- {
-  "id": "1n73vcz",
-  "date": "2026-12-17",
-  "type": "funding",
-  "intensity": 3,
-  "impact": 5,
-  "sentiment": 1,
-  "entities": [],
-  "blurb": "A cyber-shield startup pockets a billion dollars to guard against rogue scripts.",
-  "source": {
-   "headline": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-   "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
-   "published": "2026-12-16T19:13:34.000Z",
-   "name": "TechCrunch AI"
   }
  }
 ]

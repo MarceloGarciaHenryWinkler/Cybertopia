@@ -1,0 +1,212 @@
+{
+ "day": "2026-12-28",
+ "cityDay": 19,
+ "classifier": "gemini-3.5-flash-lite",
+ "events": [
+  {
+   "id": "c1okw3",
+   "date": "2026-12-28",
+   "type": "geopolitics",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [
+    "g-usa"
+   ],
+   "blurb": "The Eagle Bloc's Chief Executive lets the silicon leash tighten itself quietly from the desk.",
+   "source": {
+    "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "published": "2026-12-28T15:13:10.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "dm9vn0",
+   "date": "2026-12-28",
+   "type": "other",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Another weary user surrenders their digital correspondence to the nearest auto-responder.",
+   "source": {
+    "headline": "I’m ready to hand my inbox over to AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "published": "2026-12-28T13:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "hb2kck",
+   "date": "2026-12-28",
+   "type": "other",
+   "intensity": 1,
+   "impact": 1,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "A satirical reversal where fragile human meat-sacks simulate the cold efficiency of models.",
+   "source": {
+    "headline": "SomebodyGPT – Humans Replace AI",
+    "link": "https://somebodygpt.com",
+    "published": "2026-12-28T12:39:41.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1sh0z4i",
+   "date": "2026-12-28",
+   "type": "other",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Synthetic slop floods the gutters, drowning the last legible sentences in Cybertopia.",
+   "source": {
+    "headline": "The year AI broke our faith in the written world",
+    "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "published": "2026-12-28T12:30:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "vrlp23",
+   "date": "2026-12-28",
+   "type": "market",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Trillions burn in the furnace while the labs sprint toward a horizon of pure compute fog.",
+   "source": {
+    "headline": "The AI race to where?",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "published": "2026-12-28T12:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1fju5fg",
+   "date": "2026-12-28",
+   "type": "other",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Futurists gaze into the cathode tube and hallucinate utopian server racks in the sky.",
+   "source": {
+    "headline": "AI in 2050: Three obsessions and a utopia",
+    "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+    "published": "2026-12-28T00:19:36.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "izxmow",
+   "date": "2026-12-28",
+   "type": "geopolitics",
+   "intensity": 3,
+   "impact": 8,
+   "sentiment": -1,
+   "entities": [
+    "g-china"
+   ],
+   "blurb": "Silicon bottlenecks and island tensions cast long shadows across the neon foundry floor.",
+   "source": {
+    "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+    "published": "2026-12-27T22:15:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1luqydp",
+   "date": "2026-12-28",
+   "type": "safety_incident",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 0,
+   "entities": [
+    "gaggle",
+    "oracool"
+   ],
+   "blurb": "MegaSoft patches the locks on the vault, hoping the Oracool keeps its cryptographic secrets.",
+   "source": {
+    "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+    "published": "2026-12-27T19:32:22.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1slno87",
+   "date": "2026-12-28",
+   "type": "market",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Insurers price the risk of hallucinating trillion-dollar losses on toxic model debt.",
+   "source": {
+    "headline": "AI debt insurance cost surges to record level",
+    "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "published": "2026-12-27T19:28:49.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1v5cg60",
+   "date": "2026-12-28",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "The Pacific rim blinks under red alert as neural probes scan every firewall in sight.",
+   "source": {
+    "headline": "Asia-Pacific ends 2026 on high cyber alert",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+    "published": "2026-12-27T17:00:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1xsa3n1",
+   "date": "2026-12-28",
+   "type": "safety_incident",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 0,
+   "entities": [
+    "gaggle",
+    "oracool"
+   ],
+   "blurb": "Guards are bolted to the neural weights so the digital Oracool stops leaking cypher keys.",
+   "source": {
+    "headline": "Dedicated cryptanalysis safeguards for Gemini",
+    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+    "published": "2026-12-27T14:50:31.000Z",
+    "name": "Google DeepMind Blog"
+   }
+  },
+  {
+   "id": "1tmuuc",
+   "date": "2026-12-28",
+   "type": "compute",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": 0,
+   "entities": [
+    "envydia",
+    "teasmc"
+   ],
+   "blurb": "Jacket Hwang's silicon hungry empire devours the planet's extreme ultraviolet lithography.",
+   "source": {
+    "headline": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "published": "2026-12-27T13:29:24.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  }
+ ]
+}
