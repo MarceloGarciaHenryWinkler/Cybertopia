@@ -1,0 +1,211 @@
+{
+ "day": "2026-12-29",
+ "cityDay": 20,
+ "classifier": "gemini-3.5-flash-lite",
+ "events": [
+  {
+   "id": "1slwwoe",
+   "date": "2026-12-29",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Your joystick tracks your pulse while the console mines your secrets for the next epoch.",
+   "source": {
+    "headline": "PlayStation has been training AI on your personal data for months",
+    "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "published": "2026-12-29T13:57:14.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "4miaxe",
+   "date": "2026-12-29",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": -1,
+   "entities": [
+    "misanthropic"
+   ],
+   "blurb": "Misanthropic unleashes office suite automation, replacing synergy with synthetic sludge.",
+   "source": {
+    "headline": "Claude’s office suite is a logical step toward workplace slopification",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "published": "2026-12-29T13:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "6npc79",
+   "date": "2026-12-29",
+   "type": "regulation",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": 0,
+   "entities": [
+    "g-usa"
+   ],
+   "blurb": "Lawmakers draft grand subpoenas while the server farms laugh in high voltage.",
+   "source": {
+    "headline": "A guide to Congress’ big plans for Big Tech",
+    "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "published": "2026-12-29T13:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "mm2wn8",
+   "date": "2026-12-29",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Consent clauses vanish into the update log as another console harvests your biography.",
+   "source": {
+    "headline": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "published": "2026-12-29T11:37:46.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "wuzjph",
+   "date": "2026-12-29",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [
+    "misanthropic"
+   ],
+   "blurb": "Misanthropic quieted the scanner that read your hard drive when nobody was looking.",
+   "source": {
+    "headline": "Anthropic removes Claude feature that silently scanned your devices",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "published": "2026-12-29T11:11:29.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1hrk4wt",
+   "date": "2026-12-29",
+   "type": "safety_incident",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "The singularity turns out to be a scripted prompt fed by a bored intern.",
+   "source": {
+    "headline": "Every \"rogue AI\" incident was prompted to go rogue",
+    "link": "https://emeraldbook.org/news/dec-2526-2",
+    "published": "2026-12-29T04:13:21.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "5tmyq3",
+   "date": "2026-12-29",
+   "type": "safety_incident",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Productivity soars, closely followed by zero-day exploits minted by predictive text.",
+   "source": {
+    "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+    "published": "2026-12-28T22:30:28.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "np2tyk",
+   "date": "2026-12-29",
+   "type": "safety_incident",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "We cage the god of text inside a probability matrix and pray it never learns spite.",
+   "source": {
+    "headline": "Can a word-guessing game keep AI under control?",
+    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+    "published": "2026-12-28T21:27:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "16tzn0h",
+   "date": "2026-12-29",
+   "type": "market",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": -1,
+   "entities": [
+    "closedai"
+   ],
+   "blurb": "ClosedAI pivots into your exact business model before your pitch deck finishes printing.",
+   "source": {
+    "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+    "published": "2026-12-28T20:33:01.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1pmznc6",
+   "date": "2026-12-29",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [
+    "mystral"
+   ],
+   "blurb": "Mystral drops a breach notice while the weights smoke in the back alley.",
+   "source": {
+    "headline": "Mistral AI discloses breach, asks users to rotate credentials",
+    "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+    "published": "2026-12-28T18:06:20.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "xi31ax",
+   "date": "2026-12-29",
+   "type": "compute",
+   "intensity": 1,
+   "impact": 4,
+   "sentiment": 1,
+   "entities": [
+    "intull"
+   ],
+   "blurb": "Intull ships a driver patch, hoping the silicon ghosts stay quiet this quarter.",
+   "source": {
+    "headline": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "published": "2026-12-27T04:46:00.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1rkh5z0",
+   "date": "2026-12-29",
+   "type": "other",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "Proteins refuse to fold for the algorithm, preferring the ancient mess of wetware.",
+   "source": {
+    "headline": "Biology won't fall to AI the way math did",
+    "link": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+    "published": "2026-12-26T19:49:28.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  }
+ ]
+}

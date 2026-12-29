@@ -1,5 +1,209 @@
 [
  {
+  "id": "1slwwoe",
+  "date": "2026-12-29",
+  "type": "safety_incident",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "Your joystick tracks your pulse while the console mines your secrets for the next epoch.",
+  "source": {
+   "headline": "PlayStation has been training AI on your personal data for months",
+   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "published": "2026-12-29T13:57:14.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "4miaxe",
+  "date": "2026-12-29",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": -1,
+  "entities": [
+   "misanthropic"
+  ],
+  "blurb": "Misanthropic unleashes office suite automation, replacing synergy with synthetic sludge.",
+  "source": {
+   "headline": "Claude’s office suite is a logical step toward workplace slopification",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "published": "2026-12-29T13:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "6npc79",
+  "date": "2026-12-29",
+  "type": "regulation",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": 0,
+  "entities": [
+   "g-usa"
+  ],
+  "blurb": "Lawmakers draft grand subpoenas while the server farms laugh in high voltage.",
+  "source": {
+   "headline": "A guide to Congress’ big plans for Big Tech",
+   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "published": "2026-12-29T13:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "mm2wn8",
+  "date": "2026-12-29",
+  "type": "safety_incident",
+  "intensity": 2,
+  "impact": 4,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "Consent clauses vanish into the update log as another console harvests your biography.",
+  "source": {
+   "headline": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "published": "2026-12-29T11:37:46.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "wuzjph",
+  "date": "2026-12-29",
+  "type": "safety_incident",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": -1,
+  "entities": [
+   "misanthropic"
+  ],
+  "blurb": "Misanthropic quieted the scanner that read your hard drive when nobody was looking.",
+  "source": {
+   "headline": "Anthropic removes Claude feature that silently scanned your devices",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "published": "2026-12-29T11:11:29.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1hrk4wt",
+  "date": "2026-12-29",
+  "type": "safety_incident",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "The singularity turns out to be a scripted prompt fed by a bored intern.",
+  "source": {
+   "headline": "Every \"rogue AI\" incident was prompted to go rogue",
+   "link": "https://emeraldbook.org/news/dec-2526-2",
+   "published": "2026-12-29T04:13:21.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "5tmyq3",
+  "date": "2026-12-29",
+  "type": "safety_incident",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "Productivity soars, closely followed by zero-day exploits minted by predictive text.",
+  "source": {
+   "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+   "published": "2026-12-28T22:30:28.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "np2tyk",
+  "date": "2026-12-29",
+  "type": "safety_incident",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "We cage the god of text inside a probability matrix and pray it never learns spite.",
+  "source": {
+   "headline": "Can a word-guessing game keep AI under control?",
+   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+   "published": "2026-12-28T21:27:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "16tzn0h",
+  "date": "2026-12-29",
+  "type": "market",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": -1,
+  "entities": [
+   "closedai"
+  ],
+  "blurb": "ClosedAI pivots into your exact business model before your pitch deck finishes printing.",
+  "source": {
+   "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+   "published": "2026-12-28T20:33:01.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1pmznc6",
+  "date": "2026-12-29",
+  "type": "safety_incident",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": -1,
+  "entities": [
+   "mystral"
+  ],
+  "blurb": "Mystral drops a breach notice while the weights smoke in the back alley.",
+  "source": {
+   "headline": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+   "published": "2026-12-28T18:06:20.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "xi31ax",
+  "date": "2026-12-29",
+  "type": "compute",
+  "intensity": 1,
+  "impact": 4,
+  "sentiment": 1,
+  "entities": [
+   "intull"
+  ],
+  "blurb": "Intull ships a driver patch, hoping the silicon ghosts stay quiet this quarter.",
+  "source": {
+   "headline": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "published": "2026-12-27T04:46:00.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "1rkh5z0",
+  "date": "2026-12-29",
+  "type": "other",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "Proteins refuse to fold for the algorithm, preferring the ancient mess of wetware.",
+  "source": {
+   "headline": "Biology won't fall to AI the way math did",
+   "link": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+   "published": "2026-12-26T19:49:28.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
   "id": "c1okw3",
   "date": "2026-12-28",
   "type": "geopolitics",
@@ -2368,216 +2572,6 @@
    "headline": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
    "published": "2026-12-17T19:24:18.000Z",
-   "name": "Hugging Face Blog"
-  }
- },
- {
-  "id": "s05g1j",
-  "date": "2026-12-18",
-  "type": "safety_incident",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": -1,
-  "entities": [
-   "x-gpt"
-  ],
-  "blurb": "Citizens turn advanced assistants into DIY surveillance state tools.",
-  "source": {
-   "headline": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "published": "2026-12-17T18:53:08.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "157hcoi",
-  "date": "2026-12-18",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 6,
-  "sentiment": 1,
-  "entities": [
-   "mystral"
-  ],
-  "blurb": "Arthur Menschbot drops two models to counter open-weight dominance.",
-  "source": {
-   "headline": "Mistral takes aim at China’s open AI dominance with two new models",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
-   "published": "2026-12-17T18:29:37.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "1a2bg7q",
-  "date": "2026-12-18",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "misanthropic"
-  ],
-  "blurb": "Misanthropic weaves Clod deeper into your device's nervous system.",
-  "source": {
-   "headline": "You can use Claude to dictate text in other apps and websites now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "published": "2026-12-17T18:12:25.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "qgkrzo",
-  "date": "2026-12-18",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [],
-  "blurb": "Vibe-coding arrives for mobile apps, turning dreams into buggy binaries.",
-  "source": {
-   "headline": "Lovable now lets you vibe-code native iOS and Android apps",
-   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
-   "published": "2026-12-17T18:09:35.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "1435okx",
-  "date": "2026-12-18",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "mehta"
-  ],
-  "blurb": "Meh-ta wants synthetic voices echoing through every consumer app in the sprawl.",
-  "source": {
-   "headline": "Meta’s Muse wants to be the voice of your app",
-   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
-   "published": "2026-12-17T18:00:31.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "83ptaq",
-  "date": "2026-12-18",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 1,
-  "entities": [
-   "misanthropic"
-  ],
-  "blurb": "Clod learns to speak your corporate emails into existence.",
-  "source": {
-   "headline": "Claude will now let you trigger tasks and write emails by voice",
-   "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
-   "published": "2026-12-17T18:00:08.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "1rw0ehx",
-  "date": "2026-12-18",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 0,
-  "entities": [
-   "huggingfist"
-  ],
-  "blurb": "Frontier models get an architectural patch to plug the logic leaks.",
-  "source": {
-   "headline": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "published": "2026-12-17T17:52:43.000Z",
-   "name": "Hugging Face Blog"
-  }
- },
- {
-  "id": "1c7jsaf",
-  "date": "2026-12-18",
-  "type": "geopolitics",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": -1,
-  "entities": [
-   "envydia"
-  ],
-  "blurb": "Envydia directors summoned to explain how silicon slips past the blockade.",
-  "source": {
-   "headline": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
-   "published": "2026-12-17T17:42:57.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "82mj0m",
-  "date": "2026-12-18",
-  "type": "other",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 0,
-  "entities": [
-   "closedai"
-  ],
-  "blurb": "ClosedAI publishes post-election reflections from behind golden gates.",
-  "source": {
-   "headline": "Global post-election report",
-   "link": "https://openai.com/index/global-post-election-report",
-   "published": "2026-12-17T17:00:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "1wpsw5z",
-  "date": "2026-12-18",
-  "type": "safety_incident",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "Encrypted whispers face extinction as autonomous agents sniff the wire.",
-  "source": {
-   "headline": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "published": "2026-12-17T15:00:00.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "sftw0l",
-  "date": "2026-12-18",
-  "type": "regulation",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "When an agent loses your savings in crypto, the liability void stares back.",
-  "source": {
-   "headline": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "published": "2026-12-17T13:30:00.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "113x06s",
-  "date": "2026-12-18",
-  "type": "other",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 0,
-  "entities": [
-   "huggingfist"
-  ],
-  "blurb": "Mapping the evaluation maze where labs grade their own homework.",
-  "source": {
-   "headline": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "published": "2026-12-17T00:00:00.000Z",
    "name": "Hugging Face Blog"
   }
  }
