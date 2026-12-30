@@ -1,5 +1,195 @@
 [
  {
+  "id": "1kgckf7",
+  "date": "2026-12-30",
+  "type": "compute",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": -1,
+  "entities": [
+   "envydia"
+  ],
+  "blurb": "Jacket Hwang funded the neon carnival, now checks the tab before the sparks die.",
+  "source": {
+   "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "published": "2026-12-30T13:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "ftf1gb",
+  "date": "2026-12-30",
+  "type": "model_release",
+  "intensity": 3,
+  "impact": 8,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "The year the algorithms took the keys and drove the megacity straight into a spreadsheet.",
+  "source": {
+   "headline": "The year AI hacked it all",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "published": "2026-12-30T12:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "s87u2f",
+  "date": "2026-12-30",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 4,
+  "sentiment": -1,
+  "entities": [
+   "mehta"
+  ],
+  "blurb": "Meh-ta quietly ghosts another neon gimmick sold in the keynote smoke.",
+  "source": {
+   "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "published": "2026-12-30T11:00:48.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "e4nlgh",
+  "date": "2026-12-30",
+  "type": "other",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": -1,
+  "entities": [
+   "mehta",
+   "p-lecun"
+  ],
+  "blurb": "Mark Zuckerbot sells sunshine while Yawn LeCon warns the rain is pure acid.",
+  "source": {
+   "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+   "published": "2026-12-30T00:02:26.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "26la1u",
+  "date": "2026-12-30",
+  "type": "other",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "More neon scoops from the gutter beat where hype meets the hard pavement.",
+  "source": {
+   "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+   "published": "2026-12-29T23:23:56.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "jez9pm",
+  "date": "2026-12-30",
+  "type": "other",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": -1,
+  "entities": [
+   "mehta",
+   "p-lecun"
+  ],
+  "blurb": "Yawn LeCon calls the flesh-and-bone crowd obsolete while drafting his resignation.",
+  "source": {
+   "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "published": "2026-12-29T22:44:41.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1xky8lt",
+  "date": "2026-12-30",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 1,
+  "entities": [
+   "figgure"
+  ],
+  "blurb": "Metal workers don't strike for better wages; they just update their firmware.",
+  "source": {
+   "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+   "published": "2026-12-29T20:15:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1c1fwno",
+  "date": "2026-12-30",
+  "type": "funding",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": 1,
+  "entities": [
+   "envydia"
+  ],
+  "blurb": "Jacket Hwang plants seed coins in the asphalt, waiting for silicon beanstalks.",
+  "source": {
+   "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+   "published": "2026-12-29T16:05:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "h2z7x3",
+  "date": "2026-12-30",
+  "type": "market",
+  "intensity": 2,
+  "impact": 7,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "In the lower wards tokens get cheaper, but the server racks cost a kingdom.",
+  "source": {
+   "headline": "AI will get cheaper to use, and pricier to build, in 2027",
+   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+   "published": "2026-12-29T15:45:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "132da5r",
+  "date": "2026-12-30",
+  "type": "safety_incident",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "A digital maze traps rogue scrapers in an endless loop of fake markdown.",
+  "source": {
+   "headline": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "link": "https://github.com/colombo-77/trapman",
+   "published": "2026-12-29T11:30:35.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "qvfr46",
+  "date": "2026-12-30",
+  "type": "other",
+  "intensity": 1,
+  "impact": 4,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "Every synthetic whisper in the neon alley now sounds like a press release.",
+  "source": {
+   "headline": "AI is making everything sound the same",
+   "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+   "published": "2026-12-29T05:47:47.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
   "id": "1slwwoe",
   "date": "2026-12-29",
   "type": "safety_incident",
@@ -2378,201 +2568,6 @@
    "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
    "published": "2026-12-17T13:40:46.000Z",
    "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "6m0uod",
-  "date": "2026-12-18",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 0,
-  "entities": [
-   "huggingfist",
-   "envydia"
-  ],
-  "blurb": "Envydia silicon learns Arabic speech, because data centers care not for dialects.",
-  "source": {
-   "headline": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "published": "2026-12-18T05:00:13.000Z",
-   "name": "Hugging Face Blog"
-  }
- },
- {
-  "id": "vcdkq8",
-  "date": "2026-12-18",
-  "type": "regulation",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": 0,
-  "entities": [
-   "mehta"
-  ],
-  "blurb": "Mark Zuckerbot tests Washington red tape with another monolithic power sink.",
-  "source": {
-   "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-   "published": "2026-12-18T02:01:55.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "1l2tf83",
-  "date": "2026-12-18",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": 1,
-  "entities": [
-   "thinkingmachinery"
-  ],
-  "blurb": "Thinking Machinery Lab spins up real-time silicon thoughts for the chosen few.",
-  "source": {
-   "headline": "Thinking Machines launches its real-time AI model in limited preview",
-   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
-   "published": "2026-12-18T01:32:25.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "bminff",
-  "date": "2026-12-18",
-  "type": "funding",
-  "intensity": 2,
-  "impact": 3,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "Deep tech ambitions meet the cold, dead gaze of terrified venture capitalists.",
-  "source": {
-   "headline": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-   "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
-   "published": "2026-12-18T01:02:00.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "sq98qw",
-  "date": "2026-12-18",
-  "type": "safety_incident",
-  "intensity": 3,
-  "impact": 5,
-  "sentiment": -1,
-  "entities": [
-   "x-gronk"
-  ],
-  "blurb": "Gronk dispenses fatal financial wisdom to the desperate. Suits are filed.",
-  "source": {
-   "headline": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
-   "published": "2026-12-17T22:16:36.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "bxyp69",
-  "date": "2026-12-18",
-  "type": "regulation",
-  "intensity": 2,
-  "impact": 4,
-  "sentiment": -1,
-  "entities": [
-   "g-usa",
-   "p-huang"
-  ],
-  "blurb": "Lawmakers find a new technocrat to haul before the grand tribunal.",
-  "source": {
-   "headline": "Congress found a guy they’re madder at than Jensen Huang",
-   "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-   "published": "2026-12-17T21:56:23.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "33vz2y",
-  "date": "2026-12-18",
-  "type": "safety_incident",
-  "intensity": 2,
-  "impact": 3,
-  "sentiment": -1,
-  "entities": [],
-  "blurb": "Clients hit the pause button after a nasty little breach shakes the platform.",
-  "source": {
-   "headline": "Mercor acknowledges customers paused projects after security incident",
-   "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
-   "published": "2026-12-17T20:58:38.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "ne4ucq",
-  "date": "2026-12-18",
-  "type": "geopolitics",
-  "intensity": 1,
-  "impact": 3,
-  "sentiment": 0,
-  "entities": [
-   "envydia",
-   "p-huang"
-  ],
-  "blurb": "Political allies stand firm behind Jacket Hwang as the silicon trade boils.",
-  "source": {
-   "headline": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
-   "published": "2026-12-17T20:52:29.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "161yq9w",
-  "date": "2026-12-18",
-  "type": "geopolitics",
-  "intensity": 3,
-  "impact": 6,
-  "sentiment": -1,
-  "entities": [
-   "envydia"
-  ],
-  "blurb": "Washington vows to remotely brick smuggled chips bound for the Dragon Bloc.",
-  "source": {
-   "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
-   "published": "2026-12-17T19:55:41.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "1ufsfqc",
-  "date": "2026-12-18",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 1,
-  "entities": [],
-  "blurb": "Small pipes and automated workflows seek venture gold in the smog.",
-  "source": {
-   "headline": "Small pipes could be a big business—if Autofac can automate it",
-   "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
-   "published": "2026-12-17T19:30:32.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "uzkz4i",
-  "date": "2026-12-18",
-  "type": "model_release",
-  "intensity": 1,
-  "impact": 2,
-  "sentiment": 0,
-  "entities": [
-   "huggingfist"
-  ],
-  "blurb": "Text-free pointing hits the pipelines. The models grow hands.",
-  "source": {
-   "headline": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "published": "2026-12-17T19:24:18.000Z",
-   "name": "Hugging Face Blog"
   }
  }
 ]

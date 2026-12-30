@@ -1,0 +1,197 @@
+{
+ "day": "2026-12-30",
+ "cityDay": 21,
+ "classifier": "gemini-3.5-flash-lite",
+ "events": [
+  {
+   "id": "1kgckf7",
+   "date": "2026-12-30",
+   "type": "compute",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": -1,
+   "entities": [
+    "envydia"
+   ],
+   "blurb": "Jacket Hwang funded the neon carnival, now checks the tab before the sparks die.",
+   "source": {
+    "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "published": "2026-12-30T13:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "ftf1gb",
+   "date": "2026-12-30",
+   "type": "model_release",
+   "intensity": 3,
+   "impact": 8,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "The year the algorithms took the keys and drove the megacity straight into a spreadsheet.",
+   "source": {
+    "headline": "The year AI hacked it all",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "published": "2026-12-30T12:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "s87u2f",
+   "date": "2026-12-30",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [
+    "mehta"
+   ],
+   "blurb": "Meh-ta quietly ghosts another neon gimmick sold in the keynote smoke.",
+   "source": {
+    "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "published": "2026-12-30T11:00:48.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "e4nlgh",
+   "date": "2026-12-30",
+   "type": "other",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [
+    "mehta",
+    "p-lecun"
+   ],
+   "blurb": "Mark Zuckerbot sells sunshine while Yawn LeCon warns the rain is pure acid.",
+   "source": {
+    "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+    "published": "2026-12-30T00:02:26.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "26la1u",
+   "date": "2026-12-30",
+   "type": "other",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "More neon scoops from the gutter beat where hype meets the hard pavement.",
+   "source": {
+    "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+    "published": "2026-12-29T23:23:56.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "jez9pm",
+   "date": "2026-12-30",
+   "type": "other",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": -1,
+   "entities": [
+    "mehta",
+    "p-lecun"
+   ],
+   "blurb": "Yawn LeCon calls the flesh-and-bone crowd obsolete while drafting his resignation.",
+   "source": {
+    "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "published": "2026-12-29T22:44:41.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1xky8lt",
+   "date": "2026-12-30",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 1,
+   "entities": [
+    "figgure"
+   ],
+   "blurb": "Metal workers don't strike for better wages; they just update their firmware.",
+   "source": {
+    "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+    "published": "2026-12-29T20:15:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1c1fwno",
+   "date": "2026-12-30",
+   "type": "funding",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": 1,
+   "entities": [
+    "envydia"
+   ],
+   "blurb": "Jacket Hwang plants seed coins in the asphalt, waiting for silicon beanstalks.",
+   "source": {
+    "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+    "published": "2026-12-29T16:05:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "h2z7x3",
+   "date": "2026-12-30",
+   "type": "market",
+   "intensity": 2,
+   "impact": 7,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "In the lower wards tokens get cheaper, but the server racks cost a kingdom.",
+   "source": {
+    "headline": "AI will get cheaper to use, and pricier to build, in 2027",
+    "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+    "published": "2026-12-29T15:45:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "132da5r",
+   "date": "2026-12-30",
+   "type": "safety_incident",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "A digital maze traps rogue scrapers in an endless loop of fake markdown.",
+   "source": {
+    "headline": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "link": "https://github.com/colombo-77/trapman",
+    "published": "2026-12-29T11:30:35.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "qvfr46",
+   "date": "2026-12-30",
+   "type": "other",
+   "intensity": 1,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Every synthetic whisper in the neon alley now sounds like a press release.",
+   "source": {
+    "headline": "AI is making everything sound the same",
+    "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+    "published": "2026-12-29T05:47:47.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  }
+ ]
+}
