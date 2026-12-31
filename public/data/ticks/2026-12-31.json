@@ -1,0 +1,128 @@
+{
+ "day": "2026-12-31",
+ "cityDay": 22,
+ "classifier": "gemini-3.5-flash-lite",
+ "events": [
+  {
+   "id": "qscske",
+   "date": "2026-12-31",
+   "type": "market",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "The neon towers cast long shadows as the great cartels vie for the next slice of the silicon pie.",
+   "source": {
+    "headline": "2026’s biggest power play",
+    "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "published": "2026-12-31T12:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1pixfn7",
+   "date": "2026-12-31",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [
+    "g-uk"
+   ],
+   "blurb": "Academies of synthetic malice spin up cheap venom, ready to flood the foggy streets of the island empire.",
+   "source": {
+    "headline": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+    "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+    "published": "2026-12-31T09:16:33.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "1kdd34m",
+   "date": "2026-12-31",
+   "type": "regulation",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "The Golden State slaps digital handcuffs on untagged pixels, demanding papers from every ghost in the machine.",
+   "source": {
+    "headline": "California outlaws free AI tools that won't tag your pictures",
+    "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+    "published": "2026-12-31T08:00:01.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "18jt2qf",
+   "date": "2026-12-31",
+   "type": "other",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "A city drowning in synthetic noise wonders who ordered another round of algorithmic hype.",
+   "source": {
+    "headline": "Nobody asked for this AI future",
+    "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+    "published": "2026-12-30T20:14:05.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "9zqywc",
+   "date": "2026-12-31",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": 1,
+   "entities": [
+    "misanthropic",
+    "tessla"
+   ],
+   "blurb": "Rival titans swap stolen lightning in the dark, spawning a fresh batch of digital snark.",
+   "source": {
+    "headline": "SpaceX used Anthropic AI to train Grok",
+    "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "published": "2026-12-30T18:09:34.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "wp5q5p",
+   "date": "2026-12-31",
+   "type": "other",
+   "intensity": 1,
+   "impact": 2,
+   "sentiment": 0,
+   "entities": [
+    "oracool"
+   ],
+   "blurb": "The endless document ghosts whisper advice no one asked for, clinging to the screen like smog.",
+   "source": {
+    "headline": "How to get the AI pop-ups in your Google Docs to go away",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+    "published": "2026-12-30T15:27:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "pihngc",
+   "date": "2026-12-31",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": -1,
+   "entities": [
+    "gaggle"
+   ],
+   "blurb": "The search monolith leaks its sacred scrolls, and the feds come knocking on the server racks.",
+   "source": {
+    "headline": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "published": "2026-12-30T14:28:47.000Z",
+    "name": "The Verge AI"
+   }
+  }
+ ]
+}
