@@ -1,5 +1,103 @@
 [
  {
+  "id": "1fhli9u",
+  "date": "2027-01-01",
+  "type": "regulation",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 0,
+  "entities": [],
+  "blurb": "New compliance scripts downloaded for the neon streets as officials try to leash the hype.",
+  "source": {
+   "headline": "Meet the new tech laws of 2027",
+   "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "published": "2027-01-01T13:00:00.000Z",
+   "name": "The Verge AI"
+  }
+ },
+ {
+  "id": "1ar9zgk",
+  "date": "2027-01-01",
+  "type": "other",
+  "intensity": 1,
+  "impact": 3,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "The prophets are fine, they just forgot to check their margin calls.",
+  "source": {
+   "headline": "AI isn't out of control. Its CEOs are",
+   "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+   "published": "2027-01-01T01:20:18.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "76l6pb",
+  "date": "2027-01-01",
+  "type": "safety_incident",
+  "intensity": 2,
+  "impact": 4,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "Hallucinations found in the peer-reviewed concrete, leaving auditors to count the ghost stats.",
+  "source": {
+   "headline": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "published": "2026-12-31T22:05:10.000Z",
+   "name": "Hacker News (AI, 150+ pts)"
+  }
+ },
+ {
+  "id": "126q34y",
+  "date": "2027-01-01",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 6,
+  "sentiment": 1,
+  "entities": [],
+  "blurb": "Neural nets are writing proofs so alien they make the local mathematicians drink synthetic oil.",
+  "source": {
+   "headline": "AI is coming up with math that even experts find strange",
+   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+   "published": "2026-12-31T19:27:58.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1iocsn5",
+  "date": "2027-01-01",
+  "type": "layoffs",
+  "intensity": 2,
+  "impact": 4,
+  "sentiment": -1,
+  "entities": [],
+  "blurb": "Another vaporware startup hits the Neon-Boneyard after the seed round dried up.",
+  "source": {
+   "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+   "published": "2026-12-31T18:30:00.000Z",
+   "name": "TechCrunch AI"
+  }
+ },
+ {
+  "id": "1av5atx",
+  "date": "2027-01-01",
+  "type": "model_release",
+  "intensity": 2,
+  "impact": 5,
+  "sentiment": 1,
+  "entities": [
+   "huggingfist"
+  ],
+  "blurb": "New crawler agents crawl the grid looking for open data to ingest before the paywalls lock.",
+  "source": {
+   "headline": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "link": "https://huggingface.co/blog/agentic-resource-discovery",
+   "published": "2026-12-30T00:00:00.000Z",
+   "name": "Hugging Face Blog"
+  }
+ },
+ {
   "id": "qscske",
   "date": "2026-12-31",
   "type": "market",
@@ -2469,110 +2567,6 @@
    "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
    "published": "2026-12-18T20:30:37.000Z",
    "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "7l01oa",
-  "date": "2026-12-19",
-  "type": "other",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": 0,
-  "entities": [],
-  "blurb": "Ask HN: What is the point of LICENCE in the AI age?",
-  "source": {
-   "headline": "Ask HN: What is the point of LICENCE in the AI age?",
-   "link": "https://news.ycombinator.com/item?id=50954030",
-   "published": "2026-12-18T16:59:32.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "bz3uc1",
-  "date": "2026-12-19",
-  "type": "other",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": 0,
-  "entities": [
-   "closedai",
-   "x-chadgpt"
-  ],
-  "blurb": "ClosedAI adds live video chat to ChadGPT",
-  "source": {
-   "headline": "OpenAI adds live video chat to ChatGPT",
-   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
-   "published": "2026-12-18T16:00:00.000Z",
-   "name": "TechCrunch AI"
-  }
- },
- {
-  "id": "j0idb4",
-  "date": "2026-12-19",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": 0,
-  "entities": [
-   "misanthropic",
-   "x-clod"
-  ],
-  "blurb": "Misanthropic wants scientists to test Clod’s thousands of biology ‘discoveries’",
-  "source": {
-   "headline": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "published": "2026-12-18T13:00:03.000Z",
-   "name": "The Verge AI"
-  }
- },
- {
-  "id": "ht39cj",
-  "date": "2026-12-19",
-  "type": "model_release",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": 0,
-  "entities": [],
-  "blurb": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-  "source": {
-   "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "link": "https://openai.com/index/human-oversight-of-ai-research",
-   "published": "2026-12-18T11:30:00.000Z",
-   "name": "OpenAI News"
-  }
- },
- {
-  "id": "1fyt2ka",
-  "date": "2026-12-19",
-  "type": "other",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": 0,
-  "entities": [],
-  "blurb": "Lies, damned lies, and AI benchmarks",
-  "source": {
-   "headline": "Lies, damned lies, and AI benchmarks",
-   "link": "https://hamel.dev/blog/posts/benchmarks",
-   "published": "2026-12-18T08:44:07.000Z",
-   "name": "Hacker News (AI, 150+ pts)"
-  }
- },
- {
-  "id": "1bjn8km",
-  "date": "2026-12-19",
-  "type": "other",
-  "intensity": 2,
-  "impact": 5,
-  "sentiment": 0,
-  "entities": [
-   "x-chadgpt"
-  ],
-  "blurb": "How we built Intelligent UI in ChadGPT",
-  "source": {
-   "headline": "How we built Intelligent UI in ChatGPT",
-   "link": "https://openai.com/index/how-we-built-intelligent-ui",
-   "published": "2026-12-18T08:00:00.000Z",
-   "name": "OpenAI News"
   }
  }
 ]

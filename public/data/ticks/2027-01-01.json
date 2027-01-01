@@ -1,0 +1,105 @@
+{
+ "day": "2027-01-01",
+ "cityDay": 23,
+ "classifier": "gemini-3.5-flash-lite",
+ "events": [
+  {
+   "id": "1fhli9u",
+   "date": "2027-01-01",
+   "type": "regulation",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 0,
+   "entities": [],
+   "blurb": "New compliance scripts downloaded for the neon streets as officials try to leash the hype.",
+   "source": {
+    "headline": "Meet the new tech laws of 2027",
+    "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "published": "2027-01-01T13:00:00.000Z",
+    "name": "The Verge AI"
+   }
+  },
+  {
+   "id": "1ar9zgk",
+   "date": "2027-01-01",
+   "type": "other",
+   "intensity": 1,
+   "impact": 3,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "The prophets are fine, they just forgot to check their margin calls.",
+   "source": {
+    "headline": "AI isn't out of control. Its CEOs are",
+    "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+    "published": "2027-01-01T01:20:18.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "76l6pb",
+   "date": "2027-01-01",
+   "type": "safety_incident",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Hallucinations found in the peer-reviewed concrete, leaving auditors to count the ghost stats.",
+   "source": {
+    "headline": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "published": "2026-12-31T22:05:10.000Z",
+    "name": "Hacker News (AI, 150+ pts)"
+   }
+  },
+  {
+   "id": "126q34y",
+   "date": "2027-01-01",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 6,
+   "sentiment": 1,
+   "entities": [],
+   "blurb": "Neural nets are writing proofs so alien they make the local mathematicians drink synthetic oil.",
+   "source": {
+    "headline": "AI is coming up with math that even experts find strange",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+    "published": "2026-12-31T19:27:58.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1iocsn5",
+   "date": "2027-01-01",
+   "type": "layoffs",
+   "intensity": 2,
+   "impact": 4,
+   "sentiment": -1,
+   "entities": [],
+   "blurb": "Another vaporware startup hits the Neon-Boneyard after the seed round dried up.",
+   "source": {
+    "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+    "published": "2026-12-31T18:30:00.000Z",
+    "name": "TechCrunch AI"
+   }
+  },
+  {
+   "id": "1av5atx",
+   "date": "2027-01-01",
+   "type": "model_release",
+   "intensity": 2,
+   "impact": 5,
+   "sentiment": 1,
+   "entities": [
+    "huggingfist"
+   ],
+   "blurb": "New crawler agents crawl the grid looking for open data to ingest before the paywalls lock.",
+   "source": {
+    "headline": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "link": "https://huggingface.co/blog/agentic-resource-discovery",
+    "published": "2026-12-30T00:00:00.000Z",
+    "name": "Hugging Face Blog"
+   }
+  }
+ ]
+}
